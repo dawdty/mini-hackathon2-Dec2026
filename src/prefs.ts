@@ -32,3 +32,9 @@ export const saveDecisions = (username: string, d: Record<number, Decision>) => 
 export const loadUnseen = (username: string) => readJSON<number>(userKey(username, 'unseen'), 0)
 
 export const saveUnseen = (username: string, n: number) => writeJSON(userKey(username, 'unseen'), n)
+
+/** `single_family` → `Single family`. */
+export function humanize(s: string): string {
+  const t = s.replace(/_/g, ' ')
+  return t.charAt(0).toUpperCase() + t.slice(1)
+}

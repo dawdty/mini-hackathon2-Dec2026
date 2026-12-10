@@ -27,6 +27,10 @@ Preferences are required before discover; "Edit preferences" in the navbar reope
 - The matched page will display a grid of the homes that matched based on your preferences, where you are able to scroll through and click into a home and enlarge the card for more information if needed.
 - When you go into one of the cards, you will get similar information to the default page’s display cards (name, location/address, highlights, square footage, relevant links)
 ## Settings / Profile Information
-(not built yet; the navbar has Edit preferences and Log out)
 - Button for settings should be top right within navbar, accessible on every page except the settings page itself
 - This is where you can see relevant identifier
+## Builders (unlisted)
+- Reachable only at `#/builders` (not in the navbar), open to anyone, logged in or not
+- Homes grouped by builder, each with how many accounts accepted it; each builder shows people matched and homes with matches. Builders with no listings are hidden
+- A match is any accept ever made, including homes that have since dropped out of that person's ranked list
+- Counts come from this browser's accounts only, so they are per browser until a backend exists. Never shows who matched

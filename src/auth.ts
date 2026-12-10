@@ -55,6 +55,9 @@ const loadAccounts = () => readJSON<Record<string, Account>>(ACCOUNTS_KEY, {})
 
 export const hasAccounts = () => Object.keys(loadAccounts()).length > 0
 
+/** Lowercase usernames of every account in this browser. */
+export const accountUsernames = () => Object.keys(loadAccounts())
+
 export type CreateResult = { ok: true; account: Account } | { ok: false; error: 'username_taken' }
 
 /** Stores a new account. Usernames are unique case-insensitively. Expects input that passed `validateSignUp`. */
