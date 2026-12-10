@@ -8,7 +8,7 @@ Enter username and password
 ## Preferences
 Preferences will start with a page stating “Let’s set up your account”, there will be an arrow in the bottom right to continue.
 - After continuing, display Question 1: “What’s your budget?”, the response should have a slider where users can pick a min and max. Users can continue to the next page after a validated response.
-- Question 2 is displayed “Where are you looking to live?” List cities, select multiple box that users can pick from. Previous and next arrows in bottom
+- Question 2 is displayed “Where are you looking to live?" Search for city, then add radius. Previous and next arrows in bottom
 - Question 3: What type of house are you looking for? (townhomes, detached, apartments, duplex, condos)
 - Question 4: How many bedrooms? Allow range, Previous and next arrows in bottom
 - Question 5: How many baths? Allow range, Previous and next arrows in bottom
