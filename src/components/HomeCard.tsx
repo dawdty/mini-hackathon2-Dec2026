@@ -7,6 +7,8 @@ interface Props {
   listing: Listing
   /** "Why this is a great home for you" bullets; omit to hide the block. */
   reasons?: string[]
+  /** 'ai' shows the sparkle; 'loading' dims the rule-based bullets while the summary is written. */
+  reasonsStatus?: 'loading' | 'ai' | 'fallback'
   compact?: boolean
   className?: string
   style?: CSSProperties
@@ -22,7 +24,7 @@ function HouseIcon() {
   )
 }
 
-export default function HomeCard({ listing: l, reasons, compact, className, style }: Props) {
+export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, className, style }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -74,13 +76,25 @@ export default function HomeCard({ listing: l, reasons, compact, className, styl
         )}
 
         {reasons && reasons.length > 0 && (
-          <div className="ai-band home-why">
-            <span className="ai-tag">Why this is a great home for you:</span>
+          <div className={`ai-band home-why${reasonsStatus === 'loading' ? ' is-loading' : ''}`}>
+            <span className="ai-tag">
+              {reasonsStatus === 'ai' && (
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 1.5l1.3 3.6c.15.4.45.7.85.85L13.8 7.3l-3.65 1.35c-.4.15-.7.45-.85.85L8 13.1 6.7 9.5c-.15-.4-.45-.7-.85-.85L2.2 7.3l3.65-1.35c.4-.15.7-.45.85-.85L8 1.5Z" />
+                </svg>
+              )}
+              Why this is a great home for you:
+            </span>
             <ul>
               {reasons.map((r) => (
                 <li key={r}>{r}</li>
               ))}
             </ul>
+            {reasonsStatus === 'loading' && (
+              <p className="home-why-status" aria-live="polite">
+                Writing your summary…
+              </p>
+            )}
           </div>
         )}
 
