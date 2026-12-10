@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import type { CSSProperties } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import type { Listing } from '../types'
 import { STAGE_LABEL, fmtMoney, fmtNum } from '../match'
+import { humanize } from '../prefs'
 
 interface Props {
   listing: Listing
@@ -10,6 +11,10 @@ interface Props {
   /** 'ai' shows the sparkle; 'loading' dims the rule-based bullets while the summary is written. */
   reasonsStatus?: 'loading' | 'ai' | 'fallback'
   compact?: boolean
+  /** Makes the whole card open details (grid cards). */
+  onOpen?: () => void
+  /** Show the full listing details (modal). */
+  detail?: boolean
   className?: string
   style?: CSSProperties
 }
@@ -24,7 +29,102 @@ function HouseIcon() {
   )
 }
 
-export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, className, style }: Props) {
+function HomeDetail({ l }: { l: Listing }) {
+  const rows: [string, ReactNode][] = []
+  if (l.price != null) {
+    rows.push([
+      'Price',
+      <>
+        {fmtMoney(l.price)}
+        {l.was_price != null && l.was_price > l.price && <> (was {fmtMoney(l.was_price)})</>}
+      </>,
+    ])
+  }
+  if (l.beds != null) rows.push(['Beds', fmtNum(l.beds)])
+  if (l.baths != null) rows.push(['Baths', fmtNum(l.baths)])
+  if (l.sqft != null) rows.push(['Sq ft', l.sqft.toLocaleString('en-US')])
+  if (l.stories != null) rows.push(['Stories', fmtNum(l.stories)])
+  if (l.home_type) rows.push(['Home type', humanize(l.home_type)])
+  rows.push(['Stage', STAGE_LABEL[l.listing_type]])
+  if (l.move_in_date) rows.push(['Move-in date', l.move_in_date])
+  if (l.lot) rows.push(['Lot', l.lot])
+  if (l.community) {
+    const c = l.community
+    rows.push(['Community', [c.name, c.city, c.county, c.zip].filter(Boolean).join(', ')])
+  }
+  if (l.parking?.summary) rows.push(['Parking', l.parking.summary])
+  if (l.builder) {
+    const b = l.builder
+    rows.push([
+      'Builder',
+      <>
+        {b.name}
+        {b.phone && (
+          <>
+            {' · '}
+            <a href={`tel:${b.phone.replace(/[^\d+]/g, '')}`}>{b.phone}</a>
+          </>
+        )}
+        {b.rating != null && <> · {fmtNum(b.rating)}★{b.rating_count != null && ` (${b.rating_count})`}</>}
+      </>,
+    ])
+  }
+
+  const links: { href: string; label: string }[] = []
+  for (const [href, label] of [
+    [l.url, 'View on builder site'],
+    [l.community?.url, 'Community page'],
+    [l.builder?.website, 'Builder website'],
+  ] as const) {
+    if (href && !links.some((x) => x.href === href)) links.push({ href, label })
+  }
+
+  return (
+    <div className="home-detail">
+      <dl className="facts home-facts">
+        {rows.map(([k, v]) => (
+          <div key={k}>
+            <dt>{k}</dt>
+            <dd>{v}</dd>
+          </div>
+        ))}
+      </dl>
+      {l.features && l.features.length > 0 && (
+        <div>
+          <h4 className="home-sec">Features</h4>
+          <div className="tags">
+            {l.features.map((f) => (
+              <span className="tag" key={f}>{humanize(f)}</span>
+            ))}
+          </div>
+        </div>
+      )}
+      {l.incentives && (
+        <div>
+          <h4 className="home-sec">Incentives</h4>
+          <p>{l.incentives}</p>
+        </div>
+      )}
+      {l.notes && (
+        <div>
+          <h4 className="home-sec">Notes</h4>
+          <p>{l.notes}</p>
+        </div>
+      )}
+      {links.length > 0 && (
+        <div className="home-links">
+          {links.map((x) => (
+            <a key={x.href} className="btn" href={x.href} target="_blank" rel="noreferrer">
+              {x.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, className, style, onOpen, detail }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -44,10 +144,13 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
   ].filter((b): b is string => !!b)
 
   return (
-    <article className={`home-card panel${compact ? ' compact' : ''}${className ? ` ${className}` : ''}`} style={style}>
+    <article
+      className={`home-card panel${compact ? ' compact' : ''}${onOpen ? ' clickable' : ''}${className ? ` ${className}` : ''}`}
+      style={style}
+    >
       <div className="home-img">
         {showImg ? (
-          <img src={src!} alt={`${name}, ${address}`} loading="lazy" draggable={false} onError={() => setBroken(src)} />
+          <img src={src!} alt={`${name}, ${address}`} loading={detail ? 'eager' : 'lazy'} draggable={false} onError={() => setBroken(src)} />
         ) : (
           <div className="home-img-empty" role="img" aria-label="No photo available">
             <HouseIcon />
@@ -57,7 +160,15 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
       </div>
 
       <div className="home-body">
-        <h2 className="home-name">{name}</h2>
+        <h2 className="home-name">
+          {onOpen ? (
+            <button type="button" className="home-open" onClick={onOpen} aria-label={`View details for ${name}`}>
+              {name}
+            </button>
+          ) : (
+            name
+          )}
+        </h2>
         <h3 className="home-address">{address}</h3>
         {subAddress && <p className="home-sub">{subAddress}</p>}
 
@@ -98,14 +209,18 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
           </div>
         )}
 
-        <p className="home-builder">
-          {l.builder?.name}
-          {l.url && (
-            <a href={l.url} target="_blank" rel="noreferrer">
-              View on builder site
-            </a>
-          )}
-        </p>
+        {detail && <HomeDetail l={l} />}
+
+        {!detail && (
+          <p className="home-builder">
+            {l.builder?.name}
+            {l.url && (
+              <a href={l.url} target="_blank" rel="noreferrer">
+                View on builder site
+              </a>
+            )}
+          </p>
+        )}
       </div>
     </article>
   )

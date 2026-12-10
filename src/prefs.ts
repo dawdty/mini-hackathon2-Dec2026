@@ -21,3 +21,17 @@ export function loadPreferences(): Preferences {
   }
   return DEFAULT_PREFERENCES
 }
+
+export function savePreferences(p: Preferences): void {
+  try {
+    localStorage.setItem('prefs', JSON.stringify(p))
+  } catch {
+    // storage unavailable: preferences just won't persist
+  }
+}
+
+/** `single_family` → `Single family`. */
+export function humanize(s: string): string {
+  const t = s.replace(/_/g, ' ')
+  return t.charAt(0).toUpperCase() + t.slice(1)
+}

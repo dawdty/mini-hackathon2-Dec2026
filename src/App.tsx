@@ -3,11 +3,16 @@ import NavBar from './components/NavBar'
 import type { View } from './components/NavBar'
 import Discover from './pages/Discover'
 import Matched from './pages/Matched'
+import Settings from './pages/Settings'
 import { loadListings } from './data'
-import { loadPreferences } from './prefs'
+import { loadPreferences, savePreferences } from './prefs'
 import type { Decision, Listing } from './types'
 
-const viewFromHash = (): View => (location.hash.startsWith('#/matched') ? 'matched' : 'discover')
+const viewFromHash = (): View => {
+  if (location.hash.startsWith('#/matched')) return 'matched'
+  if (location.hash.startsWith('#/settings')) return 'settings'
+  return 'discover'
+}
 
 function loadDecisions(): Record<number, Decision> {
   try {
@@ -21,7 +26,7 @@ export default function App() {
   const [view, setView] = useState<View>(viewFromHash)
   const [decisions, setDecisions] = useState<Record<number, Decision>>(loadDecisions)
   const [unseen, setUnseen] = useState(0)
-  const [prefs] = useState(loadPreferences)
+  const [prefs, setPrefs] = useState(loadPreferences)
   const [listings, setListings] = useState<Listing[] | null>(null)
   const [error, setError] = useState(false)
 
@@ -74,6 +79,16 @@ export default function App() {
           <p className="loading" role="status">Loading homes…</p>
         ) : view === 'matched' ? (
           <Matched listings={listings} prefs={prefs} decisions={decisions} onOpenDiscover={() => go('discover')} />
+        ) : view === 'settings' ? (
+          <Settings
+            listings={listings}
+            prefs={prefs}
+            onSavePrefs={(p) => {
+              savePreferences(p)
+              setPrefs(p)
+            }}
+            onOpenDiscover={() => go('discover')}
+          />
         ) : (
           <Discover
             listings={listings}

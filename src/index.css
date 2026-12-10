@@ -440,6 +440,79 @@ footer strong { color: var(--ink); font-weight: 640; }
 .match-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; align-items: start; }
 
 @media (max-width: 640px) {
-  .tab { padding-inline: 8px; }
+  .appbar-row { gap: 10px; padding-inline: 16px; }
+  .brand { gap: 8px; }
+  .brand img { width: 68px; }
+  .brand span { padding-left: 8px; font-size: 15px; }
+  .tabs { margin-left: 0; gap: 0; }
+  .tab { padding-inline: 7px; }
+  .appbar-settings { flex: none; min-width: 38px; justify-content: center; }
   .home-name { font-size: 21px; }
+}
+@media (max-width: 359px) {
+  .brand span { display: none; }
+}
+
+/* Matched grid cards + detail dialog */
+.home-card.clickable { position: relative; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.home-card.clickable:hover { border-color: var(--line-firm); box-shadow: 0 4px 14px rgba(32, 35, 33, .1); }
+.home-card.clickable:has(.home-open:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
+.home-open {
+  border: 0; background: none; padding: 0; margin: 0;
+  font: inherit; color: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;
+}
+.home-open:focus-visible { outline: none; }
+.home-open::after { content: ''; position: absolute; inset: 0; }
+.home-card.clickable .home-builder a { position: relative; z-index: 1; }
+
+.home-detail { display: grid; gap: 16px; margin-top: 18px; }
+.home-sec { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.home-detail p { margin: 0; font-size: 14px; }
+.home-links { display: flex; flex-wrap: wrap; gap: 8px; }
+
+html:has(dialog[open]) { overflow: hidden; }
+.home-dialog {
+  width: min(1000px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0; border: 0; background: transparent; overflow: auto; color: inherit;
+}
+.home-dialog::backdrop { background: rgba(32, 35, 33, .55); }
+.home-dialog-close { position: absolute; top: 10px; right: 10px; z-index: 3; background: var(--paper); border: 1px solid var(--line-strong); min-width: 36px; min-height: 36px; justify-content: center; }
+.home-dialog > .home-card { position: relative; }
+
+/* Settings */
+.settings { max-width: 720px; margin: 0 auto; display: grid; gap: 24px; }
+.settings-fields { display: grid; gap: 16px; }
+.settings-note { margin: 0; font-size: 13px; color: var(--muted); }
+.field { display: grid; gap: 5px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.field > span, .field > legend { font-size: 13px; font-weight: 600; color: var(--muted); padding: 0; }
+.field small { font-size: 12px; color: var(--soft); }
+.field input[type='text'], .field input[type='email'], .field input[type='number'], .field textarea {
+  width: 100%; box-sizing: border-box; min-height: 38px; padding: 8px 10px;
+  border: 1px solid var(--line-strong); border-radius: 7px; background: var(--paper);
+  font: inherit; color: var(--ink);
+}
+.field textarea { resize: vertical; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.check { position: relative; }
+.check input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.check span {
+  display: inline-block; padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: 600;
+  background: var(--tag-bg); color: var(--tag-ink); border: 1px solid transparent;
+}
+.check input:checked + span { background: var(--yellow-bg); color: var(--yellow-ink); border-color: var(--yellow); }
+.check input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+.settings-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.settings-count { margin: 0; font-size: 13.5px; font-weight: 600; }
+.settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.settings-error { color: #9b1c1c; font-size: 13.5px; font-weight: 560; }
+.settings-error ul { margin: 0; padding-left: 18px; }
+.settings-saved { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-weight: 600; font-size: 14px; }
+
+@media (max-width: 640px) {
+  .field-row { grid-template-columns: 1fr; gap: 16px; }
+  .field input[type='text'], .field input[type='email'], .field input[type='number'], .field textarea { font-size: 16px; }
+  .home-dialog { width: 100vw; max-width: 100vw; max-height: 100dvh; margin: 0; }
+  .home-dialog > .home-card { border-radius: 0; }
 }
