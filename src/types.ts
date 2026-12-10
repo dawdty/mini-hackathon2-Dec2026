@@ -26,6 +26,8 @@ export interface Community {
   city: string | null
   county: string | null
   zip: string | null
+  lat: number | null
+  lng: number | null
   image_url: string | null
   url: string | null
 }
@@ -41,6 +43,10 @@ export interface Listing {
   state: string | null
   zip: string | null
   lot: string | null
+  lat: number | null
+  lng: number | null
+  /** Lot size in square feet. Not scraped yet, so absent from listings.json today. */
+  lot_sqft?: number | null
   price: number | null
   was_price: number | null
   beds: number | null
@@ -65,14 +71,46 @@ export interface Range {
 
 export type Decision = 'accept' | 'reject'
 
+/** Where the buyer wants to live: a city and how far from it they would go. */
+export interface SearchArea {
+  city: string
+  /** 0 means this city only. */
+  radiusMiles: number
+  /** City center, averaged from listing coordinates; null while the data has none. */
+  lat: number | null
+  lng: number | null
+}
+
+/** Match criteria, one per preference question. */
+export type PriorityKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'notes'
+/** How much a criterion counts; 'must' also excludes homes that clearly miss it. */
+export type Priority = 'low' | 'normal' | 'high' | 'must'
+export type Strictness = 'relaxed' | 'balanced' | 'strict'
+
 export interface Preferences {
   budget: Range
-  cities: string[]
+  area: SearchArea | null
   homeTypes: string[]
   beds: Range
   baths: Range
   sqft: Range
-  acreage?: Range
+  /** Lot size in acres; set only when a chosen home type can have a yard. */
+  acreage: Range | null
   stages: ListingType[]
   notes: string
+  /** A missing key means 'normal'. */
+  priorities: Partial<Record<PriorityKey, Priority>>
+  /** How much credit near misses and unknown values get. */
+  strictness: Strictness
+}
+
+/** An account kept in this browser. The password is stored only as a salted hash. */
+export interface Account {
+  name: string
+  email: string
+  /** Ten digits, no punctuation. */
+  phone: string
+  username: string
+  passwordSalt: string
+  passwordHash: string
 }

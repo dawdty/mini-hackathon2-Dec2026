@@ -2,7 +2,9 @@ import { useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
 import type { Listing } from '../types'
 import { STAGE_LABEL, fmtMoney, fmtNum } from '../match'
+import type { MatchScore } from '../match'
 import { humanize } from '../prefs'
+import { homeTypeLabel } from '../options'
 
 interface Props {
   listing: Listing
@@ -10,6 +12,8 @@ interface Props {
   reasons?: string[]
   /** 'ai' shows the sparkle; 'loading' dims the rule-based bullets while the summary is written. */
   reasonsStatus?: 'loading' | 'ai' | 'fallback'
+  /** 0–100 preference match shown right of the name. */
+  match?: MatchScore
   compact?: boolean
   /** Makes the whole card open details (grid cards). */
   onOpen?: () => void
@@ -44,7 +48,7 @@ function HomeDetail({ l }: { l: Listing }) {
   if (l.baths != null) rows.push(['Baths', fmtNum(l.baths)])
   if (l.sqft != null) rows.push(['Sq ft', l.sqft.toLocaleString('en-US')])
   if (l.stories != null) rows.push(['Stories', fmtNum(l.stories)])
-  if (l.home_type) rows.push(['Home type', humanize(l.home_type)])
+  if (l.home_type) rows.push(['Home type', homeTypeLabel(l.home_type)])
   rows.push(['Stage', STAGE_LABEL[l.listing_type]])
   if (l.move_in_date) rows.push(['Move-in date', l.move_in_date])
   if (l.lot) rows.push(['Lot', l.lot])
@@ -124,7 +128,11 @@ function HomeDetail({ l }: { l: Listing }) {
   )
 }
 
-export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, className, style, onOpen, detail }: Props) {
+function matchSummary(m: MatchScore): string {
+  return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}${c.priority === 'normal' ? '' : ` (${c.priority})`}`).join(', ')
+}
+
+export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style, onOpen, detail }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -136,6 +144,7 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
     ? [l.lot, l.community?.name].filter(Boolean).join(' · ') || place || 'Address to be announced'
     : `${l.address}${place ? `, ${place}` : ''}`
   const subAddress = noStreet && place && (l.lot || l.community) ? place : null
+  const summary = match ? matchSummary(match) : undefined
 
   const bubbles = [
     l.beds != null && `${fmtNum(l.beds)} bd`,
@@ -160,15 +169,22 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
       </div>
 
       <div className="home-body">
-        <h2 className="home-name">
-          {onOpen ? (
-            <button type="button" className="home-open" onClick={onOpen} aria-label={`View details for ${name}`}>
-              {name}
-            </button>
-          ) : (
-            name
+        <div className="home-title">
+          <h2 className="home-name">
+            {onOpen ? (
+              <button type="button" className="home-open" onClick={onOpen} aria-label={`View details for ${name}`}>
+                {name}
+              </button>
+            ) : (
+              name
+            )}
+          </h2>
+          {match && (
+            <span className="match-score" data-tier={match.score >= 85 ? 'high' : match.score >= 70 ? 'mid' : 'low'} title={summary} role="img" aria-label={summary}>
+              {match.score}% match
+            </span>
           )}
-        </h2>
+        </div>
         <h3 className="home-address">{address}</h3>
         {subAddress && <p className="home-sub">{subAddress}</p>}
 

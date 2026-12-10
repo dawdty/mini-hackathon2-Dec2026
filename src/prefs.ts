@@ -1,34 +1,37 @@
-import type { Preferences } from './types'
+import { readJSON, userKey, writeJSON } from './storage'
+import type { Decision, Preferences } from './types'
 
+/** The wizard's starting values; `area`, `homeTypes`, `stages` have no sensible default and must be chosen. */
 export const DEFAULT_PREFERENCES: Preferences = {
   budget: { min: 300_000, max: 550_000 },
-  cities: ['Raleigh', 'Cary', 'Apex', 'Wake Forest', 'Clayton'],
-  homeTypes: ['single_family', 'townhome'],
+  area: null,
+  homeTypes: [],
   beds: { min: 3, max: 5 },
   baths: { min: 2, max: 4 },
   sqft: { min: 1500, max: 3200 },
-  stages: ['move_in_ready', 'under_construction', 'plan'],
+  acreage: null,
+  stages: [],
   notes: '',
+  priorities: {},
+  strictness: 'balanced',
 }
 
-/** Preferences saved by the (future) questionnaire, else a realistic default. */
-export function loadPreferences(): Preferences {
-  try {
-    const raw = localStorage.getItem('prefs')
-    if (raw) return { ...DEFAULT_PREFERENCES, ...(JSON.parse(raw) as Partial<Preferences>) }
-  } catch {
-    // unreadable storage or bad JSON: use defaults
-  }
-  return DEFAULT_PREFERENCES
+/** This account's saved preferences, or null before the wizard has been completed. Fields added later fall back to defaults. */
+export function loadPreferences(username: string): Preferences | null {
+  const saved = readJSON<Partial<Preferences> | null>(userKey(username, 'prefs'), null)
+  return saved && { ...DEFAULT_PREFERENCES, ...saved }
 }
 
-export function savePreferences(p: Preferences): void {
-  try {
-    localStorage.setItem('prefs', JSON.stringify(p))
-  } catch {
-    // storage unavailable: preferences just won't persist
-  }
-}
+export const savePreferences = (username: string, p: Preferences) => writeJSON(userKey(username, 'prefs'), p)
+
+export const loadDecisions = (username: string) => readJSON<Record<number, Decision>>(userKey(username, 'decisions'), {})
+
+export const saveDecisions = (username: string, d: Record<number, Decision>) => writeJSON(userKey(username, 'decisions'), d)
+
+/** Accepted homes the account has not looked at on the Matched tab yet. */
+export const loadUnseen = (username: string) => readJSON<number>(userKey(username, 'unseen'), 0)
+
+export const saveUnseen = (username: string, n: number) => writeJSON(userKey(username, 'unseen'), n)
 
 /** `single_family` → `Single family`. */
 export function humanize(s: string): string {

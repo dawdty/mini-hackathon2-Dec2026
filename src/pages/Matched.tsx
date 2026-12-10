@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import HomeCard from '../components/HomeCard'
-import { explainMatch, rankListings } from '../match'
+import { explainMatch, matchScore, rankListings } from '../match'
 import type { Decision, Listing, Preferences } from '../types'
 
 interface Props {
@@ -12,14 +12,17 @@ interface Props {
 
 export default function Matched({ listings, prefs, decisions, onOpenDiscover }: Props) {
   const accepted = useMemo(
-    () => rankListings(prefs, listings).filter((l) => decisions[l.id] === 'accept'),
+    () =>
+      rankListings(prefs, listings)
+        .filter((l) => decisions[l.id] === 'accept')
+        .map((l) => ({ l, m: matchScore(prefs, l) })),
     [prefs, listings, decisions],
   )
 
   const [openId, setOpenId] = useState<number | null>(null)
   const dialogRef = useRef<HTMLDialogElement>(null)
   const openerRef = useRef<HTMLElement | null>(null)
-  const selected = useMemo(() => accepted.find((l) => l.id === openId) ?? null, [accepted, openId])
+  const selected = useMemo(() => accepted.find(({ l }) => l.id === openId) ?? null, [accepted, openId])
   const hasSelected = selected !== null
 
   useEffect(() => {
@@ -57,10 +60,11 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
         {accepted.length} {accepted.length === 1 ? 'home' : 'homes'} you accepted.
       </p>
       <div className="match-grid">
-        {accepted.map((l) => (
+        {accepted.map(({ l, m }) => (
           <HomeCard
             key={l.id}
             listing={l}
+            match={m}
             compact
             onOpen={() => {
               openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
@@ -72,7 +76,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
       <dialog
         ref={dialogRef}
         className="home-dialog"
-        aria-label={selected ? `${selected.plan_name ?? selected.community?.name ?? 'Home'} details` : undefined}
+        aria-label={selected ? `${selected.l.plan_name ?? selected.l.community?.name ?? 'Home'} details` : undefined}
         onCancel={(e) => {
           e.preventDefault()
           closeDialog()
@@ -89,7 +93,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
                 <path d="M6 6l12 12M18 6 6 18" />
               </svg>
             </button>
-            <HomeCard listing={selected} reasons={explainMatch(prefs, selected)} detail />
+            <HomeCard listing={selected.l} match={selected.m} reasons={explainMatch(prefs, selected.l)} detail />
           </>
         )}
       </dialog>

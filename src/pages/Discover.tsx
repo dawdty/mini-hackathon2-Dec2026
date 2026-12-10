@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import HomeCard from '../components/HomeCard'
-import { rankListings } from '../match'
+import { matchScore, rankListings } from '../match'
 import { prefetchWhy, useWhy } from '../why'
 import type { Decision, Listing, Preferences } from '../types'
 
@@ -67,7 +67,7 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
           <h1>You've seen every match</h1>
           <p className="lead">
             {ranked.length === 0
-              ? 'No homes fit your preferences yet. Widen your budget or cities to see more.'
+              ? 'No homes fit your preferences yet. Widen your budget or search area to see more.'
               : 'There are no more homes that fit your preferences right now. Check back soon, or review the ones you accepted.'}
           </p>
           <button className="btn primary" type="button" onClick={onOpenMatched}>
@@ -97,6 +97,7 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
             <HomeCard
               key={l.id}
               listing={l}
+              match={matchScore(prefs, l)}
               reasons={isTop ? reasons : undefined}
               reasonsStatus={isTop ? status : undefined}
               className={`deck-card ${cls}`}
