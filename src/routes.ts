@@ -1,6 +1,6 @@
-export type Route = 'signup' | 'login' | 'preferences' | 'discover' | 'matched'
+export type Route = 'signup' | 'login' | 'preferences' | 'discover' | 'matched' | 'settings'
 
-const ROUTES: readonly Route[] = ['signup', 'login', 'preferences', 'discover', 'matched']
+const ROUTES: readonly Route[] = ['signup', 'login', 'preferences', 'discover', 'matched', 'settings']
 
 export const routeHash = (r: Route) => `#/${r}`
 

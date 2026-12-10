@@ -51,7 +51,8 @@ function compactListing(l: Listing) {
 function compactPrefs(p: Preferences) {
   return compact({
     budget: p.budget,
-    cities: p.cities,
+    area: p.area ? { city: p.area.city, radiusMiles: p.area.radiusMiles } : null,
+    acreage: p.acreage,
     homeTypes: p.homeTypes,
     beds: p.beds,
     baths: p.baths,

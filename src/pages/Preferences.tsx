@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import ChoiceGroup from '../components/ChoiceGroup'
 import CityPicker from '../components/CityPicker'
+import PrioritiesStep from '../components/PrioritiesStep'
 import PrefsSummary from '../components/PrefsSummary'
 import RangeSlider from '../components/RangeSlider'
 import WizardNav from '../components/WizardNav'
@@ -31,6 +32,7 @@ const TITLE: Record<StepId, string> = {
   acreage: 'Acreage?',
   stages: 'Which of the following are you looking for?',
   notes: 'Please list any additional needs or wants',
+  priorities: 'What matters most?',
   summary: 'Here’s what we got',
 }
 
@@ -38,7 +40,7 @@ const TITLE: Record<StepId, string> = {
 export function activeSteps(draft: Prefs, withWelcome: boolean): StepId[] {
   const steps: StepId[] = ['budget', 'location', 'homeType', 'beds', 'baths', 'sqft']
   if (hasYardType(draft.homeTypes)) steps.push('acreage')
-  steps.push('stages', 'notes', 'summary')
+  steps.push('stages', 'notes', 'priorities', 'summary')
   return withWelcome ? ['welcome', ...steps] : steps
 }
 
@@ -226,6 +228,8 @@ export default function Preferences({ listings, saved, onConfirm }: Props) {
               </p>
             </div>
           )}
+
+          {step === 'priorities' && <PrioritiesStep prefs={draft} onChange={patch} />}
 
           {step === 'summary' && <PrefsSummary prefs={draft} matchCount={matchCount} onEdit={edit} />}
         </div>

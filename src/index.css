@@ -406,6 +406,13 @@ footer strong { color: var(--ink); font-weight: 640; }
 }
 .home-img-empty svg { width: 48px; height: 48px; }
 .home-body { padding: 16px 18px 18px; }
+.home-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.home-title .home-name { min-width: 0; overflow-wrap: anywhere; }
+.match-score { flex: none; padding: 4px 10px; border-radius: 999px; font: 650 13px/1.2 var(--font); font-variant-numeric: tabular-nums; white-space: nowrap; border: 1px solid transparent; }
+.match-score[data-tier="high"] { background: var(--yellow); color: #252617; }
+.match-score[data-tier="mid"] { background: var(--yellow-bg); color: var(--yellow-ink); border-color: var(--yellow-line); }
+.match-score[data-tier="low"] { background: var(--tag-bg); color: var(--tag-ink); }
+.home-card.compact .match-score { font-size: 12px; padding: 3px 9px; }
 .home-name { margin: 0; font-size: 24px; font-weight: 650; line-height: 1.15; letter-spacing: -0.03em; }
 .home-address { margin: 4px 0 0; font-size: 15px; font-weight: 500; color: var(--muted); letter-spacing: -0.01em; }
 .home-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--soft); }
@@ -715,4 +722,61 @@ footer strong { color: var(--ink); font-weight: 640; }
   .seg span { width: 100%; justify-content: center; }
   .wizard-nav .btn { padding-inline: 14px; }
   .wizard-body { min-height: 0; }
+}
+
+/* Priorities step */
+.priority-list { display: grid; gap: 14px; margin-bottom: 26px; }
+.priority-row .field-label { font-weight: 600; color: var(--ink); }
+.priority-row .segmented-row, .priority-strict .segmented-row { display: grid; gap: 6px; }
+.priority-row .segmented-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.priority-strict .segmented-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.priority-row .seg span, .priority-strict .seg span { width: 100%; justify-content: center; padding: 0 6px; }
+.priority-strict { padding-top: 20px; border-top: 1px solid var(--line); }
+.priority-strict .field-label { font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) {
+  .priority-row .seg span { font-size: 13px; padding: 0 2px; }
+}
+@media (max-width: 359px) {
+  .brand span { display: none; }
+}
+
+/* Matched grid cards + detail dialog */
+.home-card.clickable { position: relative; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.home-card.clickable:hover { border-color: var(--line-firm); box-shadow: 0 4px 14px rgba(32, 35, 33, .1); }
+.home-card.clickable:has(.home-open:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
+.home-open {
+  border: 0; background: none; padding: 0; margin: 0;
+  font: inherit; color: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;
+}
+.home-open:focus-visible { outline: none; }
+.home-open::after { content: ''; position: absolute; inset: 0; }
+.home-card.clickable .home-builder a { position: relative; z-index: 1; }
+
+.home-detail { display: grid; gap: 16px; margin-top: 18px; }
+.home-sec { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.home-detail p { margin: 0; font-size: 14px; }
+.home-links { display: flex; flex-wrap: wrap; gap: 8px; }
+
+html:has(dialog[open]) { overflow: hidden; }
+.home-dialog {
+  width: min(1000px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0; border: 0; background: transparent; overflow: auto; color: inherit;
+}
+.home-dialog::backdrop { background: rgba(32, 35, 33, .55); }
+.home-dialog-close { position: absolute; top: 10px; right: 10px; z-index: 3; background: var(--paper); border: 1px solid var(--line-strong); min-width: 36px; min-height: 36px; justify-content: center; }
+.home-dialog > .home-card { position: relative; }
+
+/* Settings */
+.settings { max-width: 720px; margin: 0 auto; display: grid; gap: 24px; }
+.settings-fields { display: grid; gap: 16px; }
+.settings-note { margin: 0; font-size: 13px; color: var(--muted); }
+.settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.settings-count { margin: 0; font-size: 13.5px; font-weight: 600; }
+.settings .facts { margin: 0; }
+.settings-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+
+@media (max-width: 640px) {
+  .home-dialog { width: 100vw; max-width: 100vw; max-height: 100dvh; margin: 0; }
+  .home-dialog > .home-card { border-radius: 0; }
 }

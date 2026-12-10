@@ -12,10 +12,15 @@ export const DEFAULT_PREFERENCES: Preferences = {
   acreage: null,
   stages: [],
   notes: '',
+  priorities: {},
+  strictness: 'balanced',
 }
 
-/** This account's saved preferences, or null before the wizard has been completed. */
-export const loadPreferences = (username: string) => readJSON<Preferences | null>(userKey(username, 'prefs'), null)
+/** This account's saved preferences, or null before the wizard has been completed. Fields added later fall back to defaults. */
+export function loadPreferences(username: string): Preferences | null {
+  const saved = readJSON<Partial<Preferences> | null>(userKey(username, 'prefs'), null)
+  return saved && { ...DEFAULT_PREFERENCES, ...saved }
+}
 
 export const savePreferences = (username: string, p: Preferences) => writeJSON(userKey(username, 'prefs'), p)
 
@@ -27,3 +32,9 @@ export const saveDecisions = (username: string, d: Record<number, Decision>) => 
 export const loadUnseen = (username: string) => readJSON<number>(userKey(username, 'unseen'), 0)
 
 export const saveUnseen = (username: string, n: number) => writeJSON(userKey(username, 'unseen'), n)
+
+/** `single_family` → `Single family`. */
+export function humanize(s: string): string {
+  const t = s.replace(/_/g, ' ')
+  return t.charAt(0).toUpperCase() + t.slice(1)
+}

@@ -1,14 +1,7 @@
 import { distanceMiles, withinArea } from './geo'
-import type { Listing, ListingType, Preferences, Range } from './types'
+import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, Strictness } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
-
-/** 1 at the middle of the range, 0.6 at its edges. */
-function centrality(v: number, r: Range): number {
-  const half = (r.max - r.min) / 2
-  if (half <= 0) return 1
-  return 1 - 0.4 * Math.min(1, Math.abs(v - (r.min + r.max) / 2) / half)
-}
 
 export const hasImage = (l: Listing) => !!(l.image_url || l.community?.image_url)
 
@@ -40,43 +33,123 @@ export function listingAcres(l: Listing): number | null {
   return typeof l.lot_sqft === 'number' ? l.lot_sqft / SQFT_PER_ACRE : null
 }
 
-/** True when a known value violates the preferences. Unknown (null) values never disqualify. */
-function excluded(prefs: Preferences, l: Listing): boolean {
-  if (l.price != null && !inRange(l.price, prefs.budget)) return true
-  if (l.beds != null && !inRange(l.beds, prefs.beds)) return true
-  if (l.baths != null && !inRange(l.baths, prefs.baths)) return true
-  if (l.sqft != null && !inRange(l.sqft, prefs.sqft)) return true
-  if (prefs.area && withinArea(prefs.area, l) === false) return true
-  const acres = listingAcres(l)
-  if (prefs.acreage && acres != null && !inRange(acres, prefs.acreage)) return true
-  if (l.home_type != null && prefs.homeTypes.length && !prefs.homeTypes.includes(l.home_type)) return true
-  if (prefs.stages.length && !prefs.stages.includes(l.listing_type)) return true
-  return false
+export type CriterionKey = PriorityKey
+export interface CriterionResult {
+  key: CriterionKey
+  label: string
+  /** Effective weight: base weight × priority multiplier. */
+  weight: number
+  priority: Priority
+  /** 0–1, or null when the builder did not say. */
+  fit: number | null
+}
+export interface MatchScore {
+  /** 0–100 */
+  score: number
+  /** Criteria the user expressed a preference for (skipped ones are absent). */
+  criteria: CriterionResult[]
+  unknown: number
 }
 
-/** Higher is better; 0 for a listing with nothing known to match. Known-and-fitting values earn points, null earns none. */
-export function scoreListing(prefs: Preferences, l: Listing): number {
-  let s = 0
-  if (l.price != null) s += 25 * centrality(l.price, prefs.budget)
-  if (l.beds != null) s += 15 * centrality(l.beds, prefs.beds)
-  if (l.baths != null) s += 10 * centrality(l.baths, prefs.baths)
-  if (l.sqft != null) s += 15 * centrality(l.sqft, prefs.sqft)
-  if (prefs.area && withinArea(prefs.area, l) === true) s += 10
-  const acres = listingAcres(l)
-  if (prefs.acreage && acres != null) s += 5 * centrality(acres, prefs.acreage)
-  if (l.home_type != null && prefs.homeTypes.includes(l.home_type)) s += 10
-  if (prefs.stages.includes(l.listing_type)) s += 5
-  s += Math.min(10, matchedNoteWords(prefs, l).length * 4)
-  if (l.incentives) s += 2
-  return s
+interface StrictnessConfig {
+  /** Fit at a range edge; inside the range it rises to 1 only in the sweet spot. */
+  edgeFit: number
+  /** Multiplier on out-of-range tolerances. */
+  tolerance: number
+  unknownCredit: number
+}
+const STRICTNESS: Record<Strictness, StrictnessConfig> = {
+  relaxed: { edgeFit: 0.85, tolerance: 1.5, unknownCredit: 0.4 },
+  balanced: { edgeFit: 0.7, tolerance: 1, unknownCredit: 0.3 },
+  strict: { edgeFit: 0.55, tolerance: 0.5, unknownCredit: 0.2 },
+}
+const PRIORITY_MULTIPLIER: Record<Priority, number> = { low: 0.5, normal: 1, high: 2, must: 2 }
+/** A known-but-imperfect must-have keeps a home out of the top pill band. */
+const MUST_CAP = 89
+
+/** Full-credit zone inside the range, as fractions of its width. */
+type SweetSpot = [lo: number, hi: number]
+const MIDDLE: SweetSpot = [0.4, 0.6]
+const LOW_END: SweetSpot = [0, 0.3]
+
+/** Tolerance beyond the violated bound where fit reaches 0 (`pct`: share of that bound; `abs`: units). */
+type Tolerance = { pct: number } | { abs: number }
+
+/**
+ * 1 inside the sweet spot, easing to cfg.edgeFit at the range edges, then to 0 at `tol` beyond the bound.
+ * Being merely in range is not a perfect match: that is what keeps 100% rare.
+ */
+function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance, cfg: StrictnessConfig): number {
+  if (!inRange(v, r)) {
+    const bound = v < r.min ? r.min : r.max
+    const t = ('pct' in tol ? bound * tol.pct : tol.abs) * cfg.tolerance
+    return t > 0 ? Math.max(0, cfg.edgeFit * (1 - Math.abs(v - bound) / t)) : 0
+  }
+  const width = r.max - r.min
+  if (width <= 0) return 1
+  const lo = r.min + sweet[0] * width
+  const hi = r.min + sweet[1] * width
+  if (v >= lo && v <= hi) return 1
+  const [edge, start] = v < lo ? [r.min, lo] : [r.max, hi]
+  return start === edge ? 1 : 1 - (1 - cfg.edgeFit) * (Math.abs(v - start) / Math.abs(edge - start))
 }
 
-/** Listings that do not conflict with the preferences, best first; ties put homes with a photo first. */
+/**
+ * 0–100 preference match: weighted mean of per-question fits (design.md Preferences 1–9). Questions the user left
+ * open are skipped; unknown listing values (null) earn UNKNOWN_CREDIT but still count, so sparse rows score low.
+ * Range questions give full credit only in a sweet spot (see rangeScore). Acreage stays unknown (null) until listings carry a lot-size field.
+ */
+export function matchScore(prefs: Preferences, l: Listing): MatchScore {
+  const cfg = STRICTNESS[prefs.strictness] ?? STRICTNESS.balanced
+  const criteria: CriterionResult[] = []
+  const add = (key: CriterionKey, label: string, base: number, fit: number | null) => {
+    const priority = prefs.priorities[key] ?? 'normal'
+    criteria.push({ key, label, weight: base * PRIORITY_MULTIPLIER[priority], priority, fit })
+  }
+  // A must-have range gets no tolerance: any value outside it scores 0 and drops the home.
+  const ranged = (key: CriterionKey, label: string, weight: number, v: number | null, r: Range, sweet: SweetSpot, tol: Tolerance) =>
+    add(key, label, weight, v == null ? null : rangeScore(v, r, sweet, prefs.priorities[key] === 'must' ? { abs: 0 } : tol, cfg))
+
+  // Budget: full credit in the cheaper 30% of the range; nearing the max costs points.
+  ranged('budget', 'Budget', 25, l.price, prefs.budget, LOW_END, { pct: 0.15 })
+  if (prefs.area) {
+    const inArea = withinArea(prefs.area, l)
+    add('location', 'Location', 15, inArea == null ? null : inArea ? 1 : 0)
+  }
+  if (prefs.homeTypes.length) add('homeType', 'Home type', 10, l.home_type == null ? null : prefs.homeTypes.includes(l.home_type) ? 1 : 0)
+  ranged('beds', 'Beds', 15, l.beds, prefs.beds, MIDDLE, { abs: 1 })
+  ranged('baths', 'Baths', 10, l.baths, prefs.baths, MIDDLE, { abs: 1 })
+  ranged('sqft', 'Square feet', 15, l.sqft, prefs.sqft, MIDDLE, { pct: 0.15 })
+  if (prefs.acreage) ranged('acreage', 'Acreage', 10, listingAcres(l), prefs.acreage, MIDDLE, { pct: 0.25 })
+  if (prefs.stages.length) add('stage', 'Stage', 5, prefs.stages.includes(l.listing_type) ? 1 : 0)
+  const words = noteWords(prefs.notes)
+  if (words.length) add('notes', 'Additional needs', 5, Math.min(1, matchedNoteWords(prefs, l).length / Math.min(3, words.length)))
+
+  let num = 0
+  let den = 0
+  let unknown = 0
+  let capped = false
+  for (const c of criteria) {
+    den += c.weight
+    if (c.fit == null) unknown++
+    else if (c.priority === 'must' && c.fit < 1) capped = true
+    num += c.weight * (c.fit ?? cfg.unknownCredit)
+  }
+  // Floor, not round: 99.6 is not a perfect match.
+  const raw = den ? Math.floor((100 * num) / den) : 0
+  return { score: capped ? Math.min(raw, MUST_CAP) : raw, criteria, unknown }
+}
+
+/**
+ * Listings worth showing, best match first; ties put homes with a photo first. A home is dropped when any criterion
+ * other than notes scores 0: a known pick it misses, or a range value beyond its tolerance (none for must-haves).
+ * Near misses stay, scored lower.
+ */
 export function rankListings(prefs: Preferences, listings: Listing[]): Listing[] {
   return listings
-    .filter((l) => !excluded(prefs, l))
-    .map((l) => ({ l, s: scoreListing(prefs, l), img: hasImage(l) ? 1 : 0 }))
-    .sort((a, b) => b.s - a.s || b.img - a.img || a.l.id - b.l.id)
+    .map((l) => ({ l, m: matchScore(prefs, l), img: hasImage(l) ? 1 : 0 }))
+    .filter((x) => x.m.criteria.every((c) => c.key === 'notes' || c.fit !== 0))
+    .sort((a, b) => b.m.score - a.m.score || b.img - a.img || a.l.id - b.l.id)
     .map((x) => x.l)
 }
 

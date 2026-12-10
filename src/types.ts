@@ -81,6 +81,12 @@ export interface SearchArea {
   lng: number | null
 }
 
+/** Match criteria, one per preference question. */
+export type PriorityKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'notes'
+/** How much a criterion counts; 'must' also excludes homes that clearly miss it. */
+export type Priority = 'low' | 'normal' | 'high' | 'must'
+export type Strictness = 'relaxed' | 'balanced' | 'strict'
+
 export interface Preferences {
   budget: Range
   area: SearchArea | null
@@ -92,6 +98,10 @@ export interface Preferences {
   acreage: Range | null
   stages: ListingType[]
   notes: string
+  /** A missing key means 'normal'. */
+  priorities: Partial<Record<PriorityKey, Priority>>
+  /** How much credit near misses and unknown values get. */
+  strictness: Strictness
 }
 
 /** An account kept in this browser. The password is stored only as a salted hash. */

@@ -1,6 +1,6 @@
 import { icon } from './icon'
 
-export type View = 'discover' | 'matched'
+export type View = 'discover' | 'matched' | 'settings'
 
 interface Props {
   view: View
@@ -10,7 +10,7 @@ interface Props {
   onLogout: () => void
 }
 
-const TABS: { id: View; label: string }[] = [
+const TABS: { id: Exclude<View, 'settings'>; label: string }[] = [
   { id: 'discover', label: 'Discover' },
   { id: 'matched', label: 'Matched' },
 ]
@@ -44,14 +44,15 @@ export default function NavBar({ view, unseenMatches, userName, onLogout }: Prop
           <span className="appbar-user" title={userName}>
             {userName}
           </span>
-          <a className="btn ghost" href="#/preferences" aria-label="Edit preferences">
-            <svg {...icon}>
-              <path d="M2.5 4.5h6m3 0h2M2.5 11.5h2m3 0h6" />
-              <circle cx="10" cy="4.5" r="1.5" />
-              <circle cx="6" cy="11.5" r="1.5" />
-            </svg>
-            <span>Edit preferences</span>
-          </a>
+          {view !== 'settings' && (
+            <a className="btn ghost appbar-settings" href="#/settings" aria-label="Settings">
+              <svg {...icon}>
+                <circle cx="8" cy="8" r="2.2" />
+                <path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" />
+              </svg>
+              <span>Settings</span>
+            </a>
+          )}
           <button className="btn ghost" type="button" aria-label="Log out" onClick={onLogout}>
             <svg {...icon}>
               <path d="M6.5 2.5h-3v11h3M10 5l3 3-3 3M13 8H6" />

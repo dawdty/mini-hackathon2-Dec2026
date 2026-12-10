@@ -5,6 +5,7 @@ import Discover from './pages/Discover'
 import Login from './pages/Login'
 import Matched from './pages/Matched'
 import Preferences from './pages/Preferences'
+import Settings from './pages/Settings'
 import SignUp from './pages/SignUp'
 import { currentAccount, endSession, hasAccounts, startSession } from './auth'
 import { loadListings } from './data'
@@ -43,7 +44,7 @@ export default function App() {
     hasPrefs: session?.prefs != null,
     hasAccounts: hasAccounts(),
   })
-  const needsListings = route === 'preferences' || route === 'discover' || route === 'matched'
+  const needsListings = route === 'preferences' || route === 'discover' || route === 'matched' || route === 'settings'
 
   useEffect(() => {
     if (needsListings && !listings) loadListings().then(setListings, () => setError(true))
@@ -107,7 +108,7 @@ export default function App() {
     [username],
   )
 
-  const showNav = session !== null && (route === 'discover' || route === 'matched')
+  const showNav = session !== null && (route === 'discover' || route === 'matched' || route === 'settings')
 
   const body = () => {
     if (route === 'signup') return <SignUp onDone={signIn} />
@@ -134,6 +135,17 @@ export default function App() {
       return <Preferences key={session.account.username} listings={listings} saved={session.prefs} onConfirm={confirmPrefs} />
     }
     if (!session.prefs) return null
+    if (route === 'settings') {
+      return (
+        <Settings
+          account={session.account}
+          listings={listings}
+          prefs={session.prefs}
+          onEditPreferences={() => go('preferences')}
+          onOpenDiscover={() => go('discover')}
+        />
+      )
+    }
     return route === 'matched' ? (
       <Matched listings={listings} prefs={session.prefs} decisions={session.decisions} onOpenDiscover={() => go('discover')} />
     ) : (
