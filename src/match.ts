@@ -1,3 +1,4 @@
+import { distanceMiles, withinArea } from './geo'
 import type { Listing, ListingType, Preferences, Range } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
@@ -32,13 +33,22 @@ function matchedNoteWords(prefs: Preferences, l: Listing): string[] {
   return noteWords(prefs.notes).filter((w) => h.includes(w))
 }
 
+const SQFT_PER_ACRE = 43_560
+
+/** Lot size in acres, or null when the lot size is not known. */
+export function listingAcres(l: Listing): number | null {
+  return typeof l.lot_sqft === 'number' ? l.lot_sqft / SQFT_PER_ACRE : null
+}
+
 /** True when a known value violates the preferences. Unknown (null) values never disqualify. */
 function excluded(prefs: Preferences, l: Listing): boolean {
   if (l.price != null && !inRange(l.price, prefs.budget)) return true
   if (l.beds != null && !inRange(l.beds, prefs.beds)) return true
   if (l.baths != null && !inRange(l.baths, prefs.baths)) return true
   if (l.sqft != null && !inRange(l.sqft, prefs.sqft)) return true
-  if (l.city != null && prefs.cities.length && !prefs.cities.includes(l.city)) return true
+  if (prefs.area && withinArea(prefs.area, l) === false) return true
+  const acres = listingAcres(l)
+  if (prefs.acreage && acres != null && !inRange(acres, prefs.acreage)) return true
   if (l.home_type != null && prefs.homeTypes.length && !prefs.homeTypes.includes(l.home_type)) return true
   if (prefs.stages.length && !prefs.stages.includes(l.listing_type)) return true
   return false
@@ -51,7 +61,9 @@ export function scoreListing(prefs: Preferences, l: Listing): number {
   if (l.beds != null) s += 15 * centrality(l.beds, prefs.beds)
   if (l.baths != null) s += 10 * centrality(l.baths, prefs.baths)
   if (l.sqft != null) s += 15 * centrality(l.sqft, prefs.sqft)
-  if (l.city != null && prefs.cities.includes(l.city)) s += 10
+  if (prefs.area && withinArea(prefs.area, l) === true) s += 10
+  const acres = listingAcres(l)
+  if (prefs.acreage && acres != null) s += 5 * centrality(acres, prefs.acreage)
   if (l.home_type != null && prefs.homeTypes.includes(l.home_type)) s += 10
   if (prefs.stages.includes(l.listing_type)) s += 5
   s += Math.min(10, matchedNoteWords(prefs, l).length * 4)
@@ -77,6 +89,8 @@ export const STAGE_LABEL: Record<ListingType, string> = {
 export const fmtMoney = (n: number) => '$' + Math.round(n).toLocaleString('en-US')
 const fmtK = (n: number) => '$' + Math.round(n / 1000).toLocaleString('en-US') + 'k'
 export const fmtNum = (n: number) => String(Number.isInteger(n) ? n : +n.toFixed(1))
+/** Acres need two decimals: the slider steps by a quarter. */
+export const fmtAcre = (n: number) => String(+n.toFixed(2))
 
 function featureLabel(f: string): string | null {
   if (/\d/.test(f) || f.length > 28) return null
@@ -109,7 +123,12 @@ export function explainMatch(prefs: Preferences, l: Listing): string[] {
     out.push(`${l.sqft.toLocaleString('en-US')} sqft, within your ${prefs.sqft.min.toLocaleString('en-US')}–${prefs.sqft.max.toLocaleString('en-US')} range`)
   }
 
-  if (l.city && prefs.cities.includes(l.city)) out.push(`In ${l.city}, one of your picked cities`)
+  if (prefs.area && withinArea(prefs.area, l) === true) {
+    const miles = distanceMiles(prefs.area, l)
+    out.push(miles != null && prefs.area.radiusMiles > 0 ? `${Math.round(miles)} mi from ${prefs.area.city}` : `In ${prefs.area.city}, your chosen area`)
+  }
+  const acres = listingAcres(l)
+  if (prefs.acreage && acres != null && inRange(acres, prefs.acreage)) out.push(`${fmtAcre(acres)} acres, within your ${fmtAcre(prefs.acreage.min)}–${fmtAcre(prefs.acreage.max)} acre range`)
 
   if (l.listing_type === 'move_in_ready') {
     const d = l.move_in_date
