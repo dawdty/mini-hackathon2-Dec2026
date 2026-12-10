@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import NavBar from './components/NavBar'
 import type { View } from './components/NavBar'
+import Builders from './pages/Builders'
 import Discover from './pages/Discover'
 import Login from './pages/Login'
 import Matched from './pages/Matched'
@@ -44,7 +45,8 @@ export default function App() {
     hasPrefs: session?.prefs != null,
     hasAccounts: hasAccounts(),
   })
-  const needsListings = route === 'preferences' || route === 'discover' || route === 'matched' || route === 'settings'
+  const needsListings =
+    route === 'preferences' || route === 'discover' || route === 'matched' || route === 'settings' || route === 'builders'
 
   useEffect(() => {
     if (needsListings && !listings) loadListings().then(setListings, () => setError(true))
@@ -113,6 +115,7 @@ export default function App() {
   const body = () => {
     if (route === 'signup') return <SignUp onDone={signIn} />
     if (route === 'login') return <Login onDone={signIn} />
+    if (route === 'builders' && listings) return <Builders listings={listings} />
     if (error) {
       return (
         <section className="panel deck-empty">
