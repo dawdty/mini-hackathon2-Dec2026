@@ -8,8 +8,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.6812526,
+  "lng": -78.57046509999999,
   "status": "coming soon",
   "home_types": [
    "townhome"
@@ -28,6 +28,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/garner/40-at-white-oak",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://eastwood.nyc3.cdn.digitaloceanspaces.com/homes/01-eastwood-40-at-white-oak-th-build-6-1-front-cs-12-hr.jpg",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq24upd",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -35,8 +38,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -48,8 +54,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.9865466,
+  "lng": -78.9056469,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -66,6 +72,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_range_interpolated",
+  "geo_source": "google",
+  "geohash": "dnrusrn",
   "active_homes": 4,
   "builder": {
    "id": 119,
@@ -73,8 +82,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -104,6 +116,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/benson/alder-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 8,
   "builder": {
    "id": 188,
@@ -111,8 +126,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -124,8 +142,8 @@
   "county": null,
   "state": "NC",
   "zip": "27604",
-  "lat": null,
-  "lng": null,
+  "lat": 35.8229912,
+  "lng": -78.5137851,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -142,6 +160,9 @@
   "url": "https://garmanhomes.com/new-homes/nc/raleigh/allen-park",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq25v3k",
   "active_homes": 14,
   "builder": {
    "id": 75,
@@ -149,8 +170,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -162,8 +186,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5723195,
+  "lng": -78.5627061,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -180,6 +204,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq24k78",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -187,8 +214,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -200,8 +230,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5310597,
+  "lng": -79.16964759999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -218,6 +248,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/sanford/arbor-glen",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrdnkn",
   "active_homes": 9,
   "builder": {
    "id": 188,
@@ -225,8 +258,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -238,8 +274,8 @@
   "county": null,
   "state": "NC",
   "zip": "27704",
-  "lat": null,
-  "lng": null,
+  "lat": 36.0069188,
+  "lng": -78.8471535,
   "status": "now selling",
   "home_types": null,
   "price_from": 259990,
@@ -256,6 +292,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/aster-ridge",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnruvfc",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -263,8 +302,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -294,6 +336,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/angier/austin-meadows",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/49876-austin-meadows/498760000-austin-meadows-sf/adobestock_169557997.jpeg?sc=1&thn=1&w=336&rev=95b58d0e10c241beb678b6cc0f062ada&hash=1317BACF6CD28944AD7D857FE5DA3F2E",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -301,8 +346,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -314,8 +362,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.3090473,
+  "lng": -78.6379633,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -332,6 +380,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/dunn/avery-chase",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq20fec",
   "active_homes": 4,
   "builder": {
    "id": 188,
@@ -339,8 +390,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -352,8 +406,8 @@
   "county": null,
   "state": "NC",
   "zip": "27597",
-  "lat": null,
-  "lng": null,
+  "lat": 35.835235135927,
+  "lng": -78.294005320303,
   "status": "Now Selling Phase 4",
   "home_types": [
    "single_family",
@@ -376,6 +430,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/zebulon/barrington/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/9/8/Ral_Barrington_450-1_CjnJK8B.jpg",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq27f7s",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -383,8 +440,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -414,6 +474,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 6,
   "builder": {
    "id": 58,
@@ -421,8 +484,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -452,6 +518,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -459,8 +528,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -490,6 +562,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -497,8 +572,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -510,8 +588,8 @@
   "county": "Johnston",
   "state": "NC",
   "zip": "27597",
-  "lat": null,
-  "lng": null,
+  "lat": 35.7874866,
+  "lng": -78.3026306,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -562,6 +640,9 @@
   "url": "https://www.meritagehomes.com/state/nc/raleigh/barrow-meadows",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.meritagehomes.com/_next/image?url=https%3A%2F%2Fmhc-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F6b9c9b45fba745a5a73f3591db728d03%3Fv%3D2b0d90fd&w=3840&q=75",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq27d4v",
   "active_homes": 3,
   "builder": {
    "id": 138,
@@ -569,8 +650,11 @@
    "phone": "(919) 926-2600",
    "website": "http://www.meritagehomes.com/Raleigh",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.4,
+   "rating_count": 1822,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -582,8 +666,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.51211,
+  "lng": -78.5274281,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -602,6 +686,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/four-oaks/berea-farms",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://eastwood.nyc3.cdn.digitaloceanspaces.com/homes/berea-farms.png",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq24j0f",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -609,8 +696,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -622,8 +712,8 @@
   "county": null,
   "state": "NC",
   "zip": "27610",
-  "lat": null,
-  "lng": null,
+  "lat": 35.7586669,
+  "lng": -78.5635241,
   "status": "Coming soon",
   "home_types": [
    "townhome"
@@ -645,6 +735,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/raleigh/bethel-park-ridge/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/10/23/RAL_Bethel_Park_Ridge_Drone_10.jpg",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq25kjx",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -652,8 +745,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -665,8 +761,8 @@
   "county": "Wake",
   "state": "NC",
   "zip": "27592",
-  "lat": null,
-  "lng": null,
+  "lat": 35.5965833,
+  "lng": -78.7171946,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -724,6 +820,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/willow-spring/bexford",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/78648-bexford/786480000-bexford---single-family/bexford-lot-12-004.jpg?sc=1&thn=1&w=336&rev=4feaab7e59b54f07b67441fa90c1ae93&hash=921A2EAB2340481CDA08F0FB4F8B9216",
+  "geo_precision": "range_interpolated",
+  "geo_source": "google",
+  "geohash": "dq2488p",
   "active_homes": 4,
   "builder": {
    "id": 56,
@@ -731,8 +830,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -744,8 +846,8 @@
   "county": null,
   "state": "NC",
   "zip": "27610",
-  "lat": null,
-  "lng": null,
+  "lat": 35.7432314,
+  "lng": -78.63033229999999,
   "status": "now selling",
   "home_types": null,
   "price_from": 256990,
@@ -762,6 +864,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/biltmore",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq256dz",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -769,8 +874,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -782,8 +890,8 @@
   "county": null,
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.464168696087,
+  "lng": -78.831106233605,
   "status": "now selling",
   "home_types": null,
   "price_from": 318990,
@@ -800,6 +908,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/birchwood-trails",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dnrcy0h",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -807,8 +918,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -820,8 +934,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4755802,
+  "lng": -78.6106379,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -840,6 +954,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/benson/black-forest-pointe",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq21g4j",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -847,8 +964,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -860,8 +980,8 @@
   "county": "Wake County",
   "state": "NC",
   "zip": "27604",
-  "lat": null,
-  "lng": null,
+  "lat": 35.838417906404,
+  "lng": -78.520011661583,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -895,6 +1015,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/raleigh/blue-run/18154/7201-blue-run-lane/1743617/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/8/18/01-Front_Elevation.jpg?width=1920&height=1280&fit=bounds&ois=844da23",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq25vhp",
   "active_homes": 4,
   "builder": {
    "id": 38,
@@ -902,8 +1025,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -933,6 +1059,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/fuquay-varina/brantley-woods",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/49828-brantley-woods/498280000-brantley-woods/817_comice_pear_way_fuquay_varina-7.jpg?sc=1&thn=1&w=336&rev=c82994e791834b22b30981613b1a9af6&hash=DF85F9D9927722C6123ADD00378FC762",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -940,8 +1069,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -953,8 +1085,8 @@
   "county": null,
   "state": "NC",
   "zip": "27703",
-  "lat": null,
-  "lng": null,
+  "lat": 35.93669,
+  "lng": -78.77798100000001,
   "status": "now selling",
   "home_types": null,
   "price_from": 270990,
@@ -971,6 +1103,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/brooks-mill-edge-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrurq5",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -978,8 +1113,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -991,8 +1129,8 @@
   "county": null,
   "state": "NC",
   "zip": "27703",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9379627,
+  "lng": -78.7780829,
   "status": "now selling",
   "home_types": null,
   "price_from": 349990,
@@ -1009,6 +1147,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/brooks-mill-reserve-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrurq7",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -1016,8 +1157,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1047,6 +1191,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/coats/brookside/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/7/27/CHAR_RICHBURG_INTRIGUE_1010MARBLEPASSAGE_16_1.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -1054,8 +1201,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1067,8 +1217,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.7517187,
+  "lng": -78.3528133,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -1087,6 +1237,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/wendell/browning-mill",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq273h3",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -1094,8 +1247,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1107,8 +1263,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.7152629,
+  "lng": -78.6224625,
   "status": "model open",
   "home_types": null,
   "price_from": 279999,
@@ -1135,6 +1291,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/garner/buffalo-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq254vu",
   "active_homes": 10,
   "builder": {
    "id": 203,
@@ -1142,8 +1301,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -1155,8 +1317,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4343165,
+  "lng": -78.80951259999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -1173,6 +1335,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcwds",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -1180,8 +1345,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1211,6 +1379,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -1218,8 +1389,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1231,8 +1405,8 @@
   "county": null,
   "state": "NC",
   "zip": "27501",
-  "lat": null,
-  "lng": null,
+  "lat": 35.5281664,
+  "lng": -78.7380604,
   "status": "now selling",
   "home_types": null,
   "price_from": 344999,
@@ -1259,6 +1433,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/angier/camden-place",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq24078",
   "active_homes": 7,
   "builder": {
    "id": 203,
@@ -1266,8 +1443,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -1279,8 +1459,8 @@
   "county": null,
   "state": "NC",
   "zip": "27501",
-  "lat": null,
-  "lng": null,
+  "lat": 35.528144,
+  "lng": -78.73810999999999,
   "status": "now selling",
   "home_types": null,
   "price_from": 249999,
@@ -1305,6 +1485,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/angier/camden-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq24078",
   "active_homes": 6,
   "builder": {
    "id": 203,
@@ -1312,8 +1495,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -1325,8 +1511,8 @@
   "county": null,
   "state": "NC",
   "zip": "28334",
-  "lat": null,
-  "lng": null,
+  "lat": 35.3816544,
+  "lng": -78.67158409999999,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 350000,
@@ -1343,6 +1529,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/dunn/cameron-crossing/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/9/29/Untitled_design_6.png",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq213c1",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -1350,8 +1539,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1363,8 +1555,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.3914339,
+  "lng": -78.7828577,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -1381,6 +1573,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/lillington/cape-overlook",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcr6b",
   "active_homes": 10,
   "builder": {
    "id": 188,
@@ -1388,8 +1583,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1434,6 +1632,9 @@
   "url": "https://www.lennar.com/new-homes/north-carolina/raleigh/apex/carolina-springs-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://cdn.lennar.com/api/images/contentassets/9c07b38f55684837a2f5a0eda80a2a82/sun_emory_carolinasprings_rend_streetscape.jpg?d=20260625T170050",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 3,
   "builder": {
    "id": 119,
@@ -1441,8 +1642,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1454,8 +1658,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.6676261,
+  "lng": -78.3920928,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -1474,6 +1678,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/clayton/castlewood",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq26bjh",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -1481,8 +1688,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1494,8 +1704,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.8076155,
+  "lng": -78.3850787,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -1512,6 +1722,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq278q9",
   "active_homes": 4,
   "builder": {
    "id": 119,
@@ -1519,8 +1732,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1532,8 +1748,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5011007,
+  "lng": -78.6086294,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -1552,6 +1768,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/angier/cedar-ridge",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq21gny",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -1559,8 +1778,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1598,6 +1820,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://d2ewlgog9x726t.cloudfront.net/App/Models/Elevation/images/000/007/485/small/Untitled+design.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 93,
@@ -1605,8 +1830,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1618,8 +1846,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4939562,
+  "lng": -78.4204024,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -1636,6 +1864,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/smithfield/cheshire",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq21zt2",
   "active_homes": 4,
   "builder": {
    "id": 188,
@@ -1643,8 +1874,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1674,6 +1908,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 93,
@@ -1681,8 +1918,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1715,6 +1955,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/benson/connors-glen/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/10/23/RAL_Connor_Glen_Drone_3.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -1722,8 +1965,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1762,6 +2008,9 @@
   "url": "https://www.meritagehomes.com/state/nc/raleigh/country-lane-signature-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.meritagehomes.com/_next/image?url=https%3A%2F%2Fmhc-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F945e6719075f44cf8e9c463f73666a80%3Fv%3D18138f44&w=3840&q=75",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 138,
@@ -1769,8 +2018,11 @@
    "phone": "(919) 926-2600",
    "website": "http://www.meritagehomes.com/Raleigh",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.4,
+   "rating_count": 1822,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1782,8 +2034,8 @@
   "county": null,
   "state": "NC",
   "zip": "27520",
-  "lat": null,
-  "lng": null,
+  "lat": 35.576914663777,
+  "lng": -78.381936433038,
   "status": null,
   "home_types": [
    "single_family"
@@ -1810,6 +2062,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/crescent-mills-single-family",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/uve7ku44cm/webp/cms_RAL_CMSF_Macon_ELEV_Dusk.jpg_PPQm2We.jpg?w=764&h=305&crop=yes&quality=80",
+  "geo_precision": "non_exact",
+  "geo_source": "census",
+  "geohash": "dq262ks",
   "active_homes": 3,
   "builder": {
    "id": 14,
@@ -1817,8 +2072,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1830,8 +2088,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5161387,
+  "lng": -78.5673301,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -1850,6 +2108,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/mcgee-crossroads/daniel-farms",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq24h1t",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -1857,8 +2118,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1870,8 +2134,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.449148,
+  "lng": -78.790264,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -1888,6 +2152,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/lillington/dry-creek-village",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcxj6",
   "active_homes": 7,
   "builder": {
    "id": 188,
@@ -1895,8 +2162,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1908,8 +2178,8 @@
   "county": null,
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.538711,
+  "lng": -78.780824,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -1936,6 +2206,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/fuquay-varina/eagle-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/49859-eagle-creek/498590000-eagle-creek/1-custom-oak_blf_ct_lot_78-s0409-001.jpg?sc=1&thn=1&w=336&rev=036bbae3b5c044c9a764d362b68772a4&hash=4FC188DCB2A5BBBA92DA0BF866CDA2D4",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrfpm9",
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -1943,8 +2216,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -1956,8 +2232,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.7541109,
+  "lng": -78.3881866,
   "status": "models open",
   "home_types": null,
   "price_from": 371999,
@@ -1982,6 +2258,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/wendell/eagle-trace",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq272hz",
   "active_homes": 8,
   "builder": {
    "id": 203,
@@ -1989,8 +2268,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -2002,8 +2284,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.957758,
+  "lng": -78.458922,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -2020,6 +2302,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq2hw9g",
   "active_homes": 2,
   "builder": {
    "id": 119,
@@ -2027,8 +2312,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2040,8 +2328,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.7732608,
+  "lng": -78.87076210000001,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -2058,6 +2346,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrgt22",
   "active_homes": 4,
   "builder": {
    "id": 119,
@@ -2065,8 +2356,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2078,8 +2372,8 @@
   "county": null,
   "state": "NC",
   "zip": "27546",
-  "lat": null,
-  "lng": null,
+  "lat": 35.3918484,
+  "lng": -78.86340299999999,
   "status": "now selling",
   "home_types": null,
   "price_from": 259990,
@@ -2096,6 +2390,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/elyse-meadows",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcm6v",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -2103,8 +2400,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2116,8 +2416,8 @@
   "county": "Wake",
   "state": "NC",
   "zip": "27587",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9816093,
+  "lng": -78.48612399999999,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -2180,6 +2480,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/wake-forest/enclave-at-traditions-townhomes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://eastwood.nyc3.cdn.digitaloceanspaces.com/homes/eastwood-enclave-at-traditions-th-lots-34-37-cs-1213-hr-copy-denton.jpg",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hwn2",
   "active_homes": 22,
   "builder": {
    "id": 60,
@@ -2187,8 +2490,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2218,6 +2524,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-classic-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 49,
@@ -2225,8 +2534,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2256,6 +2568,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-tradition-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -2263,8 +2578,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2296,6 +2614,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-villa-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 49,
@@ -2303,8 +2624,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2334,6 +2658,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-classic-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/2d0d6fa6-149a-4593-8029-b5c97b388b01.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -2341,8 +2668,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2372,6 +2702,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-tradition-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/7763ba83-5529-41e8-a567-22c9523b1018.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -2379,8 +2712,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2412,6 +2748,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-villa-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/e81805fb-5854-4755-b736-98a000e1d6b6.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 49,
@@ -2419,8 +2758,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2450,6 +2792,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -2457,8 +2802,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2496,6 +2844,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://d2ewlgog9x726t.cloudfront.net/App/Models/Elevation/images/000/007/386/small/European+B.png",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 93,
@@ -2503,8 +2854,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2516,8 +2870,8 @@
   "county": null,
   "state": "NC",
   "zip": "27501",
-  "lat": null,
-  "lng": null,
+  "lat": 35.512207900604,
+  "lng": -78.625507674234,
   "status": "grand opening",
   "home_types": [
    "single_family"
@@ -2574,6 +2928,9 @@
   "url": "https://www.pulte.com/homes/north-carolina/raleigh/angier/everbrook-211575",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://res.cloudinary.com/dv0jqjrc3/image/fetch/ar_1.5,c_fill,f_auto,q_auto,w_768/https://pultegroup.cdn.picturepark.com/v/VsLXqsjU/",
+  "geo_precision": "non_exact",
+  "geo_source": "census",
+  "geohash": "dq244bf",
   "active_homes": 2,
   "builder": {
    "id": 166,
@@ -2581,8 +2938,11 @@
    "phone": "919-816-1100",
    "website": "http://www.pultegroup.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.56,
+   "rating_count": 1670,
+   "reliability_score": 86,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2612,6 +2972,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -2619,8 +2982,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2632,8 +2998,8 @@
   "county": null,
   "state": "NC",
   "zip": "27703",
-  "lat": null,
-  "lng": null,
+  "lat": 35.940594342251,
+  "lng": -78.787073770124,
   "status": null,
   "home_types": [
    "townhome"
@@ -2666,6 +3032,9 @@
   "url": "http://www.pulte.com/homes/north-carolina/raleigh/durham/everton-211408",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dnrurnv",
   "active_homes": 0,
   "builder": {
    "id": 166,
@@ -2673,8 +3042,11 @@
    "phone": "919-816-1100",
    "website": "http://www.pultegroup.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.56,
+   "rating_count": 1670,
+   "reliability_score": 86,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2686,8 +3058,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5394042,
+  "lng": -78.3796835,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -2704,6 +3076,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq260mv",
   "active_homes": 2,
   "builder": {
    "id": 119,
@@ -2711,8 +3086,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2724,8 +3102,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.7955727,
+  "lng": -79.1287402,
   "status": null,
   "home_types": null,
   "price_from": 900000,
@@ -2742,6 +3120,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/flatiron-forest",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/0136b377-0b06-4987-a911-806a4c1557b7.jpg?w=350",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnrexkk",
   "active_homes": 2,
   "builder": {
    "id": 49,
@@ -2749,8 +3130,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2762,8 +3146,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.6119451,
+  "lng": -78.5434246,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -2782,6 +3166,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/garner/ford-meadows",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq24sdy",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -2789,8 +3176,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2828,6 +3218,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/raleigh/forestville-station",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 9,
   "builder": {
    "id": 203,
@@ -2835,8 +3228,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -2848,8 +3244,8 @@
   "county": null,
   "state": "NC",
   "zip": "27587",
-  "lat": null,
-  "lng": null,
+  "lat": 35.952686872812,
+  "lng": -78.514503843582,
   "status": "Move-in ready townhomes",
   "home_types": [
    "townhome"
@@ -2868,6 +3264,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/wake-forest/forestville-towns/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/9/3/5-web-or-mls-IMG_0318.jpg",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq2ht2g",
   "active_homes": 7,
   "builder": {
    "id": 58,
@@ -2875,8 +3274,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2888,8 +3290,8 @@
   "county": null,
   "state": "NC",
   "zip": "27596",
-  "lat": null,
-  "lng": null,
+  "lat": 36.050819420014,
+  "lng": -78.508302980271,
   "status": "now selling",
   "home_types": null,
   "price_from": null,
@@ -2906,6 +3308,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/freeman-farms",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq2jj6z",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -2913,8 +3318,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2926,8 +3334,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4893853,
+  "lng": -78.7375309,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -2944,6 +3352,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/angier/gardner-farms",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq21bk9",
   "active_homes": 3,
   "builder": {
    "id": 188,
@@ -2951,8 +3362,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -2964,8 +3378,8 @@
   "county": null,
   "state": "NC",
   "zip": "27610",
-  "lat": null,
-  "lng": null,
+  "lat": 35.6883257,
+  "lng": -78.52384260000001,
   "status": "now selling",
   "home_types": null,
   "price_from": 372990,
@@ -3011,6 +3425,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/gatsby-station",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.kbhome.com/globalassets/images/community-images/north-carolina/raleigh-durham-chapel-hill/gatsby-station-/hero/kbral_gatsby_estates_street_1047-1.jpg",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq25j0u",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -3018,8 +3435,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3031,8 +3451,8 @@
   "county": null,
   "state": "NC",
   "zip": "27610",
-  "lat": null,
-  "lng": null,
+  "lat": 35.688287,
+  "lng": -78.52448919999999,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -3051,6 +3471,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/gatsby-station-townhomes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq25j0u",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -3058,8 +3481,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3089,6 +3515,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/High%20Point/golden-gate",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 5,
   "builder": {
    "id": 75,
@@ -3096,8 +3525,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -3109,8 +3541,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.6550153,
+  "lng": -78.5875398,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -3127,6 +3559,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq24gdy",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -3134,8 +3569,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3147,8 +3585,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.6082904,
+  "lng": -79.3168075,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -3165,6 +3603,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/bear-creek/goldston-fields",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnrde47",
   "active_homes": 4,
   "builder": {
    "id": 188,
@@ -3172,8 +3613,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3211,6 +3655,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/apex/gracewood",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 203,
@@ -3218,8 +3665,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -3231,8 +3681,8 @@
   "county": null,
   "state": "NC",
   "zip": "27253",
-  "lat": null,
-  "lng": null,
+  "lat": 36.0665778,
+  "lng": -79.37153219999999,
   "status": "now selling",
   "home_types": null,
   "price_from": 265990,
@@ -3249,6 +3699,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/graham-springs",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrt1ve",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -3256,8 +3709,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3269,8 +3725,8 @@
   "county": null,
   "state": "NC",
   "zip": "27571",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9201637,
+  "lng": -78.46709419999999,
   "status": null,
   "home_types": [
    "townhome"
@@ -3297,6 +3753,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://d2ewlgog9x726t.cloudfront.net/App/Models/Elevation/images/000/007/496/small/12-HHHunt+Homes-Lot+20-Whitfield+Elevation+A-Exterior.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hq7n",
   "active_homes": 7,
   "builder": {
    "id": 93,
@@ -3304,8 +3763,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3317,8 +3779,8 @@
   "county": null,
   "state": "NC",
   "zip": "27546",
-  "lat": null,
-  "lng": null,
+  "lat": 35.4072456,
+  "lng": -78.86295319999999,
   "status": "Now selling",
   "home_types": null,
   "price_from": 350000,
@@ -3335,6 +3797,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/lillington/griffon-pointe/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/12/7/FAY_Griffon_Pointe_MODEL_Dogwood_338_Grand_Griffon_Way_Lot_21_25_1.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcmmt",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -3342,8 +3807,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3375,6 +3843,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/wilson/haley-ridge/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/10/23/RAL_Haley_Ridge_Drone_3.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -3382,8 +3853,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3395,8 +3869,8 @@
   "county": null,
   "state": "NC",
   "zip": "27284",
-  "lat": null,
-  "lng": null,
+  "lat": 36.1794425,
+  "lng": -80.04555169999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -3413,6 +3887,9 @@
   "url": "https://garmanhomes.com/new-homes/nc/kernersville/havenbrooke",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrjfd2",
   "active_homes": 4,
   "builder": {
    "id": 75,
@@ -3420,8 +3897,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -3433,8 +3913,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.8476747,
+  "lng": -78.5617827,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -3451,6 +3931,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/raleigh/helmsley",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq25umc",
   "active_homes": 5,
   "builder": {
    "id": 188,
@@ -3458,8 +3941,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3471,8 +3957,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4943286,
+  "lng": -79.234401,
   "status": "now selling",
   "home_types": null,
   "price_from": 381999,
@@ -3499,6 +3985,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/sanford/hickory-grove",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnr9uvx",
   "active_homes": 9,
   "builder": {
    "id": 203,
@@ -3506,8 +3995,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -3519,8 +4011,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.8098526,
+  "lng": -78.9267836,
   "status": "2 homes left; final opportunity",
   "home_types": null,
   "price_from": 689999,
@@ -3545,6 +4037,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/cary/hidden-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrgeyz",
   "active_homes": 2,
   "builder": {
    "id": 203,
@@ -3552,8 +4047,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -3565,8 +4063,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5553915,
+  "lng": -78.4706456,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -3585,6 +4083,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/clayton/high-springs",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq24q2e",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -3592,8 +4093,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3625,6 +4129,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/highland-at-rowlands-grant",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 14,
@@ -3632,8 +4139,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3645,8 +4155,8 @@
   "county": "Wake County",
   "state": "NC",
   "zip": "27591",
-  "lat": null,
-  "lng": null,
+  "lat": 35.8205476,
+  "lng": -78.3991298,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -3689,6 +4199,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/wendell/hillcrest-grove",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://eastwood.nyc3.cdn.digitaloceanspaces.com/homes/53643414553-d2a720596c-k.jpg",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq25zbz",
   "active_homes": 6,
   "builder": {
    "id": 60,
@@ -3696,8 +4209,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3729,6 +4245,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/youngsville/holden-village",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -3736,8 +4255,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3749,8 +4271,8 @@
   "county": "Wake",
   "state": "NC",
   "zip": "27539",
-  "lat": null,
-  "lng": null,
+  "lat": 35.701618,
+  "lng": -78.819655,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -3811,6 +4333,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/apex/horton-park",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh-south/78660-horton-park/786600000-horton-park-52s/horton-park-lot-315-003.jpg?sc=1&thn=1&w=336&rev=e014149e4d1e437facba53e82978d58e&hash=7B797CCFDDFBFC982D60C91585088B97",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrgn7m",
   "active_homes": 7,
   "builder": {
    "id": 56,
@@ -3818,8 +4343,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3831,8 +4359,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 36.3179726,
+  "lng": -78.6077571,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 299900,
@@ -3849,6 +4377,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/oxford/ivy-meadows/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/7/7/11-web-or-mls-102_Airdale_Dr-S0307-011.jpg",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2ne5r",
   "active_homes": 4,
   "builder": {
    "id": 58,
@@ -3856,8 +4387,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3869,8 +4403,8 @@
   "county": null,
   "state": "NC",
   "zip": "27516",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9502739,
+  "lng": -79.1077284,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -3924,6 +4458,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/jade-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.kbhome.com/globalassets/images/community-images/north-carolina/raleigh-durham-chapel-hill/jade-creek/hero/jadecreek-h2-1.jpg",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dnrsxbe",
   "active_homes": 1,
   "builder": {
    "id": 112,
@@ -3931,8 +4468,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3962,6 +4502,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/stem/kennedys-crossing/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/10/23/RAL_Kennedys_Crossing_Drone.png",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -3969,8 +4512,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -3982,8 +4528,8 @@
   "county": null,
   "state": "NC",
   "zip": "27545",
-  "lat": null,
-  "lng": null,
+  "lat": 35.800202935312,
+  "lng": -78.467269922946,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 349900,
@@ -4002,6 +4548,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/knightdale/knightdale-station/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2025/8/27/a3.jpg",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq25wmj",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -4009,8 +4558,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4040,6 +4592,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 8,
   "builder": {
    "id": 58,
@@ -4047,8 +4602,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4078,6 +4636,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 11,
   "builder": {
    "id": 58,
@@ -4085,8 +4646,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4116,6 +4680,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 11,
   "builder": {
    "id": 58,
@@ -4123,8 +4690,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4154,6 +4724,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/sanford/lemon-springs-estates",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 8,
   "builder": {
    "id": 188,
@@ -4161,8 +4734,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4192,6 +4768,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/smithfield/liberty-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 11,
   "builder": {
    "id": 188,
@@ -4199,8 +4778,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4230,6 +4812,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/Smithfield/local70",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 75,
@@ -4237,8 +4822,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -4250,8 +4838,8 @@
   "county": null,
   "state": "NC",
   "zip": "27816",
-  "lat": null,
-  "lng": null,
+  "lat": 36.0851996,
+  "lng": -78.0618459,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 264990,
@@ -4270,6 +4858,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/castalia/lukes-landing/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/11/12/RAL_Lukes_Landing_Escape_7021_Luke_Lane_Lot_135.png",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2mr9j",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -4277,8 +4868,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4290,8 +4884,8 @@
   "county": null,
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.5886136,
+  "lng": -78.81165519999999,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -4318,6 +4912,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/fuquay-varina/madden-west",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/78671-madden-west/786710000-madden-west---sf/madden_west_jackson_a_75_spec_exteriors_only-3.jpg?sc=1&thn=1&w=336&rev=c8e88766a0f94fb6a5ca21da5d624b31&hash=897E2DF76F2F8C567F83738EED2AEB28",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrfqwe",
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -4325,8 +4922,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4338,8 +4938,8 @@
   "county": "Harnett County",
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.497722478449,
+  "lng": -78.892348069716,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -4364,6 +4964,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/fuquay-varina/magnolia-acres/17020/318-magnolia-acres-lane/1754465/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/3/23/Roanoke_-_MAC_2_-_01-Front_Elevation.jpg?width=1920&height=1280&fit=bounds&ois=8cb3129",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dnrcuy0",
   "active_homes": 1,
   "builder": {
    "id": 38,
@@ -4371,8 +4974,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -4384,8 +4990,8 @@
   "county": null,
   "state": "NC",
   "zip": "27604",
-  "lat": null,
-  "lng": null,
+  "lat": 35.835431319694,
+  "lng": -78.51638788137,
   "status": "now selling",
   "home_types": null,
   "price_from": 350000,
@@ -4432,6 +5038,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/magnolia-forest-grove-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.kbhome.com/globalassets/images/community-images/north-carolina/raleigh-durham-chapel-hill/magnolia-forest---grove-series/hero/kbral_tucker_place_street_0012-1.jpg",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq25v7d",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -4439,8 +5048,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4452,8 +5064,8 @@
   "county": null,
   "state": "NC",
   "zip": "27604",
-  "lat": null,
-  "lng": null,
+  "lat": 35.835431319694,
+  "lng": -78.51638788137,
   "status": "now selling",
   "home_types": null,
   "price_from": null,
@@ -4470,6 +5082,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/magnolia-forest-oak-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq25v7d",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -4477,8 +5092,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4516,6 +5134,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/wendell/magnolia-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 7,
   "builder": {
    "id": 203,
@@ -4523,8 +5144,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -4536,8 +5160,8 @@
   "county": null,
   "state": "NC",
   "zip": "27545",
-  "lat": null,
-  "lng": null,
+  "lat": 35.7782792,
+  "lng": -78.4591232,
   "status": "now selling",
   "home_types": [
    "single_family",
@@ -4606,6 +5230,9 @@
   "url": "https://www.pulte.com/homes/north-carolina/raleigh/knightdale/mailman-post-211730",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://res.cloudinary.com/dv0jqjrc3/image/fetch/ar_1.5,c_fill,f_auto,q_auto,w_768/https://pultegroup.cdn.picturepark.com/v/HmRehTgG/",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq25w95",
   "active_homes": 7,
   "builder": {
    "id": 166,
@@ -4613,8 +5240,11 @@
    "phone": "919-816-1100",
    "website": "http://www.pultegroup.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.56,
+   "rating_count": 1670,
+   "reliability_score": 86,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4626,8 +5256,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.464945,
+  "lng": -79.1388707,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -4644,6 +5274,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnr9z0h",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -4651,8 +5284,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4664,8 +5300,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4337128,
+  "lng": -78.5815918,
   "status": "Now selling",
   "home_types": null,
   "price_from": 400000,
@@ -4682,6 +5318,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/benson/margot-manor/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/9/30/FAY_Margot_Manor_Redbud_15_Grady_Farm_Way.png",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq21efd",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -4689,8 +5328,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4702,8 +5344,8 @@
   "county": null,
   "state": "NC",
   "zip": "27591",
-  "lat": null,
-  "lng": null,
+  "lat": 35.8106414,
+  "lng": -78.3679305,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -4754,6 +5396,9 @@
   "url": "https://www.meritagehomes.com/state/nc/raleigh/marshburn-landing-classic-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.meritagehomes.com/_next/image?url=https%3A%2F%2Fmhc-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2Ffdbf572aab814cc981352a08a5043ece%3Fv%3Dd6a94e75&w=3840&q=75",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq278xn",
   "active_homes": 3,
   "builder": {
    "id": 138,
@@ -4761,8 +5406,11 @@
    "phone": "(919) 926-2600",
    "website": "http://www.meritagehomes.com/Raleigh",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.4,
+   "rating_count": 1822,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4774,8 +5422,8 @@
   "county": null,
   "state": "NC",
   "zip": "27546",
-  "lat": null,
-  "lng": null,
+  "lat": 35.447744608655,
+  "lng": -78.801915349975,
   "status": "now selling",
   "home_types": null,
   "price_from": 254990,
@@ -4792,6 +5440,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/matthews-ridge",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dnrcwv4",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -4799,8 +5450,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4812,8 +5466,8 @@
   "county": null,
   "state": "NC",
   "zip": "27301",
-  "lat": null,
-  "lng": null,
+  "lat": 36.03920129999999,
+  "lng": -79.6656533,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -4830,6 +5484,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/McLeansville/mcconnell-ridge",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrm50t",
   "active_homes": 4,
   "builder": {
    "id": 75,
@@ -4837,8 +5494,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -4850,8 +5510,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4014663,
+  "lng": -78.87901409999999,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 300000,
@@ -4868,6 +5528,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/lillington/mcdougald-downs/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/8/20/1-web-or-mls-DSC08399-1.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrcmhd",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -4875,8 +5538,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4888,8 +5554,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.800204,
+  "lng": -78.813587,
   "status": "Luxury townhomes",
   "home_types": [
    "townhome"
@@ -4908,6 +5574,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/cary/mews-at-preston-ridge/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2025/9/25/Ral_Mews_Model_Sept2025_13.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrgwt1",
   "active_homes": 9,
   "builder": {
    "id": 58,
@@ -4915,8 +5584,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4928,8 +5600,8 @@
   "county": null,
   "state": "NC",
   "zip": "27557",
-  "lat": null,
-  "lng": null,
+  "lat": 35.7966024,
+  "lng": -78.2158792,
   "status": null,
   "home_types": [
    "single_family"
@@ -4954,6 +5626,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/middleton-farms",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/o0gq2ckwtn/webp/cms_MID-TWO-STORY.png_n9YkNK2.png?w=764&h=305&crop=yes&quality=80",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq27shs",
   "active_homes": 4,
   "builder": {
    "id": 14,
@@ -4961,8 +5636,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -4974,8 +5652,8 @@
   "county": "Wake County",
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.588275356995,
+  "lng": -78.800533068224,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -5005,6 +5683,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/fuquay-varina/midtown-rows/17413/129-midtown-rows-way/1741010/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/3/6/01-Front_Elevation_yCgTRNK.jpg?width=1920&height=1280&fit=bounds&ois=2b9aad6",
+  "geo_precision": "non_exact",
+  "geo_source": "census",
+  "geohash": "dnrfqye",
   "active_homes": 3,
   "builder": {
    "id": 38,
@@ -5012,8 +5693,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -5043,6 +5727,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -5050,8 +5737,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5081,6 +5771,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/north-village-at-chatham-park-the-garden-collection",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/ad113501-b07e-4ce7-98f7-4f02655d2d8d.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 49,
@@ -5088,8 +5781,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5119,6 +5815,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/north-village-at-chatham-park-the-mews-collection",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/b74beec2-98fd-4344-ba81-c02ff01be4f6.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 6,
   "builder": {
    "id": 49,
@@ -5126,8 +5825,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5157,6 +5859,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/fuquay-varina/north-lakes-at-south-lakes/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/9/3/NLSLModel14of79_6.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -5164,8 +5869,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5199,6 +5907,9 @@
   "url": "https://www.meritagehomes.com/state/nc/raleigh/oak-manor-signature-series",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 138,
@@ -5206,8 +5917,11 @@
    "phone": "(919) 926-2600",
    "website": "http://www.meritagehomes.com/Raleigh",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.4,
+   "rating_count": 1822,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5219,8 +5933,8 @@
   "county": null,
   "state": "NC",
   "zip": "27501",
-  "lat": null,
-  "lng": null,
+  "lat": 35.4675594,
+  "lng": -78.7431338,
   "status": null,
   "home_types": null,
   "price_from": 459990,
@@ -5245,6 +5959,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://d2ewlgog9x726t.cloudfront.net/App/Models/Elevation/images/000/007/465/small/7-Kitchen+and+Nook+HHHunt+Homes.jpg",
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq21b0s",
   "active_homes": 1,
   "builder": {
    "id": 93,
@@ -5252,8 +5969,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5283,6 +6003,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -5290,8 +6013,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5321,6 +6047,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/raleigh/overlook-at-mills-street",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/5cd54e7f-02ae-46c6-82be-01119071de61.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 49,
@@ -5328,8 +6057,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5361,6 +6093,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/palisade-at-the-point",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 14,
@@ -5368,8 +6103,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5399,6 +6137,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/Elon/parc-northwest",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 5,
   "builder": {
    "id": 75,
@@ -5406,8 +6147,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -5437,6 +6181,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -5444,8 +6191,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5475,6 +6225,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 119,
@@ -5482,8 +6235,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5495,8 +6251,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.9280756,
+  "lng": -78.8125843,
   "status": "coming soon",
   "home_types": [
    "townhome"
@@ -5515,6 +6271,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/durham/pineview-glen-townhomes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnruqsd",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -5522,8 +6281,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5535,8 +6297,8 @@
   "county": null,
   "state": "NC",
   "zip": "27591",
-  "lat": null,
-  "lng": null,
+  "lat": 35.8137108,
+  "lng": -78.359236,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -5553,6 +6315,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/Wendell/ponder",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq278zs",
   "active_homes": 6,
   "builder": {
    "id": 75,
@@ -5560,8 +6325,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -5593,6 +6361,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/preserve-at-the-point",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 5,
   "builder": {
    "id": 14,
@@ -5600,8 +6371,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5633,6 +6407,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/providence-at-the-point",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 14,
@@ -5640,8 +6417,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5653,8 +6433,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.9674832,
+  "lng": -78.4793733,
   "status": "last chance; final opportunity",
   "home_types": null,
   "price_from": null,
@@ -5679,6 +6459,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/wake-forest/radford-glen",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hw5t",
   "active_homes": 0,
   "builder": {
    "id": 203,
@@ -5686,8 +6469,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -5699,8 +6485,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.3458799,
+  "lng": -78.9276901,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -5717,6 +6503,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/lillington/reedy-branch",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnrc5fw",
   "active_homes": 9,
   "builder": {
    "id": 188,
@@ -5724,8 +6513,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5755,6 +6547,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 119,
@@ -5762,8 +6557,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5775,8 +6573,8 @@
   "county": null,
   "state": "NC",
   "zip": "27614",
-  "lat": null,
-  "lng": null,
+  "lat": 35.940713,
+  "lng": -78.541816,
   "status": "now selling",
   "home_types": null,
   "price_from": 279736,
@@ -5793,6 +6591,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/richland-reserve",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hkwz",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -5800,8 +6601,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5813,8 +6617,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.8858119,
+  "lng": -78.4477355,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -5831,6 +6635,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq2hnuu",
   "active_homes": 3,
   "builder": {
    "id": 119,
@@ -5838,8 +6645,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5851,8 +6661,8 @@
   "county": null,
   "state": "NC",
   "zip": "27526",
-  "lat": null,
-  "lng": null,
+  "lat": 35.610684073977,
+  "lng": -78.727536241505,
   "status": null,
   "home_types": [
    "single_family"
@@ -5878,6 +6688,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/rowlands-grant",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/il93v8yt1q/webp/cms_RAL_ROW_Jordan_Knox_ELEV_Day.jpg_XDQ98Nl.jpg?w=764&h=305&crop=yes&keep=c&quality=80",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq248d8",
   "active_homes": 0,
   "builder": {
    "id": 14,
@@ -5885,8 +6698,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5898,8 +6714,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.92873,
+  "lng": -78.755059,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -5918,6 +6734,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/durham/running-brook-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrurus",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -5925,8 +6744,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -5938,8 +6760,8 @@
   "county": "Wake County",
   "state": "NC",
   "zip": "27597",
-  "lat": null,
-  "lng": null,
+  "lat": 35.791789342876,
+  "lng": -78.327864020208,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -5972,6 +6794,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/zebulon/sauls-landing/10210/9508-wood-river-drive/1784342/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2024/9/3/Roanoke_Elevation_1.jpg?width=1920&height=1410&fit=bounds&ois=c7e2f46",
+  "geo_precision": "non_exact",
+  "geo_source": "census",
+  "geohash": "dq279ee",
   "active_homes": 2,
   "builder": {
    "id": 38,
@@ -5979,8 +6804,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -5992,8 +6820,8 @@
   "county": null,
   "state": "NC",
   "zip": "27592",
-  "lat": null,
-  "lng": null,
+  "lat": 35.5493131,
+  "lng": -78.75358729999999,
   "status": "now selling",
   "home_types": [
    "townhome",
@@ -6044,6 +6872,9 @@
   "url": "http://www.pulte.com/homes/north-carolina/raleigh/willow-spring/saunders-farm-211264",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://res.cloudinary.com/dv0jqjrc3/image/fetch/ar_1.5,c_fill,f_auto,q_auto,w_768/https://pultegroup.cdn.picturepark.com/v/lGS6C6e4/",
+  "geo_precision": "range_interpolated",
+  "geo_source": "google",
+  "geohash": "dnrfpzt",
   "active_homes": 15,
   "builder": {
    "id": 166,
@@ -6051,8 +6882,11 @@
    "phone": "919-816-1100",
    "website": "http://www.pultegroup.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.56,
+   "rating_count": 1670,
+   "reliability_score": 86,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6064,8 +6898,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.5462,
+  "lng": -78.82289999999999,
   "status": "new floor plans",
   "home_types": null,
   "price_from": 349900,
@@ -6082,6 +6916,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/fuquay-varina/serenity-the-cottage-collection",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/eca0c68c-ba22-4fce-acc2-c0d95f121642.jpg?w=350",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrfnqf",
   "active_homes": 7,
   "builder": {
    "id": 49,
@@ -6089,8 +6926,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6120,6 +6960,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/fuquay-varina/serenity",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/26e35e1a-937f-4b5b-9a94-f09cae1515a1.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 49,
@@ -6127,8 +6970,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6158,6 +7004,9 @@
   "url": "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/fuquay-varina/serenity-the-village-collection",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.davidweekleyhomes.com/media/CommunityImage/ec379193-3f8c-4e7d-a195-da41aa55db00.jpg?w=350",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 49,
@@ -6165,8 +7014,11 @@
    "phone": "919-659-1500",
    "website": "http://www.davidweekleyhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.07,
+   "rating_count": 501,
+   "reliability_score": 76,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6178,8 +7030,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.9567571,
+  "lng": -78.7984364,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -6196,6 +7048,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnruwcs",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -6203,8 +7058,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6216,8 +7074,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.536255,
+  "lng": -78.759072,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -6234,6 +7092,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrfpv1",
   "active_homes": 3,
   "builder": {
    "id": 119,
@@ -6241,8 +7102,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6272,6 +7136,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/smithfield/shiloh-woods/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/10/5/Ral_Barrington_450_22_5.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 1,
   "builder": {
    "id": 58,
@@ -6279,8 +7146,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6320,6 +7190,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/knightdale/silverstone-terraces",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 5,
   "builder": {
    "id": 203,
@@ -6327,8 +7200,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -6366,6 +7242,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/knightdale/silverstone-townes",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 203,
@@ -6373,8 +7252,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -6414,6 +7296,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/knightdale/silverstone-traditional",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 5,
   "builder": {
    "id": 203,
@@ -6421,8 +7306,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -6468,6 +7356,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/clayton/south-lake-townes-at-flowers-plantation/17534/24-e-tiger-lily-trail/1762330/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/4/29/01-Front_Elevation_W5QiS5w.jpg?width=1920&height=1280&fit=bounds&ois=b0d90dc",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 7,
   "builder": {
    "id": 38,
@@ -6475,8 +7366,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6488,8 +7382,8 @@
   "county": null,
   "state": "NC",
   "zip": "27370",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9017399,
+  "lng": -79.99107099999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -6506,6 +7400,9 @@
   "url": "https://garmanhomes.com/new-homes/nc/trinity/spring-valley",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrh5z8",
   "active_homes": 1,
   "builder": {
    "id": 75,
@@ -6513,8 +7410,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6526,8 +7426,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.958645,
+  "lng": -78.8115352,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -6544,6 +7444,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnruwd5",
   "active_homes": 7,
   "builder": {
    "id": 119,
@@ -6551,8 +7454,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6564,8 +7470,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.3144351,
+  "lng": -78.6395249,
   "status": "Move-in ready homes",
   "home_types": null,
   "price_from": 250000,
@@ -6582,6 +7488,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/dunn/stout-cottages/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/7/27/7-web-or-mls-DSC04553.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq20fsb",
   "active_homes": 0,
   "builder": {
    "id": 58,
@@ -6589,8 +7498,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6622,6 +7534,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/summit-at-rowlands-grant",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 14,
@@ -6629,8 +7544,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6664,6 +7582,9 @@
   "url": "https://www.epconcommunities.com/find-your-home/communities/north-carolina/raleighdurham/wake/holly-springs/the-courtyards-at-holly-grove",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://assets.epconcommunities.com/epcon-cms-prod-assets/image/1796323812473.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 64,
@@ -6671,8 +7592,11 @@
    "phone": "813-394-1437",
    "website": "https://www.epconcommunities.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.35,
+   "rating_count": 99,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6706,6 +7630,9 @@
   "url": "https://www.epconcommunities.com/find-your-home/communities/north-carolina/raleighdurham/wake/apex/the-courtyards-at-jacobs-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://assets.epconcommunities.com/epcon-cms-prod-assets/image/1783363012970.png",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 64,
@@ -6713,8 +7640,11 @@
    "phone": "813-394-1437",
    "website": "https://www.epconcommunities.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.35,
+   "rating_count": 99,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6726,8 +7656,8 @@
   "county": "Durham",
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.946141,
+  "lng": -78.795625,
   "status": null,
   "home_types": [
    "townhome",
@@ -6747,6 +7677,9 @@
   "url": "https://www.epconcommunities.com/find-your-home/communities/north-carolina/raleighdurham/durham/durham/the-courtyards-at-oak-grove",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://assets.epconcommunities.com/epcon-cms-prod-assets/image/1796323024208.png",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnruqzy",
   "active_homes": 5,
   "builder": {
    "id": 64,
@@ -6754,8 +7687,11 @@
    "phone": "813-394-1437",
    "website": "https://www.epconcommunities.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.35,
+   "rating_count": 99,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6789,6 +7725,9 @@
   "url": "https://www.epconcommunities.com/find-your-home/communities/north-carolina/raleighdurham/wake/apex/the-courtyards-at-wimberly",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://assets.epconcommunities.com/epcon-cms-prod-assets/image/1783363491663.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 64,
@@ -6796,8 +7735,11 @@
    "phone": "813-394-1437",
    "website": "https://www.epconcommunities.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.35,
+   "rating_count": 99,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -6831,6 +7773,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/youngsville/hidden-lake",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -6838,8 +7783,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6879,6 +7827,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/apex/the-estates-at-horton-park",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/78662-horton-park/786620000-horton-park-62s/horton-park-lot-305-001.jpg?sc=1&thn=1&w=336&rev=f4231379326e426190ecdb4249833f60&hash=732931DFDFAFF1BDA1E15C21ED18EED6",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -6886,8 +7837,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6899,8 +7853,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.2642268,
+  "lng": -79.28073959999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -6917,6 +7871,9 @@
   "url": "https://www.smithdouglas.com/communities/raleigh-nc/vass/the-exchange",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dnr8egt",
   "active_homes": 7,
   "builder": {
    "id": 188,
@@ -6924,8 +7881,11 @@
    "phone": "919-812-0350",
    "website": "http://www.smithdouglas.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 1537,
+   "reliability_score": 81,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6937,8 +7897,8 @@
   "county": null,
   "state": "NC",
   "zip": "27587",
-  "lat": null,
-  "lng": null,
+  "lat": 36.0820245,
+  "lng": -78.5763734,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -6957,6 +7917,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/the-oaks",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/qqtyvaqpew/webp/cms_CHAR_STN_BlueHeron_KITCH-1.jpg_XD9QzMO.jpg?w=764&h=305&crop=yes&quality=80",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2j7bw",
   "active_homes": 4,
   "builder": {
    "id": 14,
@@ -6964,8 +7927,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -6977,8 +7943,8 @@
   "county": null,
   "state": "NC",
   "zip": "27571",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9081961,
+  "lng": -78.450238,
   "status": null,
   "home_types": [
    "single_family"
@@ -7006,6 +7972,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/the-point",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/7xxuewwgiv/webp/transfer_RAL_PNT_Caroline_KITCH_2_D3BOzOE.jpg?w=764&h=305&crop=yes&quality=80",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hqbf",
   "active_homes": 0,
   "builder": {
    "id": 14,
@@ -7013,8 +7982,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7044,6 +8016,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/Knightdale/the-preserve-at-marks-creek",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 4,
   "builder": {
    "id": 75,
@@ -7051,8 +8026,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -7091,6 +8069,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/rolesville/the-preserve-at-moody-farm/20335/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/6/19/Statesville_-_OMT_91_Elevation_1_-_Edited.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 38,
@@ -7098,8 +8079,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -7129,6 +8113,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 93,
@@ -7136,8 +8123,11 @@
    "phone": "(919) 861-6380",
    "website": "http://www.hhhunthomes.com/all-communities_hhhunt/raleigh-nc-communities",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.34,
+   "rating_count": 461,
+   "reliability_score": 85,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7149,8 +8139,8 @@
   "county": "Wake",
   "state": "NC",
   "zip": "27592",
-  "lat": null,
-  "lng": null,
+  "lat": 35.5965833,
+  "lng": -78.7171946,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -7219,6 +8209,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/willow-spring/the-townes-at-bexford",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh-south/78649-bexford/786490000-bexford---townes/prestleigh-lot-474-017.jpg?sc=1&thn=1&w=336&rev=3a85fe203c1b4f898264057f0b365e3c&hash=E9295165E31FA9E5C7F0B46F61674B0D",
+  "geo_precision": "range_interpolated",
+  "geo_source": "google",
+  "geohash": "dq2488p",
   "active_homes": 12,
   "builder": {
    "id": 56,
@@ -7226,8 +8219,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7259,6 +8255,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/fuquay-varina/the-townes-at-brantley-woods",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/49828-brantley-woods/498290000-brantley-woods---ths/prestleigh-lot-474-020.jpg?sc=1&thn=1&w=336&rev=fe5e5519317d4fa08f4a5ab065041626&hash=ABF433F535D378C4D6809BDE5CFFE21D",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -7266,8 +8265,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7299,6 +8301,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/angier/the-townes-at-honeycutt-oaks",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -7306,8 +8311,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7347,6 +8355,9 @@
   "url": "https://www.drhorton.com/north-carolina/raleigh-durham/fuquay-varina/the-townes-at-madden-west",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://www.drhorton.com/-/media/drhorton/productcatalog/495-raleigh/49828-brantley-woods/498290000-brantley-woods---ths/prestleigh-lot-474-020.jpg?sc=1&thn=1&w=336&rev=fe5e5519317d4fa08f4a5ab065041626&hash=ABF433F535D378C4D6809BDE5CFFE21D",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 56,
@@ -7354,8 +8365,11 @@
    "phone": "(919) 460-2999",
    "website": "https://www.drhorton.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.32,
+   "rating_count": 2049,
+   "reliability_score": 84,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7367,8 +8381,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.582821,
+  "lng": -78.741827,
   "status": "Move-in ready townhomes",
   "home_types": [
    "townhome"
@@ -7387,6 +8401,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/fuquay-varina/the-towns-at-north-lakes/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/5/13/1-web-or-mls-IMG_0357.jpg",
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dq242jt",
   "active_homes": 3,
   "builder": {
    "id": 58,
@@ -7394,8 +8411,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7425,6 +8445,9 @@
   "url": "https://dreamfindershomes.com/new-homes/nc/four-oaks/the-view-at-holt-lake/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.dreamfindershomes.com/371/2026/2/13/RAL_MODEL_Retreat_70_Muscovy_Dr_Lot_03_16.jpg",
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 58,
@@ -7432,8 +8455,11 @@
    "phone": "(919) 374-3473",
    "website": "https://www.dreamfindershomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.83,
+   "rating_count": 647,
+   "reliability_score": 75,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7463,6 +8489,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 119,
@@ -7470,8 +8499,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7483,8 +8515,8 @@
   "county": null,
   "state": "NC",
   "zip": "27571",
-  "lat": null,
-  "lng": null,
+  "lat": 35.9043903,
+  "lng": -78.4469536,
   "status": "now selling",
   "home_types": [
    "townhome"
@@ -7512,6 +8544,9 @@
   "url": "https://www.ashtonwoods.com/raleigh/towns-at-the-point",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://awh.widen.net/content/hv9jglr5or/webp/cms_PNTTHKitchen.png_EWjOK5q.png?w=764&h=305&crop=yes&quality=80",
+  "geo_precision": "rooftop",
+  "geo_source": "google",
+  "geohash": "dq2hqbh",
   "active_homes": 4,
   "builder": {
    "id": 14,
@@ -7519,8 +8554,11 @@
    "phone": "(919) 235-0980",
    "website": "https://www.ashtonwoods.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.99,
+   "rating_count": 445,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7532,8 +8570,8 @@
   "county": null,
   "state": "NC",
   "zip": "27616",
-  "lat": null,
-  "lng": null,
+  "lat": 35.898042581241,
+  "lng": -78.514684574977,
   "status": "now selling",
   "home_types": null,
   "price_from": 343990,
@@ -7550,6 +8588,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/tucker-place",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq2hjr5",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -7557,8 +8598,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7588,6 +8632,9 @@
   "url": "https://garmanhomes.com/new-homes/NC/Mebane/tupelo-junction",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 2,
   "builder": {
    "id": 75,
@@ -7595,8 +8642,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -7608,8 +8658,8 @@
   "county": null,
   "state": "NC",
   "zip": "27577",
-  "lat": null,
-  "lng": null,
+  "lat": 35.525575196204,
+  "lng": -78.455050436807,
   "status": "now selling",
   "home_types": null,
   "price_from": 378543,
@@ -7626,6 +8676,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/turkey-ridge",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq24nen",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -7633,8 +8686,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7646,8 +8702,8 @@
   "county": null,
   "state": "NC",
   "zip": "27562",
-  "lat": null,
-  "lng": null,
+  "lat": 35.678634419814,
+  "lng": -78.938852028934,
   "status": "now selling",
   "home_types": null,
   "price_from": 489990,
@@ -7664,6 +8720,9 @@
   "url": "https://www.kbhome.com/new-homes-raleigh-durham-chapel-hill/utley-farm",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "non_exact",
+  "geo_source": "census",
+  "geohash": "dnrfgxn",
   "active_homes": 0,
   "builder": {
    "id": 112,
@@ -7671,8 +8730,11 @@
    "phone": "(919) 768-7974",
    "website": "http://www.kbhome.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.64,
+   "rating_count": 1988,
+   "reliability_score": 89,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7684,8 +8746,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.4288201,
+  "lng": -78.554032,
   "status": "now selling",
   "home_types": [
    "single_family"
@@ -7704,6 +8766,9 @@
   "url": "https://www.eastwoodhomes.com/raleigh/benson/weddington",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_geometric_center",
+  "geo_source": "google",
+  "geohash": "dq21s3w",
   "active_homes": 0,
   "builder": {
    "id": 60,
@@ -7711,8 +8776,11 @@
    "phone": "(919) 758-8208",
    "website": "http://www.eastwoodhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.36,
+   "rating_count": 611,
+   "reliability_score": 83,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7742,6 +8810,9 @@
   "url": "https://garmanhomes.com/new-homes/nc/wendell/wendell-falls",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 11,
   "builder": {
    "id": 75,
@@ -7749,8 +8820,11 @@
    "phone": "(919) 452-9769",
    "website": "https://www.garmanhomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.28,
+   "rating_count": 113,
+   "reliability_score": 82,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -7762,8 +8836,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.9665045,
+  "lng": -78.81810949999999,
   "status": null,
   "home_types": null,
   "price_from": null,
@@ -7780,6 +8854,9 @@
   "url": null,
   "updated_at": "2026-12-10T16:18:35+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnruw7w",
   "active_homes": 1,
   "builder": {
    "id": 119,
@@ -7787,8 +8864,11 @@
    "phone": "(919) 465-5900",
    "website": "https://www.lennar.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.1,
+   "rating_count": 815,
+   "reliability_score": 78,
+   "reliability_label": "Good",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7800,8 +8880,8 @@
   "county": null,
   "state": "NC",
   "zip": "27592",
-  "lat": null,
-  "lng": null,
+  "lat": 35.523882570069,
+  "lng": -78.710880746938,
   "status": null,
   "home_types": [
    "single_family"
@@ -7834,6 +8914,9 @@
   "url": "http://www.pulte.com/homes/north-carolina/raleigh/willow-spring/wimberly-211539",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://res.cloudinary.com/dv0jqjrc3/image/fetch/ar_1.55,c_fill,f_auto,q_auto,w_768,f_auto,q_auto/https://pultegroup.cdn.picturepark.com/v/H3YQQCBW/",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dq240fu",
   "active_homes": 0,
   "builder": {
    "id": 166,
@@ -7841,8 +8924,11 @@
    "phone": "919-816-1100",
    "website": "http://www.pultegroup.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.56,
+   "rating_count": 1670,
+   "reliability_score": 86,
+   "reliability_label": "Excellent",
+   "reliability_confidence": "High"
   }
  },
  {
@@ -7854,8 +8940,8 @@
   "county": "Durham County",
   "state": "NC",
   "zip": "27703",
-  "lat": null,
-  "lng": null,
+  "lat": 35.938683599863,
+  "lng": -78.847781880317,
   "status": "coming soon",
   "home_types": [
    "townhome"
@@ -7890,6 +8976,9 @@
   "url": "https://www.carusohomes.com/new-homes/nc/durham/windhaven-crossing/8749/",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": "https://media.carusohomes.com/46/2026/7/21/Pamlico_6unit-cELE.jpg",
+  "geo_precision": "exact",
+  "geo_source": "census",
+  "geohash": "dnrumy2",
   "active_homes": 0,
   "builder": {
    "id": 38,
@@ -7897,8 +8986,11 @@
    "phone": "919-678-5698",
    "website": "https://www.carusohomes.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 4.18,
+   "rating_count": 141,
+   "reliability_score": 77,
+   "reliability_label": "Good",
+   "reliability_confidence": "Medium"
   }
  },
  {
@@ -7928,6 +9020,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/raleigh/yardly-buffaloe-village",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": null,
+  "geo_source": null,
+  "geohash": null,
   "active_homes": 0,
   "builder": {
    "id": 203,
@@ -7935,8 +9030,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  },
  {
@@ -7948,8 +9046,8 @@
   "county": null,
   "state": "NC",
   "zip": null,
-  "lat": null,
-  "lng": null,
+  "lat": 35.793266,
+  "lng": -78.9292194,
   "status": "final opportunity",
   "home_types": null,
   "price_from": 749999,
@@ -7974,6 +9072,9 @@
   "url": "https://www.taylormorrison.com/nc/raleigh/cary/young-farm",
   "updated_at": "2026-12-10T16:19:14+00:00",
   "image_url": null,
+  "geo_precision": "name_rooftop",
+  "geo_source": "google",
+  "geohash": "dnrgegv",
   "active_homes": 2,
   "builder": {
    "id": 203,
@@ -7981,8 +9082,11 @@
    "phone": "(919) 380-7223",
    "website": "https://www.taylormorrison.com",
    "tier": "production",
-   "rating": null,
-   "rating_count": null
+   "rating": 3.84,
+   "rating_count": 475,
+   "reliability_score": null,
+   "reliability_label": null,
+   "reliability_confidence": null
   }
  }
 ]

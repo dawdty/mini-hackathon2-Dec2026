@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { explainMatch } from './match'
+import { activeNearby, nearbyFacts, nearbyPromptFacts } from './nearby'
 import type { Listing, Preferences } from './types'
 
 export type WhyStatus = 'loading' | 'ai' | 'fallback'
@@ -15,7 +16,13 @@ function hash(s: string): string {
   return (h >>> 0).toString(36)
 }
 
-const cacheKey = (prefsHash: string, l: Listing) => `why:v1:${l.id}:${prefsHash}`
+const cacheKey = (prefsHash: string, l: Listing) => `why:v2:${l.id}:${prefsHash}`
+
+function nearbyLines(prefs: Preferences, l: Listing): string[] | undefined {
+  const intent = activeNearby(prefs)
+  const facts = intent && nearbyFacts(intent, l)
+  return facts?.length ? nearbyPromptFacts(facts) : undefined
+}
 
 function readCache(key: string): string[] | null {
   try {
@@ -38,7 +45,12 @@ export async function fetchWhy(prefs: Preferences, listing: Listing, signal?: Ab
   const res = await fetch('/api/why', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ prefs, listing }),
+    // The place lists and review text stay out of the request: the server gets the measured distances instead.
+    body: JSON.stringify({
+      prefs: { ...prefs, nearby: undefined },
+      listing: { ...listing, builder: listing.builder && { ...listing.builder, reviews: undefined } },
+      nearby: nearbyLines(prefs, listing),
+    }),
     signal,
   })
   if (res.status === 503) unavailable = true

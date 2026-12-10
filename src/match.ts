@@ -1,4 +1,5 @@
 import { distanceMiles, withinArea } from './geo'
+import { activeNearby, keywordNotes, nearbyFacts, nearbyFit, nearbyReasons } from './nearby'
 import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, Strictness } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
@@ -21,9 +22,10 @@ function haystack(l: Listing): string {
 }
 
 function matchedNoteWords(prefs: Preferences, l: Listing): string[] {
-  if (!prefs.notes.trim()) return []
+  const notes = keywordNotes(prefs)
+  if (!notes.trim()) return []
   const h = haystack(l)
-  return noteWords(prefs.notes).filter((w) => h.includes(w))
+  return noteWords(notes).filter((w) => h.includes(w))
 }
 
 const SQFT_PER_ACRE = 43_560
@@ -122,7 +124,13 @@ export function matchScore(prefs: Preferences, l: Listing): MatchScore {
   ranged('sqft', 'Square feet', 15, l.sqft, prefs.sqft, MIDDLE, { pct: 0.15 })
   if (prefs.acreage) ranged('acreage', 'Acreage', 10, listingAcres(l), prefs.acreage, MIDDLE, { pct: 0.25 })
   if (prefs.stages.length) add('stage', 'Stage', 5, prefs.stages.includes(l.listing_type) ? 1 : 0)
-  const words = noteWords(prefs.notes)
+  // Places from the notes ("near the airport", "Trader Joe's nearby"), measured by distance.
+  const intent = activeNearby(prefs)
+  if (intent) {
+    const facts = nearbyFacts(intent, l)
+    add('nearby', 'Places nearby', 15, facts == null ? null : nearbyFit(facts, prefs.priorities.nearby === 'must'))
+  }
+  const words = noteWords(keywordNotes(prefs))
   if (words.length) add('notes', 'Additional needs', 5, Math.min(1, matchedNoteWords(prefs, l).length / Math.min(3, words.length)))
 
   let num = 0
@@ -195,6 +203,11 @@ export function explainMatch(prefs: Preferences, l: Listing): string[] {
   if (l.sqft != null && inRange(l.sqft, prefs.sqft)) {
     out.push(`${l.sqft.toLocaleString('en-US')} sqft, within your ${prefs.sqft.min.toLocaleString('en-US')}–${prefs.sqft.max.toLocaleString('en-US')} range`)
   }
+
+  // Asked for by name in the notes, so they go near the top.
+  const intent = activeNearby(prefs)
+  const facts = intent && nearbyFacts(intent, l)
+  if (facts) out.push(...nearbyReasons(facts).slice(0, 2))
 
   if (prefs.area && withinArea(prefs.area, l) === true) {
     const miles = distanceMiles(prefs.area, l)

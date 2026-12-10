@@ -13,7 +13,8 @@ const MAX_BODY = 64 * 1024
 
 const SYSTEM_PROMPT = `You are a real-estate matchmaker. Given a buyer's preferences and one home's facts, explain why the home suits this buyer.
 Return JSON only: {"reasons": ["...", "...", "..."]}
-Rules: exactly 3 bullets; each at most 14 words; second person ("you"); concrete, using numbers and names from the facts; never invent facts that are not given; when the buyer's notes relate to the home, mention that fit.`
+Rules: exactly 3 bullets; each at most 14 words; second person ("you"); concrete, using numbers and names from the facts; never invent facts that are not given; when the buyer's notes relate to the home, mention that fit.
+"nearby" lists measured distances to places the buyer asked for: when present, one bullet should use them. Mention the builder's rating only if it is 4.3 or higher.`
 
 const trim = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s)
 
@@ -45,6 +46,8 @@ function compactListing(l: Listing) {
     features: l.features,
     incentives: l.incentives ? trim(l.incentives, 160) : null,
     builder: l.builder?.name,
+    builder_google_rating: l.builder?.rating != null ? `${l.builder.rating} from ${l.builder.rating_count} ratings` : null,
+    builder_reliability: l.builder?.reliability_label ?? null,
   })
 }
 
@@ -158,15 +161,17 @@ export function createWhyHandler(env: WhyEnv) {
     const model = env.OPENROUTER_MODEL?.trim() || DEFAULT_MODEL
 
     let prefs: Preferences, listing: Listing
+    let nearby: string[] | undefined
     try {
-      const body = JSON.parse(await readBody(req)) as { prefs?: Preferences; listing?: Listing }
+      const body = JSON.parse(await readBody(req)) as { prefs?: Preferences; listing?: Listing; nearby?: unknown }
       if (!body.prefs || !body.listing) throw new Error('prefs and listing are required')
       ;({ prefs, listing } = body)
+      if (Array.isArray(body.nearby)) nearby = body.nearby.filter((x): x is string => typeof x === 'string').slice(0, 8).map((x) => trim(x, 140))
     } catch (e) {
       return send(res, 400, { error: (e as Error).message })
     }
 
-    const user = JSON.stringify({ buyer: compactPrefs(prefs), home: compactListing(listing) })
+    const user = JSON.stringify({ buyer: compactPrefs(prefs), home: compactListing(listing), ...(nearby?.length ? { nearby } : {}) })
     const id = createHash('sha256').update(model).update('\0').update(user).digest('hex')
 
     const hit = cache.get(id)

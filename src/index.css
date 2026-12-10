@@ -447,6 +447,22 @@ footer strong { color: var(--ink); font-weight: 640; }
   .home-card:not(.compact) .home-why { margin-top: 18px; }
   .home-card:not(.compact) .home-builder { margin-top: auto; padding-top: 16px; }
 }
+/* Builder reputation (Google reviews) */
+.home-builder-name { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.builder-rating { display: inline-flex; align-items: center; gap: 4px; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.builder-rating svg { width: 13px; height: 13px; color: var(--yellow-hover); }
+.builder-rating-n { color: var(--soft); font-weight: 500; }
+.builder-rating .tag { margin-left: 2px; font-size: 11.5px; padding: 2px 7px; }
+.builder-rating .tag[data-rel="excellent"] { background: var(--yellow); color: #252617; }
+.builder-rating .tag[data-rel="good"] { background: var(--yellow-bg); color: var(--yellow-ink); }
+.home-reviews { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 13.5px; color: var(--muted); }
+.home-reviews summary { cursor: pointer; color: var(--blue); font-weight: 600; font-size: 13px; width: fit-content; }
+.home-reviews p { margin: 8px 0 0; line-height: 1.5; }
+.home-reviews h4 { margin: 10px 0 4px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.home-reviews ul { margin: 0; padding-left: 18px; display: grid; gap: 3px; }
+.home-reviews-issues { color: var(--ink); }
+.home-reviews-src { font-size: 12px; color: var(--soft); }
+.nearby-read { margin-top: 14px; }
 .match-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; align-items: start; }
 
 @media (max-width: 640px) {

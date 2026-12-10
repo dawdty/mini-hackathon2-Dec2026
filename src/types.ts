@@ -18,6 +18,27 @@ export interface Builder {
   tier: string | null
   rating: number | null
   rating_count: number | null
+  /** 0–100 from Google ratings (volume-adjusted) and post-purchase complaints in reviews; null when not scored. */
+  reliability_score?: number | null
+  reliability_label?: string | null
+  reliability_confidence?: string | null
+  /** Attached at load time from builder_reviews.json (shared object per builder). */
+  reviews?: BuilderReviews | null
+}
+
+/** What buyers say about a builder: one row of data/json/builder_reviews.json. */
+export interface BuilderReviews {
+  builder_id: number
+  name: string
+  rating: number
+  ratings: number
+  reliability: { score: number; label: string; confidence: string } | null
+  summary: string | null
+  pros: string[]
+  cons: string[]
+  common_issues: { issue: string; mentions: number }[]
+  caveats: string[]
+  recent: { stars: number; date: string; where: string; text: string }[]
 }
 
 export interface Community {
@@ -82,7 +103,7 @@ export interface SearchArea {
 }
 
 /** Match criteria, one per preference question. */
-export type PriorityKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'notes'
+export type PriorityKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'nearby' | 'notes'
 /** How much a criterion counts; 'must' also excludes homes that clearly miss it. */
 export type Priority = 'low' | 'normal' | 'high' | 'must'
 export type Strictness = 'relaxed' | 'balanced' | 'strict'
@@ -102,6 +123,50 @@ export interface Preferences {
   priorities: Partial<Record<PriorityKey, Priority>>
   /** How much credit near misses and unknown values get. */
   strictness: Strictness
+  /** Location wishes read from `notes` by /api/nearby; null when the notes have none or were not read. */
+  nearby?: NearbyIntent | null
+}
+
+export type NearbyKind = 'category' | 'brand' | 'place_type'
+
+export interface NearbyPlace {
+  name: string
+  address: string | null
+  lat: number
+  lng: number
+}
+
+/** A point the buyer wants to live near ("the airport", "my office at SAS"). */
+export interface NearbyAnchor {
+  name: string
+  label: string | null
+  lat: number
+  lng: number
+  maxMiles: number | null
+  maxMinutes: number | null
+  source: 'landmark' | 'geocoded'
+}
+
+/** Something the buyer wants close to the home ("Trader Joe's nearby"), with every such place in the area. */
+export interface NearbyWish {
+  kind: NearbyKind
+  query: string
+  label: string
+  maxMiles: number | null
+  maxMinutes: number | null
+  /** false for "ideally…": counts toward the score but never drops a home. */
+  required: boolean
+  places: NearbyPlace[]
+}
+
+export interface NearbyIntent {
+  /** The notes text this was read from; a different text means it is stale. */
+  notes: string
+  anchors: NearbyAnchor[]
+  wishes: NearbyWish[]
+  /** Wishes that are not about location, left to keyword matching. */
+  other: string[]
+  warnings: string[]
 }
 
 /** An account kept in this browser. The password is stored only as a salted hash. */
