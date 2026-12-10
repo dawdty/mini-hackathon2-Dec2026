@@ -1,6 +1,7 @@
 .env
 .claude/
 .agents/
+.idea/
 .impeccable/
 skills-lock.json
 PRODUCT.md
