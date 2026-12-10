@@ -6,3 +6,9 @@ skills-lock.json
 PRODUCT.md
 DESIGN.md
 
+
+# Dependencies / build
+node_modules/
+dist/
+*.local
+.DS_Store
