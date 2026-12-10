@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
 import type { Listing } from '../types'
+import type { LocationChip } from '../nearby'
 import { STAGE_LABEL, fmtMoney, fmtNum } from '../match'
 import type { MatchScore } from '../match'
 import { humanize } from '../prefs'
@@ -14,6 +15,8 @@ interface Props {
   reasonsStatus?: 'loading' | 'ai' | 'fallback'
   /** 0–100 preference match shown right of the name. */
   match?: MatchScore
+  /** Where the home sits relative to the buyer's area and the places in their notes. */
+  location?: LocationChip[]
   compact?: boolean
   /** Makes the whole card open details (grid cards). */
   onOpen?: () => void
@@ -30,6 +33,49 @@ function HouseIcon() {
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M10 19.5v-5h4v5" />
     </svg>
+  )
+}
+
+const COMPACT_CHIPS = 2
+
+function PinIcon() {
+  return (
+    <svg className="home-loc-pin" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M8 14.5s4.5-4 4.5-8a4.5 4.5 0 0 0-9 0c0 4 4.5 8 4.5 8Z" />
+      <circle cx="8" cy="6.5" r="1.6" />
+    </svg>
+  )
+}
+
+function CheckIcon() {
+  return (
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m3.5 8.5 3 3 6-6.5" />
+    </svg>
+  )
+}
+
+function LocationChips({ chips, compact }: { chips: LocationChip[]; compact?: boolean }) {
+  if (chips.length === 0) return null
+  const shown = compact ? chips.slice(0, COMPACT_CHIPS) : chips
+  const extra = chips.length - shown.length
+  return (
+    <ul className="home-loc" aria-label="Location">
+      <li className="home-loc-icon" aria-hidden="true">
+        <PinIcon />
+      </li>
+      {shown.map((c) => (
+        <li key={c.text} title={c.title} data-ok={c.ok === null ? 'unknown' : String(c.ok)}>
+          {c.ok === true && <CheckIcon />}
+          {c.text}
+        </li>
+      ))}
+      {extra > 0 && (
+        <li className="home-loc-more" title={chips.slice(COMPACT_CHIPS).map((c) => c.text).join(' · ')} data-ok="unknown">
+          +{extra}
+        </li>
+      )}
+    </ul>
   )
 }
 
@@ -132,7 +178,7 @@ function matchSummary(m: MatchScore): string {
   return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}${c.priority === 'normal' ? '' : ` (${c.priority})`}`).join(', ')
 }
 
-export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style, onOpen, detail }: Props) {
+export default function HomeCard({ listing: l, reasons, reasonsStatus, match, location, compact, className, style, onOpen, detail }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -187,6 +233,7 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, match, co
         </div>
         <h3 className="home-address">{address}</h3>
         {subAddress && <p className="home-sub">{subAddress}</p>}
+        {location && <LocationChips chips={location} compact={compact} />}
 
         <div className="tags home-tags">
           {bubbles.map((b) => (
