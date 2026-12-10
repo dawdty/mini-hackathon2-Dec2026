@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { CSSProperties } from 'react'
 import type { Listing } from '../types'
 import { STAGE_LABEL, fmtMoney, fmtNum } from '../match'
+import type { MatchScore } from '../match'
 
 interface Props {
   listing: Listing
@@ -9,6 +10,8 @@ interface Props {
   reasons?: string[]
   /** 'ai' shows the sparkle; 'loading' dims the rule-based bullets while the summary is written. */
   reasonsStatus?: 'loading' | 'ai' | 'fallback'
+  /** 0–100 preference match shown right of the name. */
+  match?: MatchScore
   compact?: boolean
   className?: string
   style?: CSSProperties
@@ -24,7 +27,11 @@ function HouseIcon() {
   )
 }
 
-export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, className, style }: Props) {
+function matchSummary(m: MatchScore): string {
+  return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}`).join(', ')
+}
+
+export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -36,6 +43,7 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
     ? [l.lot, l.community?.name].filter(Boolean).join(' · ') || place || 'Address to be announced'
     : `${l.address}${place ? `, ${place}` : ''}`
   const subAddress = noStreet && place && (l.lot || l.community) ? place : null
+  const summary = match ? matchSummary(match) : undefined
 
   const bubbles = [
     l.beds != null && `${fmtNum(l.beds)} bd`,
@@ -57,7 +65,14 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, compact, 
       </div>
 
       <div className="home-body">
-        <h2 className="home-name">{name}</h2>
+        <div className="home-title">
+          <h2 className="home-name">{name}</h2>
+          {match && (
+            <span className="match-score" data-tier={match.score >= 85 ? 'high' : match.score >= 70 ? 'mid' : 'low'} title={summary} role="img" aria-label={summary}>
+              {match.score}% match
+            </span>
+          )}
+        </div>
         <h3 className="home-address">{address}</h3>
         {subAddress && <p className="home-sub">{subAddress}</p>}
 

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import HomeCard from '../components/HomeCard'
-import { rankListings } from '../match'
+import { matchScore, rankListings } from '../match'
 import { prefetchWhy, useWhy } from '../why'
 import type { Decision, Listing, Preferences } from '../types'
 
@@ -97,6 +97,7 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
             <HomeCard
               key={l.id}
               listing={l}
+              match={matchScore(prefs, l)}
               reasons={isTop ? reasons : undefined}
               reasonsStatus={isTop ? status : undefined}
               className={`deck-card ${cls}`}

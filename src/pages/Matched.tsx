@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import HomeCard from '../components/HomeCard'
-import { rankListings } from '../match'
+import { matchScore, rankListings } from '../match'
 import type { Decision, Listing, Preferences } from '../types'
 
 interface Props {
@@ -12,7 +12,10 @@ interface Props {
 
 export default function Matched({ listings, prefs, decisions, onOpenDiscover }: Props) {
   const accepted = useMemo(
-    () => rankListings(prefs, listings).filter((l) => decisions[l.id] === 'accept'),
+    () =>
+      rankListings(prefs, listings)
+        .filter((l) => decisions[l.id] === 'accept')
+        .map((l) => ({ l, m: matchScore(prefs, l) })),
     [prefs, listings, decisions],
   )
 
@@ -37,8 +40,8 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
         {accepted.length} {accepted.length === 1 ? 'home' : 'homes'} you accepted.
       </p>
       <div className="match-grid">
-        {accepted.map((l) => (
-          <HomeCard key={l.id} listing={l} compact />
+        {accepted.map(({ l, m }) => (
+          <HomeCard key={l.id} listing={l} match={m} compact />
         ))}
       </div>
     </section>
