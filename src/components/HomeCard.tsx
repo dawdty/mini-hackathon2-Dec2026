@@ -19,6 +19,8 @@ interface Props {
   onOpen?: () => void
   /** Show the full listing details (modal). */
   detail?: boolean
+  /** Optional card-level actions shown below the listing details. */
+  actions?: ReactNode
   className?: string
   style?: CSSProperties
 }
@@ -132,7 +134,7 @@ function matchSummary(m: MatchScore): string {
   return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}${c.priority === 'normal' ? '' : ` (${c.priority})`}`).join(', ')
 }
 
-export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style, onOpen, detail }: Props) {
+export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style, onOpen, detail, actions }: Props) {
   const [broken, setBroken] = useState<string | null>(null)
   const src = l.image_url ?? l.community?.image_url ?? null
   const showImg = !!src && broken !== src
@@ -237,6 +239,8 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, match, co
             )}
           </p>
         )}
+
+        {actions && <div className="home-actions">{actions}</div>}
       </div>
     </article>
   )

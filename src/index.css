@@ -447,6 +447,11 @@ footer strong { color: var(--ink); font-weight: 640; }
   .home-card:not(.compact) .home-why { margin-top: 18px; }
   .home-card:not(.compact) .home-builder { margin-top: auto; padding-top: 16px; }
 }
+.home-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.home-card.compact .home-actions { margin-top: 10px; }
+.home-dialog .home-actions { padding-top: 6px; }
+.remove-match { color: var(--muted); }
+.home-card.clickable .home-actions { position: relative; z-index: 1; }
 .nearby-read { margin-top: 14px; }
 .match-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; align-items: start; }
 

@@ -8,9 +8,10 @@ interface Props {
   prefs: Preferences
   decisions: Record<number, Decision>
   onOpenDiscover: () => void
+  onRemoveMatch: (id: number) => void
 }
 
-export default function Matched({ listings, prefs, decisions, onOpenDiscover }: Props) {
+export default function Matched({ listings, prefs, decisions, onOpenDiscover, onRemoveMatch }: Props) {
   const accepted = useMemo(
     () =>
       rankListings(prefs, listings)
@@ -24,6 +25,20 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
   const openerRef = useRef<HTMLElement | null>(null)
   const selected = useMemo(() => accepted.find(({ l }) => l.id === openId) ?? null, [accepted, openId])
   const hasSelected = selected !== null
+
+  const removeMatch = (l: Listing) => {
+    if (openId === l.id) setOpenId(null)
+    onRemoveMatch(l.id)
+  }
+
+  const removeButton = (l: Listing) => {
+    const name = l.plan_name ?? l.community?.name ?? 'Home'
+    return (
+      <button type="button" className="btn ghost remove-match" aria-label={`Remove ${name} from matched homes`} onClick={() => removeMatch(l)}>
+        Remove match
+      </button>
+    )
+  }
 
   useEffect(() => {
     const d = dialogRef.current
@@ -70,6 +85,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
               openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
               setOpenId(l.id)
             }}
+            actions={removeButton(l)}
           />
         ))}
       </div>
@@ -93,7 +109,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover }: 
                 <path d="M6 6l12 12M18 6 6 18" />
               </svg>
             </button>
-            <HomeCard listing={selected.l} match={selected.m} reasons={explainMatch(prefs, selected.l)} detail />
+            <HomeCard listing={selected.l} match={selected.m} reasons={explainMatch(prefs, selected.l)} detail actions={removeButton(selected.l)} />
           </>
         )}
       </dialog>

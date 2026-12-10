@@ -108,6 +108,22 @@ export default function App() {
     [username],
   )
 
+  const removeDecision = useCallback(
+    (id: number) => {
+      if (!username) return
+      setSession((s) => {
+        if (!s || s.decisions[id] !== 'accept') return s
+        const decisions = { ...s.decisions }
+        delete decisions[id]
+        const unseen = Math.max(0, s.unseen - 1)
+        saveDecisions(username, decisions)
+        if (unseen !== s.unseen) saveUnseen(username, unseen)
+        return { ...s, decisions, unseen }
+      })
+    },
+    [username],
+  )
+
   const showNav = session !== null && (route === 'discover' || route === 'matched' || route === 'settings')
 
   const body = () => {
@@ -147,7 +163,7 @@ export default function App() {
       )
     }
     return route === 'matched' ? (
-      <Matched listings={listings} prefs={session.prefs} decisions={session.decisions} onOpenDiscover={() => go('discover')} />
+      <Matched listings={listings} prefs={session.prefs} decisions={session.decisions} onOpenDiscover={() => go('discover')} onRemoveMatch={removeDecision} />
     ) : (
       <Discover
         listings={listings}
