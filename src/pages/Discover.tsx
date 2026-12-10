@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import HomeCard from '../components/HomeCard'
-import { explainMatch, rankListings } from '../match'
+import { rankListings } from '../match'
+import { prefetchWhy, useWhy } from '../why'
 import type { Decision, Listing, Preferences } from '../types'
 
 interface Props {
@@ -24,7 +25,13 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
   const timer = useRef<number | undefined>(undefined)
 
   const top = remaining[0]
-  const reasons = useMemo(() => (top ? explainMatch(prefs, top) : []), [prefs, top])
+  const { reasons, status } = useWhy(prefs, top)
+
+  // Warm the next card only: at most one extra request, so the next swipe shows the AI text instantly.
+  const next = remaining[1]
+  useEffect(() => {
+    if (next) prefetchWhy(prefs, next)
+  }, [prefs, next])
 
   const decide = useCallback(
     (d: Decision) => {
@@ -91,6 +98,7 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
               key={l.id}
               listing={l}
               reasons={isTop ? reasons : undefined}
+              reasonsStatus={isTop ? status : undefined}
               className={`deck-card ${cls}`}
               style={{ '--depth': depth, zIndex: VISIBLE - i } as CSSProperties}
             />

@@ -414,6 +414,8 @@ footer strong { color: var(--ink); font-weight: 640; }
 .home-price s { color: var(--soft); font-size: 14px; }
 .home-why { align-items: flex-start; flex-direction: column; gap: 8px; }
 .home-why ul { margin: 0; padding-left: 18px; display: grid; gap: 3px; }
+.home-why.is-loading ul { opacity: .65; }
+.home-why-status { margin: 0; color: var(--muted); font-size: 12.5px; }
 .home-builder { margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; color: var(--muted); font-size: 13px; }
 .home-card.compact .home-body { padding: 12px 14px 14px; }
 .home-card.compact .home-name { font-size: 18px; }
