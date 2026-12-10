@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { CSSProperties } from 'react'
-import type { Listing } from '../types'
+import type { BuilderReviews, Listing } from '../types'
 import { STAGE_LABEL, fmtMoney, fmtNum } from '../match'
 import type { MatchScore } from '../match'
 
@@ -24,6 +24,54 @@ function HouseIcon() {
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M10 19.5v-5h4v5" />
     </svg>
+  )
+}
+
+/** "Ashton Woods Homes and Starlight Homes" -> "Ashton Woods"; keeps the line short on cards. */
+const shortBuilder = (name: string) => name.split(/,| and | Homes| Corporation| Inc\b| of /)[0].trim() || name
+
+/** Google rating + reliability next to the builder's name. */
+function BuilderRating({ r }: { r: BuilderReviews }) {
+  const rel = r.reliability
+  const title = `${r.rating.toFixed(1)} stars from ${r.ratings.toLocaleString('en-US')} Google ratings` + (rel ? `; reliability ${rel.score}/100 (${rel.confidence.toLowerCase()} confidence)` : '')
+  return (
+    <span className="builder-rating" title={title}>
+      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6L8 1.6Z" />
+      </svg>
+      {r.rating.toFixed(1)}
+      <span className="builder-rating-n">({r.ratings.toLocaleString('en-US')})</span>
+      {rel && <span className="tag" data-rel={rel.label.toLowerCase()}>{rel.label} builder</span>}
+    </span>
+  )
+}
+
+/** What buyers say about the builder: AI summary of Google reviews, praise, complaints, and caveats. */
+function BuilderReviewsBlock({ r }: { r: BuilderReviews }) {
+  const issues = r.common_issues.filter((i) => i.mentions > 1).slice(0, 3)
+  return (
+    <details className="home-reviews">
+      <summary>What buyers say about {shortBuilder(r.name)}</summary>
+      {r.summary && <p>{r.summary}</p>}
+      {r.pros.length > 0 && (
+        <>
+          <h4>Praised for</h4>
+          <ul>{r.pros.slice(0, 3).map((x) => <li key={x}>{x}</li>)}</ul>
+        </>
+      )}
+      {r.cons.length > 0 && (
+        <>
+          <h4>Common complaints</h4>
+          <ul>{r.cons.slice(0, 3).map((x) => <li key={x}>{x}</li>)}</ul>
+        </>
+      )}
+      {issues.length > 0 && <p className="home-reviews-issues">Most mentioned problems: {issues.map((i) => `${i.issue.toLowerCase()} (${i.mentions})`).join('; ')}</p>}
+      <p className="home-reviews-src">
+        AI summary of {r.ratings.toLocaleString('en-US')} Google ratings and the reviews behind them
+        {r.reliability && `. Reliability ${r.reliability.score}/100, ${r.reliability.confidence.toLowerCase()} confidence`}.
+        {r.caveats[0] && ` Note: ${r.caveats[0]}`}
+      </p>
+    </details>
   )
 }
 
@@ -114,13 +162,17 @@ export default function HomeCard({ listing: l, reasons, reasonsStatus, match, co
         )}
 
         <p className="home-builder">
-          {l.builder?.name}
+          <span className="home-builder-name">
+            {l.builder?.name}
+            {l.builder?.reviews && <BuilderRating r={l.builder.reviews} />}
+          </span>
           {l.url && (
             <a href={l.url} target="_blank" rel="noreferrer">
               View on builder site
             </a>
           )}
         </p>
+        {l.builder?.reviews?.summary && <BuilderReviewsBlock r={l.builder.reviews} />}
       </div>
     </article>
   )

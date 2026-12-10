@@ -9,9 +9,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 3.99,
+  "rating_count": 445,
+  "review_summary": "Reviews are mostly positive, especially from local North Carolina buyers and their agents, who praise named sales staff and responsive communication. The most common praise is the sales team's helpfulness and transparency, with some buyers also calling the homes well built. The most common complaint is slow or unhelpful one-year warranty service, followed by defects such as cracked driveways, nail pops, plumbing and HVAC problems. Starlight Homes is named in the request but does not appear in any review, so these findings describe Ashton Woods only.",
+  "reviews_updated_at": "2026-12-10T17:07:35+00:00",
+  "reliability_score": 77,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 3.99,
+   "ratings": 445,
+   "reviews_read": 78,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-10-27",
+     "where": "Westland Ranch by Ashton Woods",
+     "text": "I want to recognize Kelly Fregia with Ashton Woods for her professionalism, responsiveness, and dedication to customer service. Kelly has been a pleasure to work with throughout the warranty process. She is..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-10-13",
+     "where": "The Point by Ashton Woods",
+     "text": "I had a wonderful experience working with Ashton Woods at The Point! As a buyer’s agent, I truly appreciated how smooth and seamless the entire process was from start to finish. The team was professional, responsive,..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-10-07",
+     "where": "Savaan by Ashton Woods",
+     "text": "I live in this neighborhood and it is so beautiful and the people in this neighborhood are so friendly and nice and this neighborhood is like my comfort zone out of my house"
+    }
+   ],
+   "summary": "Reviews are mostly positive, especially from local North Carolina buyers and their agents, who praise named sales staff and responsive communication. The most common praise is the sales team's helpfulness and transparency, with some buyers also calling the homes well built. The most common complaint is slow or unhelpful one-year warranty service, followed by defects such as cracked driveways, nail pops, plumbing and HVAC problems. Starlight Homes is named in the request but does not appear in any review, so these findings describe Ashton Woods only."
+  }
  },
  {
   "id": 38,
@@ -23,9 +53,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.18,
+  "rating_count": 141,
+  "review_summary": "Caruso Homes receives a mix of reviews that are largely positive about sales staff, floor plans, and design, but negative about construction quality and warranty follow-through. The most common praise is helpful, attentive sales agents and attractive, customizable floor plans. The most common complaints are workmanship defects (HVAC, plumbing, flooring) and slow or unresolved warranty work, which often appears after the warranty period or closeout. Local NC reviews are mostly about sales staff, while national reviews focus more on construction and warranty problems.",
+  "reviews_updated_at": "2026-12-10T17:08:12+00:00",
+  "reliability_score": 77,
+  "reliability_label": "Good",
+  "reliability_confidence": "Medium",
+  "review_tile": {
+   "rating": 4.18,
+   "ratings": 141,
+   "reviews_read": 38,
+   "recent": [
+    {
+     "stars": 1.0,
+     "date": "2026-11-19",
+     "where": "Caruso Homes at Ingrams Point",
+     "text": "Buyer Beware\n\nI purchased a Caruso home in 2022 and took possession in 2023 after a one-year lease-back period. During my first year in the home, I identified numerous construction and workmanship issues that were..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-10-14",
+     "where": "Caruso Homes - Corporate Office",
+     "text": "We’ve been in our home for 3 years and recently had an issue with water leaking in the basement from the well line coming through the foundation. I called the construction manager that we worked with during the build..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-10-06",
+     "where": "Caruso Homes - Corporate Office",
+     "text": "If you are considering a Caruso Home, we have one word for you: don’t. The amount and magnitude of quality omissions and oversights were appalling. We were fortunate enough to be able to visit our construction site..."
+    }
+   ],
+   "summary": "Caruso Homes receives a mix of reviews that are largely positive about sales staff, floor plans, and design, but negative about construction quality and warranty follow-through. The most common praise is helpful, attentive sales agents and attractive, customizable floor plans. The most common complaints are workmanship defects (HVAC, plumbing, flooring) and slow or unresolved warranty work, which often appears after the warranty period or closeout. Local NC reviews are mostly about sales staff, while national reviews focus more on construction and warranty problems."
+  }
  },
  {
   "id": 56,
@@ -37,9 +97,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.32,
+  "rating_count": 2049,
+  "review_summary": "Reviews are mostly positive, but they mostly praise sales agents, and the most serious complaints come from after move-in. Buyers most often praise the sales staff for being responsive, patient, and transparent, along with a few mentions of good home quality and warranty repairs that were done well. The most common complaints are warranty claims that were denied or slow, plus drainage, grading, and build-defect problems. The harshest reviews (1-star, mostly from national pages) describe unresolved defects and unanswered warranty tickets.",
+  "reviews_updated_at": "2026-12-10T17:08:48+00:00",
+  "reliability_score": 84,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.32,
+   "ratings": 2049,
+   "reviews_read": 80,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-11-27",
+     "where": "D.R. Horton Corporate Headquarters",
+     "text": "As a real estate agent, I love working with DR Horton homes. I’ve recently closed on two properties, one in Denton and one in Argyle, and my clients could not be happier. To get this quality of a home at a low price..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-11-24",
+     "where": "D.R. Horton Orlando Division Office",
+     "text": "I would strongly caution anyone considering purchasing a new home from D.R. Horton to do their research and thoroughly inspect everything before closing.\n\nWe purchased a new construction home from D.R. Horton in..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-04",
+     "where": "Quail Ranch by D.R. Horton",
+     "text": "I am so grateful for the opportunity I had to buy my house with D R Horton, and I couldn't have done it without the help of John Ashton. He is an excellent sales manager who made us feel the warmth we needed during..."
+    }
+   ],
+   "summary": "Reviews are mostly positive, but they mostly praise sales agents, and the most serious complaints come from after move-in. Buyers most often praise the sales staff for being responsive, patient, and transparent, along with a few mentions of good home quality and warranty repairs that were done well. The most common complaints are warranty claims that were denied or slow, plus drainage, grading, and build-defect problems. The harshest reviews (1-star, mostly from national pages) describe unresolved defects and unanswered warranty tickets."
+  }
  },
  {
   "id": 49,
@@ -51,9 +141,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.07,
+  "rating_count": 501,
+  "review_summary": "Reviews of David Weekley Homes are mixed, with strong praise for sales and builder staff but frequent complaints after move-in. Buyers most often praise individual salespeople, builders, and warranty managers, and the craftsmanship and design of the homes. The most common complaints are slow or unresponsive warranty service, recurring defects such as roof leaks, moisture, and mold, and builder-controlled HOAs with high fees.",
+  "reviews_updated_at": "2026-12-10T17:09:28+00:00",
+  "reliability_score": 76,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.07,
+   "ratings": 501,
+   "reviews_read": 58,
+   "recent": [
+    {
+     "stars": 1.0,
+     "date": "2026-11-03",
+     "where": "Lakes of River Trails - David Weekley Homes",
+     "text": "Absolutely don’t ever live here. The HOA is a massive joke. They pay Karen’s to take photos of every issue. Even if the issue was there for a single day. If you call the number to try to talk to the Karen’s about the..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-02",
+     "where": "NoVi Chatham Park - David Weekley Homes",
+     "text": "Moving into a high quality david weekley home was great,but what made it even better were Heather and Danny.\nI could really tell they treated customers with sincerely.\nThank you everyone!!"
+    },
+    {
+     "stars": 2.0,
+     "date": "2026-10-26",
+     "where": "David Weekley Homes Corporate Office (Home Services Team)",
+     "text": "Buying a dream home should be an exciting experience, but my experience with David Weekley Homes has been deeply disappointing.\n\nI selected my home’s exterior paint color expecting transparency and the opportunity to..."
+    }
+   ],
+   "summary": "Reviews of David Weekley Homes are mixed, with strong praise for sales and builder staff but frequent complaints after move-in. Buyers most often praise individual salespeople, builders, and warranty managers, and the craftsmanship and design of the homes. The most common complaints are slow or unresponsive warranty service, recurring defects such as roof leaks, moisture, and mold, and builder-controlled HOAs with high fees."
+  }
  },
  {
   "id": 58,
@@ -65,9 +185,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 3.83,
+  "rating_count": 647,
+  "review_summary": "Reviews of Dream Finders Homes are sharply split by when the buyer was writing. Most of the 71 reviews are 5-star praise for sales agents and sales offices, often written by real estate agents, and the Google ratings range from 2.9★ to 5★ across listings. The most common complaint is slow or unhelpful post-purchase warranty service, usually paired with defects such as drainage and grading problems, HVAC or AC failures, subfloor movement, roof leaks, and foundation or wall cracks. Buyers who describe living in the homes are much less positive than those describing the sales process.",
+  "reviews_updated_at": "2026-12-10T17:10:13+00:00",
+  "reliability_score": 75,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 3.83,
+   "ratings": 647,
+   "reviews_read": 71,
+   "recent": [
+    {
+     "stars": 1.0,
+     "date": "2026-12-04",
+     "where": "Dream Finders Homes",
+     "text": "Poor communication and misleading deposit terms at Stark Farms(Dream finder homes)\nMy husband and I had an awful experience with Beazer Homes at Stark Farms in Denton. As first-time buyers, we trusted their guidance,..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-11-23",
+     "where": "Dream Finders Homes",
+     "text": "I have been in my new construction home for 2 1/2 years and putting all the other issues aside, the worst issue is the AC unit.   I have had three companies come out, they all say this builder is notorious for..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-11-07",
+     "where": "Dream Finders Homes",
+     "text": "SO Y'ALL LEAVE ME WITH NO CHOICE, AND THIS IS GOING ON THE BETTER BUSINESS BUREAU, DON'T BUY A HOME FROM DREAM FINDERS HOMES\nI'm an African American so I was approved for a 530,000 FHA Loan sometime in August but..."
+    }
+   ],
+   "summary": "Reviews of Dream Finders Homes are sharply split by when the buyer was writing. Most of the 71 reviews are 5-star praise for sales agents and sales offices, often written by real estate agents, and the Google ratings range from 2.9★ to 5★ across listings. The most common complaint is slow or unhelpful post-purchase warranty service, usually paired with defects such as drainage and grading problems, HVAC or AC failures, subfloor movement, roof leaks, and foundation or wall cracks. Buyers who describe living in the homes are much less positive than those describing the sales process."
+  }
  },
  {
   "id": 60,
@@ -79,9 +229,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.36,
+  "rating_count": 611,
+  "review_summary": "Across 80 reviews, sentiment is mostly positive, and most reviewers praise the sales staff, named agents and builder project managers, and the neighborhoods. The most common complaint is post-move-in defects, especially flooring, drainage and grading, and plumbing, followed by warranty requests that were slow, denied, or left unanswered. Several reviewers also describe sales promises that were not kept and build timelines that ran long.",
+  "reviews_updated_at": "2026-12-10T17:10:43+00:00",
+  "reliability_score": 83,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.36,
+   "ratings": 611,
+   "reviews_read": 80,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-11-13",
+     "where": "Eastwood Community",
+     "text": "A truly beautiful and pleasant place to enjoy nature, go for a walk, take your pet out, or simply disconnect from your daily routine for a while. It's one of those places where you can enjoy the peace and quiet while..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-10-24",
+     "where": "Eastwood Homes - Raleigh, NC Division & Build On Your Lot Office",
+     "text": "When we first toured the property, we were sold on a bunch of lies. We were told we'd get \"X amount of dollars for upgrades\" due to military promotions. We were also told we could have shiplap done in the entry \"by..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-09-28",
+     "where": "Eastwood Homes",
+     "text": "My experience with Michael while visiting Eastwood Townhomes at Lake Carolina was absolutely wonderful! From the moment I arrived, Michael was professional, friendly, welcoming, and incredibly easy to talk to. He..."
+    }
+   ],
+   "summary": "Across 80 reviews, sentiment is mostly positive, and most reviewers praise the sales staff, named agents and builder project managers, and the neighborhoods. The most common complaint is post-move-in defects, especially flooring, drainage and grading, and plumbing, followed by warranty requests that were slow, denied, or left unanswered. Several reviewers also describe sales promises that were not kept and build timelines that ran long."
+  }
  },
  {
   "id": 64,
@@ -93,9 +273,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.35,
+  "rating_count": 99,
+  "review_summary": "Ratings are mostly 4 to 5 stars across Epcon's listings, and the reviews are largely positive about floor plans, design, and sales staff, though many come from model-home visits. The most common complaints involve build quality and post-purchase defects, such as failed HVAC, drywall cracks, deteriorating concrete, and materials that seem cheap for the price. Several buyers also say warranty claims were denied or went unanswered, especially in the Raleigh and Charlotte areas.",
+  "reviews_updated_at": "2026-12-10T17:11:27+00:00",
+  "reliability_score": 83,
+  "reliability_label": "Good",
+  "reliability_confidence": "Medium",
+  "review_tile": {
+   "rating": 4.35,
+   "ratings": 99,
+   "reviews_read": 47,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-12-05",
+     "where": "The Courtyards at Holly Springs, an Epcon Community",
+     "text": "Wow, what a beautiful model home. Today was the soft opening and it was such a pleasure to be invited. The house is absolutely beautiful, well-appointed, and in a great location! Jon-Scott, Michael, Sherri and..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-12-05",
+     "where": "The Courtyards at Holly Springs, an Epcon Community",
+     "text": "Everyone has been great to work with!   We are currently in construction and looking forward to moving in!\n\nMichael, Lori, John, Christian, Sherri are delightful along with teams at other departments!!"
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-12-05",
+     "where": "The Courtyards at Holly Springs, an Epcon Community",
+     "text": "Beautiful homes! We are so excited to move in!"
+    }
+   ],
+   "summary": "Ratings are mostly 4 to 5 stars across Epcon's listings, and the reviews are largely positive about floor plans, design, and sales staff, though many come from model-home visits. The most common complaints involve build quality and post-purchase defects, such as failed HVAC, drywall cracks, deteriorating concrete, and materials that seem cheap for the price. Several buyers also say warranty claims were denied or went unanswered, especially in the Raleigh and Charlotte areas."
+  }
  },
  {
   "id": 75,
@@ -107,9 +317,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.28,
+  "rating_count": 113,
+  "review_summary": "Most Garman Homes reviews are positive: 25 of 29 are 5-star, one is 3-star, and three are 1-star. Buyers most often praise their sales reps and communication, along with build quality and the design of the homes. The most common complaint is post-purchase: warranty service, especially two 1-star reviews from one Wendell Falls dispute over a tripping main breaker and a voided warranty, plus defects such as cracking, paint fading, and drainage problems.",
+  "reviews_updated_at": "2026-12-10T17:11:55+00:00",
+  "reliability_score": 82,
+  "reliability_label": "Good",
+  "reliability_confidence": "Medium",
+  "review_tile": {
+   "rating": 4.28,
+   "ratings": 113,
+   "reviews_read": 29,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-10-20",
+     "where": "Spring Valley by Garman Homes",
+     "text": "Great place to live and excellent builder!"
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-08-27",
+     "where": "Garman Homes at The Preserve at Marks Creek",
+     "text": "I cannot say enough wonderful things about my experience with Adair! As a first-time homebuyer, I had so many questions throughout the process, and she was incredibly informative, patient, and helpful every step of..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-08-12",
+     "where": "Garman Homes at The Preserve at Marks Creek",
+     "text": "Diane was an amazing help! She made time for us to view homes and followed up with ample information about the houses available. She was a pleasure to work with!"
+    }
+   ],
+   "summary": "Most Garman Homes reviews are positive: 25 of 29 are 5-star, one is 3-star, and three are 1-star. Buyers most often praise their sales reps and communication, along with build quality and the design of the homes. The most common complaint is post-purchase: warranty service, especially two 1-star reviews from one Wendell Falls dispute over a tripping main breaker and a voided warranty, plus defects such as cracking, paint fading, and drainage problems."
+  }
  },
  {
   "id": 93,
@@ -121,9 +361,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.34,
+  "rating_count": 461,
+  "review_summary": "Overall sentiment is strongly positive: 42 of 53 reviews are 5-star, and most praise sales and construction staff (Renee, Holly, Hien, Kayce) and the communities' feel and location. The most common complaints from homeowners are post-move-in defects (water intrusion, drafts, missing insulation, poor grading) and slow or unhelpful warranty responses. Sales conduct and pricing transparency are the other recurring negatives, and they come from a small number of reviews.",
+  "reviews_updated_at": "2026-12-10T17:12:20+00:00",
+  "reliability_score": 85,
+  "reliability_label": "Excellent",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.34,
+   "ratings": 461,
+   "reviews_read": 53,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-11-20",
+     "where": "Abberly Liberty Crossing Apartment Homes by HHHunt",
+     "text": "Shaquilla was great and answered all of my questions.  She was very informative about the property.  I enjoyed my viewing with her."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-15",
+     "where": "HHHunt Homes at Oak Meadow",
+     "text": "Everyone I have worked with here at Hunt has been amazing. From Tyler and Mia on the sales side to Ryan on the construction side. This has been an amazing home buying process. Constant updates and honest answers."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-10-13",
+     "where": "HHHunt Homes at Magnolia Green Townhomes",
+     "text": "I can’t say enough good things about Hien!  He listened to what was most important to me and knew exactly which home I needed to see. The moment I walked in, I knew I had found my home!  He worked great with my agent..."
+    }
+   ],
+   "summary": "Overall sentiment is strongly positive: 42 of 53 reviews are 5-star, and most praise sales and construction staff (Renee, Holly, Hien, Kayce) and the communities' feel and location. The most common complaints from homeowners are post-move-in defects (water intrusion, drafts, missing insulation, poor grading) and slow or unhelpful warranty responses. Sales conduct and pricing transparency are the other recurring negatives, and they come from a small number of reviews."
+  }
  },
  {
   "id": 112,
@@ -135,9 +405,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.64,
+  "rating_count": 1988,
+  "review_summary": "Reviews of KB Home are strongly positive overall, driven mainly by praise for individual sales staff and design studio consultants, who are named repeatedly as patient, knowledgeable, and communicative. The most common complaint is post-closing: homeowners describe roof leaks and defects, flooring and paver problems, and slow or denied warranty service. Most of the negative post-purchase reviews come from the national (non-NC) communities, while the NC reviews are more mixed, with the Birchwood Trails and Matthews Ridge complaints carrying the most serious build and warranty concerns.",
+  "reviews_updated_at": "2026-12-10T17:13:18+00:00",
+  "reliability_score": 89,
+  "reliability_label": "Excellent",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.64,
+   "ratings": 1988,
+   "reviews_read": 80,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-11-22",
+     "where": "KB Home Raleigh Design Studio",
+     "text": "My best friend since high school and I decided to take the leap and buy homes next to each other for our 50th so we can be neighbors for life! Penny and Dixie have been wonderful in helping us navigate this exciting..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-19",
+     "where": "KB Home Orlando Design Studio",
+     "text": "I had such a wonderful experience at KB Home Design Studio! My design consultant, Mrs. Kimberly Hausler, was absolutely amazing from beginning to end. I honestly went in feeling lost and overwhelmed because I wasn’t..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-18",
+     "where": "KB Home Tampa Design Studio",
+     "text": "Working with Kait at the design studio was a pleasure. I remember when I first came to do a tour, she wasn’t the person that did the tour with me initially, but she was helping another family and I was all tuned in..."
+    }
+   ],
+   "summary": "Reviews of KB Home are strongly positive overall, driven mainly by praise for individual sales staff and design studio consultants, who are named repeatedly as patient, knowledgeable, and communicative. The most common complaint is post-closing: homeowners describe roof leaks and defects, flooring and paver problems, and slow or denied warranty service. Most of the negative post-purchase reviews come from the national (non-NC) communities, while the NC reviews are more mixed, with the Birchwood Trails and Matthews Ridge complaints carrying the most serious build and warranty concerns."
+  }
  },
  {
   "id": 119,
@@ -149,9 +449,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.1,
+  "rating_count": 815,
+  "review_summary": "Reviews are mostly positive about Lennar's sales staff and loan/sales reps, with many 5-star ratings praising responsiveness and guidance. The most common complaints are post-purchase build quality (drywall nail pops, cracks, loose fixtures) and slow or denied warranty repairs, especially for AC/HVAC. Negative sales experiences, high-pressure tactics, and earnest-money delays also appear, mostly in a few communities.",
+  "reviews_updated_at": "2026-12-10T17:13:57+00:00",
+  "reliability_score": 78,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.1,
+   "ratings": 815,
+   "reviews_read": 80,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-11-23",
+     "where": "Lennar at Providence",
+     "text": "Couldn’t be happier with the home buying experience with Kendra! It was so refreshing to have the guidance of someone who really understands both the Lennar homes and her customers.\n\nKendra is positive, super..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-22",
+     "where": "Lennar at Providence",
+     "text": "I recently completed a real estate transaction with Kendra, and I can't recommend her highly enough. From start to finish she was professional and responsive, and communicated at every step. A transaction has a lot..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-19",
+     "where": "Lennar at Tillage Farms",
+     "text": "My story with Lennar happened within a week. My first point of contact was with John. The takeaway from our deal was “ride with me to the house”. From first steps I felt included and confident. We looked over some..."
+    }
+   ],
+   "summary": "Reviews are mostly positive about Lennar's sales staff and loan/sales reps, with many 5-star ratings praising responsiveness and guidance. The most common complaints are post-purchase build quality (drywall nail pops, cracks, loose fixtures) and slow or denied warranty repairs, especially for AC/HVAC. Negative sales experiences, high-pressure tactics, and earnest-money delays also appear, mostly in a few communities."
+  }
  },
  {
   "id": 138,
@@ -163,9 +493,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.4,
+  "rating_count": 1822,
+  "review_summary": "Reviews are sharply split by stage. Sales-office and community experiences are mostly praised, but post-closing warranty service is the dominant complaint, with many reviewers describing unanswered calls, missed or unannounced repair appointments, and repairs denied as \"not covered.\" Build-quality defects such as HVAC sizing, flooring and tile problems, cracked or crooked walls, and drainage issues are the other common complaint. Several reviews also describe pricing changes or deposit disputes before closing.",
+  "reviews_updated_at": "2026-12-10T17:15:00+00:00",
+  "reliability_score": 78,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.4,
+   "ratings": 1822,
+   "reviews_read": 57,
+   "recent": [
+    {
+     "stars": 1.0,
+     "date": "2026-11-13",
+     "where": "Eastridge by Meritage Homes",
+     "text": "I will not recommend buying a house in this neighborhood. I bought a house here and both developers have multiple issue. Also the crime in this community is through the roof and company managing the HOA won’t help or..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-11-11",
+     "where": "Meritage Homes",
+     "text": "We bought a Meritage home four years ago and had problems from day one: an incomplete punch list, water damage from premature sheetrock installation, and flooring already separating. Four years later, an independent..."
+    },
+    {
+     "stars": 1.0,
+     "date": "2026-11-10",
+     "where": "Meritage Homes - Dallas Corporate Office",
+     "text": "I’ve been chasing John Russell around for almost one year trying to get repairs completed that should have been covered in our one year warranty. Can’t get an email or a phone call back and one of the things on our..."
+    }
+   ],
+   "summary": "Reviews are sharply split by stage. Sales-office and community experiences are mostly praised, but post-closing warranty service is the dominant complaint, with many reviewers describing unanswered calls, missed or unannounced repair appointments, and repairs denied as \"not covered.\" Build-quality defects such as HVAC sizing, flooring and tile problems, cracked or crooked walls, and drainage issues are the other common complaint. Several reviews also describe pricing changes or deposit disputes before closing."
+  }
  },
  {
   "id": 166,
@@ -177,9 +537,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.56,
+  "rating_count": 1670,
+  "review_summary": "Most of the 80 reviews are positive, and buyers most often praise individual sales agents and construction managers for responsiveness and professionalism. The most common complaint is that repairs and warranty work after closing were slow, incomplete, or deflected, with drainage, flooring, and leak problems recurring. Local NC reviews include more post-purchase complaints than national ones, though the overall picture is mixed.",
+  "reviews_updated_at": "2026-12-10T17:15:39+00:00",
+  "reliability_score": 86,
+  "reliability_label": "Excellent",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.56,
+   "ratings": 1670,
+   "reviews_read": 80,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-12-03",
+     "where": "Pulte Homes - Houston Regional Office",
+     "text": "I had a wonderful experience with Pulte Homes throughout the entire building and closing process. I truly appreciated the team's professionalism, communication, attention to detail, and commitment to customer..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-12-02",
+     "where": "Parkside at Anthem at Merrill Ranch by Pulte Homes",
+     "text": "This is amazing!! It's a great resort style community to live in with children."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-12-01",
+     "where": "EverBe by Pulte Homes",
+     "text": "We had an exceptional experience building our new home with Pulte and couldn’t be happier with our decision. The professionalism, communication, quality of workmanship, and dedication to customer satisfaction made..."
+    }
+   ],
+   "summary": "Most of the 80 reviews are positive, and buyers most often praise individual sales agents and construction managers for responsiveness and professionalism. The most common complaint is that repairs and warranty work after closing were slow, incomplete, or deflected, with drainage, flooring, and leak problems recurring. Local NC reviews include more post-purchase complaints than national ones, though the overall picture is mixed."
+  }
  },
  {
   "id": 188,
@@ -191,9 +581,39 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 4.32,
+  "rating_count": 1537,
+  "review_summary": "Across 59 reviews for Smith Douglas Homes' communities, sentiment is mostly positive about the buying process, especially sales agents and some construction managers, and many reviewers praise their homes and layouts. The most common complaint is post-move-in problems: yard grading and drainage, failed sod, cracking siding or flooring, and warranty claims that were dismissed as cosmetic or only partly fixed. Local (NC) reviews are fewer and more favorable overall, and most national reviews come from other communities, so the picture varies by location.",
+  "reviews_updated_at": "2026-12-10T17:16:23+00:00",
+  "reliability_score": 81,
+  "reliability_label": "Good",
+  "reliability_confidence": "High",
+  "review_tile": {
+   "rating": 4.32,
+   "ratings": 1537,
+   "reviews_read": 59,
+   "recent": [
+    {
+     "stars": 5.0,
+     "date": "2026-12-02",
+     "where": "Audubon - Smith Douglas Homes",
+     "text": "There are not enough words in the English language to describe how amazing the entire team at Smith Douglas is. Over the process I interacted with Kris, our build specialist and KC, the construction manager and they..."
+    },
+    {
+     "stars": 3.0,
+     "date": "2026-11-06",
+     "where": "Smith Douglas Homes",
+     "text": "My home buying experience started out like a dream come true for my wife and I. Then the dream turned into lies, deception and more lies. We’d got our own inspection prior to closing and there were some things that..."
+    },
+    {
+     "stars": 2.0,
+     "date": "2026-11-03",
+     "where": "Smith Douglas Homes",
+     "text": "Overall Samantha was great, the Lenders made the process flow smoothly. Jacob was great with handling my concerns prior to closing. Dana who handles warranties, has been great at responding quickly to the concerns I..."
+    }
+   ],
+   "summary": "Across 59 reviews for Smith Douglas Homes' communities, sentiment is mostly positive about the buying process, especially sales agents and some construction managers, and many reviewers praise their homes and layouts. The most common complaint is post-move-in problems: yard grading and drainage, failed sod, cracking siding or flooring, and warranty claims that were dismissed as cosmetic or only partly fixed. Local (NC) reviews are fewer and more favorable overall, and most national reviews come from other communities, so the picture varies by location."
+  }
  },
  {
   "id": 203,
@@ -205,8 +625,38 @@
   "tier": "production",
   "has_inventory": true,
   "lead_email": null,
-  "rating": null,
-  "rating_count": null,
-  "review_summary": null
+  "rating": 3.84,
+  "rating_count": 475,
+  "review_summary": "Reviews are overall very positive: most are 5-star and praise the sales team, with Nate, Noah, Keila, Laurie and Katrina, Jarita, and Edmund named most often. The most common complaints are about post-closing build quality (leaks, cracks, defects) and warranty responsiveness. Several negative reviews also mention HOA handling, pricing, and a mortgage rate that differed from the quoted rate.",
+  "reviews_updated_at": "2026-12-10T17:17:01+00:00",
+  "reliability_score": null,
+  "reliability_label": null,
+  "reliability_confidence": null,
+  "review_tile": {
+   "rating": 3.84,
+   "ratings": 475,
+   "reviews_read": 79,
+   "recent": [
+    {
+     "stars": 1.0,
+     "date": "2026-12-04",
+     "where": "Young Farm by Taylor Morrison",
+     "text": "Extremely Disappointed and Dissatisfied customer with the Taylor Morrison-Young Farm-Cary, North Carolina\nWe are extremely disappointed and dissatisfied with our experience with Taylor Morrison. Especially with the..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-27",
+     "where": "Stratford Hills - Taylor Morrison",
+     "text": "If you’re looking at Stratford Hills, I can easily recommend Taylor Morrison. Their team was professional from start to finish—the new home demonstration was thorough, closing went smoothly with no issues, and the..."
+    },
+    {
+     "stars": 5.0,
+     "date": "2026-11-25",
+     "where": "Silverstone - Taylor Morrison",
+     "text": "Jarita made our home-buying experience so smooth right from the start! She took the time to show us around the model home, thoroughly answered every question we had, and was very accommodating and flexible when it..."
+    }
+   ],
+   "summary": "Reviews are overall very positive: most are 5-star and praise the sales team, with Nate, Noah, Keila, Laurie and Katrina, Jarita, and Edmund named most often. The most common complaints are about post-closing build quality (leaks, cracks, defects) and warranty responsiveness. Several negative reviews also mention HOA handling, pricing, and a mortgage rate that differed from the quoted rate."
+  }
  }
 ]

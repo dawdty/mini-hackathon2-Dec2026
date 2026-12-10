@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-12-10T16:19:14+00:00",
+ "generated_at": "2026-12-10T17:38:51+00:00",
  "counts": {
   "listings": 506,
   "plans": 111,
   "communities": 184,
-  "builders": 15
+  "builders": 15,
+  "builder_reviews": 15
  }
 }

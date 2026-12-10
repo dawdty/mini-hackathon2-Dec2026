@@ -1,5 +1,6 @@
 import { fmtAcre, fmtMoney, fmtNum } from './match'
 import { listingCoords } from './geo'
+import { activeNearby, describeNearby } from './nearby'
 import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, SearchArea, Strictness } from './types'
 
 /** Slider limits, taken from the spread of listings.json. */
@@ -113,6 +114,7 @@ export const PRIORITY_LABEL: Record<PriorityKey, string> = {
   sqft: 'Square feet',
   acreage: 'Acreage',
   stage: 'Stage',
+  nearby: 'Places nearby',
   notes: 'Additional needs',
 }
 
@@ -134,6 +136,7 @@ export function priorityKeys(p: Preferences): PriorityKey[] {
   const keys: PriorityKey[] = ['budget', 'location', 'homeType', 'beds', 'baths', 'sqft']
   if (p.acreage) keys.push('acreage')
   keys.push('stage')
+  if (activeNearby(p)) keys.push('nearby')
   if (p.notes.trim()) keys.push('notes')
   return keys
 }
@@ -168,7 +171,9 @@ export function describePrefs(p: Preferences): PrefRow[] {
   rows.push(
     { id: 'stages', label: 'Looking for', value: STAGE_OPTIONS.filter((s) => p.stages.includes(s.value)).map((s) => s.label).join(', ') || 'Not set' },
     { id: 'notes', label: 'Other needs', value: p.notes.trim() || 'None' },
-    { id: 'priorities', label: 'Priorities', value: describePriorities(p) },
   )
+  const near = activeNearby(p)
+  if (near) rows.push({ id: 'notes', label: 'Places nearby', value: describeNearby(near) })
+  rows.push({ id: 'priorities', label: 'Priorities', value: describePriorities(p) })
   return rows
 }

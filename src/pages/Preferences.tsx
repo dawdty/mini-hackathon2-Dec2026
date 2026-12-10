@@ -9,6 +9,7 @@ import WizardNav from '../components/WizardNav'
 import { fmtMoney, fmtNum, rankListings } from '../match'
 import { BOUNDS, DEFAULT_ACREAGE, STAGE_OPTIONS, cityOptions, fmtAcres, hasYardType, homeTypeOptions } from '../options'
 import type { StepId } from '../options'
+import { describeNearby, fetchNearby } from '../nearby'
 import { DEFAULT_PREFERENCES } from '../prefs'
 import type { Listing, Preferences as Prefs, Range } from '../types'
 
@@ -67,6 +68,9 @@ export default function Preferences({ listings, saved, onConfirm }: Props) {
   // Steps the user has passed. After jumping back from the summary, Next goes to the first unanswered step, else the summary.
   const [answered, setAnswered] = useState<Set<StepId>>(() => new Set(saved ? activeSteps(saved, false) : []))
   const [fromSummary, setFromSummary] = useState(false)
+  // Reading places out of the notes (/api/nearby) when leaving the notes step.
+  const [reading, setReading] = useState(false)
+  const [readError, setReadError] = useState<string | null>(null)
   const heading = useRef<HTMLHeadingElement>(null)
 
   const steps = activeSteps(draft, !editing)
@@ -96,13 +100,40 @@ export default function Preferences({ listings, saved, onConfirm }: Props) {
     }
   }
 
+  const readNotes = async (notes: string) => {
+    setReading(true)
+    setReadError(null)
+    try {
+      const nearby = await fetchNearby(notes, AbortSignal.timeout(120_000))
+      patch({ nearby })
+      advance()
+    } catch (err) {
+      patch({ nearby: null })
+      setReadError((err as Error).name === 'TimeoutError' ? 'This is taking too long.' : (err as Error).message)
+    } finally {
+      setReading(false)
+    }
+  }
+
   const next = (e: FormEvent) => {
     e.preventDefault()
-    if (!valid) return
+    if (!valid || reading) return
     if (step === 'summary') {
       onConfirm({ ...draft, notes: draft.notes.trim() })
       return
     }
+    if (step === 'notes') {
+      const notes = draft.notes.trim()
+      if (!notes) patch({ nearby: null })
+      else if (!readError && draft.nearby?.notes !== notes) {
+        void readNotes(notes)
+        return
+      }
+    }
+    advance()
+  }
+
+  const advance = () => {
     const done = new Set(answered).add(step)
     setAnswered(done)
     if (fromSummary) {
@@ -220,12 +251,27 @@ export default function Preferences({ listings, saved, onConfirm }: Props) {
                 value={draft.notes}
                 aria-labelledby="step-title"
                 aria-describedby="notes-count"
-                placeholder="Optional. A first-floor primary suite, a big yard, a quiet street…"
-                onChange={(e) => patch({ notes: e.target.value })}
+                placeholder="Optional. A first-floor primary suite, a big yard, near the airport, a Trader Joe’s close by…"
+                onChange={(e) => {
+                  setReadError(null)
+                  patch({ notes: e.target.value })
+                }}
               />
               <p className="field-hint counter" id="notes-count">
                 {draft.notes.length} / {NOTES_MAX}
               </p>
+              <p className="field-hint">Mention places too, like “within 20 minutes of RTP” or “Trader Joe’s nearby”, and we’ll check the distance from every home.</p>
+              {readError && (
+                <p className="field-error" role="alert">
+                  Couldn’t read places from your notes: {readError} Press Next to continue without them, or edit and try again.
+                </p>
+              )}
+              {draft.nearby && draft.nearby.notes === draft.notes.trim() && draft.nearby.anchors.length + draft.nearby.wishes.length > 0 && (
+                <div className="ai-band nearby-read">
+                  <span className="ai-tag">We’ll check distances to:</span>
+                  <span className="ai-text">{describeNearby(draft.nearby)}</span>
+                </div>
+              )}
             </div>
           )}
 
@@ -236,8 +282,8 @@ export default function Preferences({ listings, saved, onConfirm }: Props) {
 
         <WizardNav
           onPrev={index > 0 ? prev : undefined}
-          nextLabel={step === 'summary' ? 'See my homes' : 'Next'}
-          nextDisabled={!valid}
+          nextLabel={reading ? 'Reading your notes…' : step === 'summary' ? 'See my homes' : 'Next'}
+          nextDisabled={!valid || reading}
         />
       </form>
     </section>

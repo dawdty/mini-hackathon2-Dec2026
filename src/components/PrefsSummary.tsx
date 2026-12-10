@@ -14,7 +14,7 @@ export default function PrefsSummary({ prefs, matchCount, onEdit }: Props) {
     <div className="summary">
       <dl className="facts editable">
         {describePrefs(prefs).map((r) => (
-          <div key={r.id}>
+          <div key={r.label}>
             <dt>{r.label}</dt>
             <dd>{r.value}</dd>
             <button className="btn ghost" type="button" aria-label={`Edit ${r.label.toLowerCase()}`} onClick={() => onEdit(r.id)}>
