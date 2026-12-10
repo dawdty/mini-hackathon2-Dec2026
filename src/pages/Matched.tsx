@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import HomeCard from '../components/HomeCard'
 import { explainMatch, matchScore, rankListings } from '../match'
+import { locationChips } from '../nearby'
 import type { Decision, Listing, Preferences } from '../types'
 
 interface Props {
@@ -16,7 +17,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover, on
     () =>
       rankListings(prefs, listings)
         .filter((l) => decisions[l.id] === 'accept')
-        .map((l) => ({ l, m: matchScore(prefs, l) })),
+        .map((l) => ({ l, m: matchScore(prefs, l), loc: locationChips(prefs, l) })),
     [prefs, listings, decisions],
   )
 
@@ -75,11 +76,12 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover, on
         {accepted.length} {accepted.length === 1 ? 'home' : 'homes'} you accepted.
       </p>
       <div className="match-grid">
-        {accepted.map(({ l, m }) => (
+        {accepted.map(({ l, m, loc }) => (
           <HomeCard
             key={l.id}
             listing={l}
             match={m}
+            location={loc}
             compact
             onOpen={() => {
               openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
@@ -109,7 +111,7 @@ export default function Matched({ listings, prefs, decisions, onOpenDiscover, on
                 <path d="M6 6l12 12M18 6 6 18" />
               </svg>
             </button>
-            <HomeCard listing={selected.l} match={selected.m} reasons={explainMatch(prefs, selected.l)} detail actions={removeButton(selected.l)} />
+            <HomeCard listing={selected.l} match={selected.m} location={selected.loc} reasons={explainMatch(prefs, selected.l)} detail actions={removeButton(selected.l)} />
           </>
         )}
       </dialog>

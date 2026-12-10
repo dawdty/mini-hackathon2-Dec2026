@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import HomeCard from '../components/HomeCard'
 import { matchScore, rankListings } from '../match'
+import { locationChips } from '../nearby'
 import { prefetchWhy, useWhy } from '../why'
 import type { Decision, Listing, Preferences } from '../types'
 
@@ -21,6 +22,11 @@ const icon = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.6, strokeLin
 export default function Discover({ listings, prefs, decisions, onDecide, onOpenMatched }: Props) {
   const ranked = useMemo(() => rankListings(prefs, listings), [prefs, listings])
   const remaining = useMemo(() => ranked.filter((l) => !decisions[l.id]), [ranked, decisions])
+  // Scored and located once per visible card, not on every render of the swipe animation.
+  const stack = useMemo(
+    () => remaining.slice(0, VISIBLE).map((l) => ({ l, m: matchScore(prefs, l), loc: locationChips(prefs, l) })),
+    [prefs, remaining],
+  )
   const [leaving, setLeaving] = useState<Decision | null>(null)
   const timer = useRef<number | undefined>(undefined)
 
@@ -78,8 +84,6 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
     )
   }
 
-  const stack = remaining.slice(0, VISIBLE)
-
   return (
     <section className="discover" aria-label="Discover homes">
       <p className="deck-count" aria-live="polite">
@@ -87,8 +91,8 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
       </p>
       <div className="deck">
         {/* Reversed so the top card paints last; keys keep each card's node stable as the stack advances. */}
-        {[...stack].reverse().map((l) => {
-          const i = stack.indexOf(l)
+        {[...stack].reverse().map(({ l, m, loc }) => {
+          const i = stack.findIndex((s) => s.l === l)
           const isTop = i === 0
           const cls = isTop && leaving ? `leaving-${leaving}` : ''
           // While the top card leaves, the cards behind step forward one place.
@@ -97,7 +101,8 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
             <HomeCard
               key={l.id}
               listing={l}
-              match={matchScore(prefs, l)}
+              match={m}
+              location={loc}
               reasons={isTop ? reasons : undefined}
               reasonsStatus={isTop ? status : undefined}
               className={`deck-card ${cls}`}

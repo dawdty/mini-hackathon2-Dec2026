@@ -1,4 +1,4 @@
-import { haversineMiles, listingCoords } from './geo'
+import { distanceMiles, haversineMiles, listingCoords, withinArea } from './geo'
 import type { Listing, NearbyIntent, Preferences } from './types'
 
 /** An anchor without a stated limit ("near Duke") still has to be a reasonable commute. */
@@ -93,15 +93,53 @@ export function nearbyFit(facts: NearbyFact[], must: boolean): number {
   return den ? num / den : 1
 }
 
-/** Card reasons for the wishes this home meets, closest first. */
-export function nearbyReasons(facts: NearbyFact[]): string[] {
-  return facts
-    .filter((f) => f.within)
-    .map((f) =>
-      f.kind === 'anchor'
-        ? `About ${f.minutes} min to ${f.label} (${fmtMi(f.miles)} mi)`
-        : `${f.place} is ${fmtMi(f.miles)} mi away${f.place && !f.place.toLowerCase().includes(f.label.replace(/^an? /, '').toLowerCase()) ? ` (${f.label.replace(/^an? /, '')})` : ''}`,
-    )
+/** One fact on a home card: where it sits relative to the buyer's area or a place from their notes. */
+export interface LocationChip {
+  text: string
+  /** true: meets the wish, false: misses it, null: unknown or no limit. */
+  ok: boolean | null
+  title: string
+}
+
+const bare = (label: string) => label.replace(/^an? /i, '')
+
+function limitPhrase(f: NearbyFact): string | null {
+  const parts: string[] = []
+  if (f.limitMinutes != null) parts.push(`${f.limitMinutes} min`)
+  if (f.limitMiles != null) parts.push(`${fmtMi(f.limitMiles)} mi`)
+  return parts.length ? `within ${parts.join(' and ')}` : null
+}
+
+/** Chips for a home card: the chosen search area first, then each place from the notes, closest first. */
+export function locationChips(prefs: Preferences, l: Listing): LocationChip[] {
+  const out: LocationChip[] = []
+  const area = prefs.area
+  if (area) {
+    const mi = distanceMiles(area, l)
+    const ok = withinArea(area, l)
+    if (mi != null) {
+      const scope = area.radiusMiles > 0 ? `${ok === false ? 'Outside' : 'Inside'} your ${fmtMi(area.radiusMiles)} mi search radius.` : `${ok === false ? 'Outside' : 'In'} ${area.city}, this city only.`
+      out.push({ text: `${fmtMi(mi)} mi from ${area.city}`, ok, title: `${fmtMi(mi)} mi from the center of ${area.city}. ${scope}` })
+    } else if (ok != null) {
+      out.push({ text: `${ok ? 'In' : 'Outside'} ${area.city}`, ok, title: `${ok ? 'In' : 'Outside'} ${area.city}${area.radiusMiles > 0 ? '' : ', this city only'}. Based on the city name: this home has no map location.` })
+    }
+  }
+
+  const intent = activeNearby(prefs)
+  const facts = intent && nearbyFacts(intent, l)
+  if (facts) {
+    facts.sort((a, b) => a.miles - b.miles)
+    for (const f of facts) {
+      const ask = limitPhrase(f)
+      const where = `${fmtMi(f.miles)} mi (~${f.minutes} min)`
+      const title =
+        (f.kind === 'anchor' ? `${f.label}: ${where} away.` : `Nearest ${bare(f.label)}: ${f.place}, ${where}.`) +
+        (ask ? ` You asked for ${ask}.` : '') +
+        (f.required ? '' : ' (nice to have)')
+      out.push({ text: f.kind === 'anchor' ? `~${f.minutes} min to ${f.label}` : `${f.place ?? bare(f.label)} · ${fmtMi(f.miles)} mi`, ok: f.within, title })
+    }
+  }
+  return out
 }
 
 /** Plain facts for the AI summary prompt, met or not, so it never has to guess distances. */

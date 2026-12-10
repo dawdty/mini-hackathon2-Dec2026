@@ -1,5 +1,5 @@
-import { distanceMiles, withinArea } from './geo'
-import { activeNearby, keywordNotes, nearbyFacts, nearbyFit, nearbyReasons } from './nearby'
+import { withinArea } from './geo'
+import { activeNearby, keywordNotes, nearbyFacts, nearbyFit } from './nearby'
 import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, Strictness } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
@@ -204,15 +204,6 @@ export function explainMatch(prefs: Preferences, l: Listing): string[] {
     out.push(`${l.sqft.toLocaleString('en-US')} sqft, within your ${prefs.sqft.min.toLocaleString('en-US')}–${prefs.sqft.max.toLocaleString('en-US')} range`)
   }
 
-  // Asked for by name in the notes, so they go near the top.
-  const intent = activeNearby(prefs)
-  const facts = intent && nearbyFacts(intent, l)
-  if (facts) out.push(...nearbyReasons(facts).slice(0, 2))
-
-  if (prefs.area && withinArea(prefs.area, l) === true) {
-    const miles = distanceMiles(prefs.area, l)
-    out.push(miles != null && prefs.area.radiusMiles > 0 ? `${Math.round(miles)} mi from ${prefs.area.city}` : `In ${prefs.area.city}, your chosen area`)
-  }
   const acres = listingAcres(l)
   if (prefs.acreage && acres != null && inRange(acres, prefs.acreage)) out.push(`${fmtAcre(acres)} acres, within your ${fmtAcre(prefs.acreage.min)}–${fmtAcre(prefs.acreage.max)} acre range`)
 
