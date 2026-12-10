@@ -1,5 +1,5 @@
 import { distanceMiles, withinArea } from './geo'
-import type { Listing, ListingType, Preferences, Range } from './types'
+import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, Strictness } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
 
@@ -33,11 +33,13 @@ export function listingAcres(l: Listing): number | null {
   return typeof l.lot_sqft === 'number' ? l.lot_sqft / SQFT_PER_ACRE : null
 }
 
-export type CriterionKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'notes'
+export type CriterionKey = PriorityKey
 export interface CriterionResult {
   key: CriterionKey
   label: string
+  /** Effective weight: base weight × priority multiplier. */
   weight: number
+  priority: Priority
   /** 0–1, or null when the builder did not say. */
   fit: number | null
 }
@@ -49,9 +51,21 @@ export interface MatchScore {
   unknown: number
 }
 
-const UNKNOWN_CREDIT = 0.3
-/** Fit at a range edge; inside the range it rises to 1 only in the sweet spot. */
-const EDGE_FIT = 0.7
+interface StrictnessConfig {
+  /** Fit at a range edge; inside the range it rises to 1 only in the sweet spot. */
+  edgeFit: number
+  /** Multiplier on out-of-range tolerances. */
+  tolerance: number
+  unknownCredit: number
+}
+const STRICTNESS: Record<Strictness, StrictnessConfig> = {
+  relaxed: { edgeFit: 0.85, tolerance: 1.5, unknownCredit: 0.4 },
+  balanced: { edgeFit: 0.7, tolerance: 1, unknownCredit: 0.3 },
+  strict: { edgeFit: 0.55, tolerance: 0.5, unknownCredit: 0.2 },
+}
+const PRIORITY_MULTIPLIER: Record<Priority, number> = { low: 0.5, normal: 1, high: 2, must: 2 }
+/** A known-but-imperfect must-have keeps a home out of the top pill band. */
+const MUST_CAP = 89
 
 /** Full-credit zone inside the range, as fractions of its width. */
 type SweetSpot = [lo: number, hi: number]
@@ -62,14 +76,14 @@ const LOW_END: SweetSpot = [0, 0.3]
 type Tolerance = { pct: number } | { abs: number }
 
 /**
- * 1 inside the sweet spot, easing to EDGE_FIT at the range edges, then to 0 at `tol` beyond the bound.
+ * 1 inside the sweet spot, easing to cfg.edgeFit at the range edges, then to 0 at `tol` beyond the bound.
  * Being merely in range is not a perfect match: that is what keeps 100% rare.
  */
-function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance): number {
+function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance, cfg: StrictnessConfig): number {
   if (!inRange(v, r)) {
     const bound = v < r.min ? r.min : r.max
-    const t = 'pct' in tol ? bound * tol.pct : tol.abs
-    return t > 0 ? Math.max(0, EDGE_FIT * (1 - Math.abs(v - bound) / t)) : 0
+    const t = ('pct' in tol ? bound * tol.pct : tol.abs) * cfg.tolerance
+    return t > 0 ? Math.max(0, cfg.edgeFit * (1 - Math.abs(v - bound) / t)) : 0
   }
   const width = r.max - r.min
   if (width <= 0) return 1
@@ -77,7 +91,7 @@ function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance): numb
   const hi = r.min + sweet[1] * width
   if (v >= lo && v <= hi) return 1
   const [edge, start] = v < lo ? [r.min, lo] : [r.max, hi]
-  return start === edge ? 1 : 1 - (1 - EDGE_FIT) * (Math.abs(v - start) / Math.abs(edge - start))
+  return start === edge ? 1 : 1 - (1 - cfg.edgeFit) * (Math.abs(v - start) / Math.abs(edge - start))
 }
 
 /**
@@ -86,10 +100,15 @@ function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance): numb
  * Range questions give full credit only in a sweet spot (see rangeScore). Acreage stays unknown (null) until listings carry a lot-size field.
  */
 export function matchScore(prefs: Preferences, l: Listing): MatchScore {
+  const cfg = STRICTNESS[prefs.strictness] ?? STRICTNESS.balanced
   const criteria: CriterionResult[] = []
-  const add = (key: CriterionKey, label: string, weight: number, fit: number | null) => criteria.push({ key, label, weight, fit })
+  const add = (key: CriterionKey, label: string, base: number, fit: number | null) => {
+    const priority = prefs.priorities[key] ?? 'normal'
+    criteria.push({ key, label, weight: base * PRIORITY_MULTIPLIER[priority], priority, fit })
+  }
+  // A must-have range gets no tolerance: any value outside it scores 0 and drops the home.
   const ranged = (key: CriterionKey, label: string, weight: number, v: number | null, r: Range, sweet: SweetSpot, tol: Tolerance) =>
-    add(key, label, weight, v == null ? null : rangeScore(v, r, sweet, tol))
+    add(key, label, weight, v == null ? null : rangeScore(v, r, sweet, prefs.priorities[key] === 'must' ? { abs: 0 } : tol, cfg))
 
   // Budget: full credit in the cheaper 30% of the range; nearing the max costs points.
   ranged('budget', 'Budget', 25, l.price, prefs.budget, LOW_END, { pct: 0.15 })
@@ -109,18 +128,22 @@ export function matchScore(prefs: Preferences, l: Listing): MatchScore {
   let num = 0
   let den = 0
   let unknown = 0
+  let capped = false
   for (const c of criteria) {
     den += c.weight
     if (c.fit == null) unknown++
-    num += c.weight * (c.fit ?? UNKNOWN_CREDIT)
+    else if (c.priority === 'must' && c.fit < 1) capped = true
+    num += c.weight * (c.fit ?? cfg.unknownCredit)
   }
   // Floor, not round: 99.6 is not a perfect match.
-  return { score: den ? Math.floor((100 * num) / den) : 0, criteria, unknown }
+  const raw = den ? Math.floor((100 * num) / den) : 0
+  return { score: capped ? Math.min(raw, MUST_CAP) : raw, criteria, unknown }
 }
 
 /**
- * Listings worth showing, best match first; ties put homes with a photo first. A home is dropped only when a criterion
- * scores 0: a range value beyond its tolerance, or a known city/type/stage outside the picks. Near misses stay, scored lower.
+ * Listings worth showing, best match first; ties put homes with a photo first. A home is dropped when any criterion
+ * other than notes scores 0: a known pick it misses, or a range value beyond its tolerance (none for must-haves).
+ * Near misses stay, scored lower.
  */
 export function rankListings(prefs: Preferences, listings: Listing[]): Listing[] {
   return listings

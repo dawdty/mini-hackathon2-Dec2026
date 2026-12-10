@@ -28,7 +28,7 @@ function HouseIcon() {
 }
 
 function matchSummary(m: MatchScore): string {
-  return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}`).join(', ')
+  return `${m.score}% match: ` + m.criteria.map((c) => `${c.label} ${c.fit == null ? 'unknown' : Math.round(c.fit * 100) + '%'}${c.priority === 'normal' ? '' : ` (${c.priority})`}`).join(', ')
 }
 
 export default function HomeCard({ listing: l, reasons, reasonsStatus, match, compact, className, style }: Props) {

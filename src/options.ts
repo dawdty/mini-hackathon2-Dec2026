@@ -1,6 +1,6 @@
 import { fmtAcre, fmtMoney, fmtNum } from './match'
 import { listingCoords } from './geo'
-import type { Listing, ListingType, Preferences, Range, SearchArea } from './types'
+import type { Listing, ListingType, Preferences, Priority, PriorityKey, Range, SearchArea, Strictness } from './types'
 
 /** Slider limits, taken from the spread of listings.json. */
 export const BOUNDS = {
@@ -96,12 +96,57 @@ export type StepId =
   | 'acreage'
   | 'stages'
   | 'notes'
+  | 'priorities'
   | 'summary'
 
 export const fmtRange = (r: Range, f: (n: number) => string) => `${f(r.min)} – ${f(r.max)}`
 export const fmtAcres = (n: number) => `${fmtAcre(n)} ${n === 1 ? 'acre' : 'acres'}`
 
 export const areaLabel = (a: SearchArea) => (a.radiusMiles > 0 ? `${a.city} + ${a.radiusMiles} mi` : `${a.city} only`)
+
+export const PRIORITY_LABEL: Record<PriorityKey, string> = {
+  budget: 'Budget',
+  location: 'Location',
+  homeType: 'Home type',
+  beds: 'Bedrooms',
+  baths: 'Baths',
+  sqft: 'Square feet',
+  acreage: 'Acreage',
+  stage: 'Stage',
+  notes: 'Additional needs',
+}
+
+export const PRIORITY_OPTIONS: { value: Priority; label: string }[] = [
+  { value: 'low', label: 'Low' },
+  { value: 'normal', label: 'Normal' },
+  { value: 'high', label: 'High' },
+  { value: 'must', label: 'Must-have' },
+]
+
+export const STRICTNESS_OPTIONS: { value: Strictness; label: string }[] = [
+  { value: 'relaxed', label: 'Relaxed' },
+  { value: 'balanced', label: 'Balanced' },
+  { value: 'strict', label: 'Strict' },
+]
+
+/** The criteria the user answered, in wizard order: acreage only when set, notes only when non-blank. */
+export function priorityKeys(p: Preferences): PriorityKey[] {
+  const keys: PriorityKey[] = ['budget', 'location', 'homeType', 'beds', 'baths', 'sqft']
+  if (p.acreage) keys.push('acreage')
+  keys.push('stage')
+  if (p.notes.trim()) keys.push('notes')
+  return keys
+}
+
+const PRIORITY_WORD: Record<Priority, string> = { low: 'low', normal: 'normal', high: 'high', must: 'must-have' }
+
+function describePriorities(p: Preferences): string {
+  const strictness = STRICTNESS_OPTIONS.find((o) => o.value === p.strictness)?.label ?? 'Balanced'
+  const set = priorityKeys(p)
+    .filter((k) => (p.priorities[k] ?? 'normal') !== 'normal')
+    .map((k) => `${PRIORITY_LABEL[k]}: ${PRIORITY_WORD[p.priorities[k] as Priority]}`)
+  return [...(set.length ? set : ['All equal']), strictness].join(' · ')
+}
 
 export interface PrefRow {
   id: StepId
@@ -123,6 +168,7 @@ export function describePrefs(p: Preferences): PrefRow[] {
   rows.push(
     { id: 'stages', label: 'Looking for', value: STAGE_OPTIONS.filter((s) => p.stages.includes(s.value)).map((s) => s.label).join(', ') || 'Not set' },
     { id: 'notes', label: 'Other needs', value: p.notes.trim() || 'None' },
+    { id: 'priorities', label: 'Priorities', value: describePriorities(p) },
   )
   return rows
 }
