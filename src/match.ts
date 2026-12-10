@@ -1,3 +1,4 @@
+import { distanceMiles, withinArea } from './geo'
 import type { Listing, ListingType, Preferences, Range } from './types'
 
 const inRange = (v: number, r: Range) => v >= r.min && v <= r.max
@@ -23,6 +24,13 @@ function matchedNoteWords(prefs: Preferences, l: Listing): string[] {
   if (!prefs.notes.trim()) return []
   const h = haystack(l)
   return noteWords(prefs.notes).filter((w) => h.includes(w))
+}
+
+const SQFT_PER_ACRE = 43_560
+
+/** Lot size in acres, or null when the lot size is not known. */
+export function listingAcres(l: Listing): number | null {
+  return typeof l.lot_sqft === 'number' ? l.lot_sqft / SQFT_PER_ACRE : null
 }
 
 export type CriterionKey = 'budget' | 'location' | 'homeType' | 'beds' | 'baths' | 'sqft' | 'acreage' | 'stage' | 'notes'
@@ -75,7 +83,7 @@ function rangeScore(v: number, r: Range, sweet: SweetSpot, tol: Tolerance): numb
 /**
  * 0–100 preference match: weighted mean of per-question fits (design.md Preferences 1–9). Questions the user left
  * open are skipped; unknown listing values (null) earn UNKNOWN_CREDIT but still count, so sparse rows score low.
- * Range questions give full credit only in a sweet spot (see rangeScore). Acreage is skipped until listings carry a lot-size field.
+ * Range questions give full credit only in a sweet spot (see rangeScore). Acreage stays unknown (null) until listings carry a lot-size field.
  */
 export function matchScore(prefs: Preferences, l: Listing): MatchScore {
   const criteria: CriterionResult[] = []
@@ -85,13 +93,15 @@ export function matchScore(prefs: Preferences, l: Listing): MatchScore {
 
   // Budget: full credit in the cheaper 30% of the range; nearing the max costs points.
   ranged('budget', 'Budget', 25, l.price, prefs.budget, LOW_END, { pct: 0.15 })
-  const city = l.city ?? l.community?.city ?? null
-  if (prefs.cities.length) add('location', 'Location', 15, city == null ? null : prefs.cities.includes(city) ? 1 : 0)
+  if (prefs.area) {
+    const inArea = withinArea(prefs.area, l)
+    add('location', 'Location', 15, inArea == null ? null : inArea ? 1 : 0)
+  }
   if (prefs.homeTypes.length) add('homeType', 'Home type', 10, l.home_type == null ? null : prefs.homeTypes.includes(l.home_type) ? 1 : 0)
   ranged('beds', 'Beds', 15, l.beds, prefs.beds, MIDDLE, { abs: 1 })
   ranged('baths', 'Baths', 10, l.baths, prefs.baths, MIDDLE, { abs: 1 })
   ranged('sqft', 'Square feet', 15, l.sqft, prefs.sqft, MIDDLE, { pct: 0.15 })
-  // Acreage (question 7): no lot-size field in listings.json yet, so it is skipped rather than faked.
+  if (prefs.acreage) ranged('acreage', 'Acreage', 10, listingAcres(l), prefs.acreage, MIDDLE, { pct: 0.25 })
   if (prefs.stages.length) add('stage', 'Stage', 5, prefs.stages.includes(l.listing_type) ? 1 : 0)
   const words = noteWords(prefs.notes)
   if (words.length) add('notes', 'Additional needs', 5, Math.min(1, matchedNoteWords(prefs, l).length / Math.min(3, words.length)))
@@ -129,6 +139,8 @@ export const STAGE_LABEL: Record<ListingType, string> = {
 export const fmtMoney = (n: number) => '$' + Math.round(n).toLocaleString('en-US')
 const fmtK = (n: number) => '$' + Math.round(n / 1000).toLocaleString('en-US') + 'k'
 export const fmtNum = (n: number) => String(Number.isInteger(n) ? n : +n.toFixed(1))
+/** Acres need two decimals: the slider steps by a quarter. */
+export const fmtAcre = (n: number) => String(+n.toFixed(2))
 
 function featureLabel(f: string): string | null {
   if (/\d/.test(f) || f.length > 28) return null
@@ -161,7 +173,12 @@ export function explainMatch(prefs: Preferences, l: Listing): string[] {
     out.push(`${l.sqft.toLocaleString('en-US')} sqft, within your ${prefs.sqft.min.toLocaleString('en-US')}–${prefs.sqft.max.toLocaleString('en-US')} range`)
   }
 
-  if (l.city && prefs.cities.includes(l.city)) out.push(`In ${l.city}, one of your picked cities`)
+  if (prefs.area && withinArea(prefs.area, l) === true) {
+    const miles = distanceMiles(prefs.area, l)
+    out.push(miles != null && prefs.area.radiusMiles > 0 ? `${Math.round(miles)} mi from ${prefs.area.city}` : `In ${prefs.area.city}, your chosen area`)
+  }
+  const acres = listingAcres(l)
+  if (prefs.acreage && acres != null && inRange(acres, prefs.acreage)) out.push(`${fmtAcre(acres)} acres, within your ${fmtAcre(prefs.acreage.min)}–${fmtAcre(prefs.acreage.max)} acre range`)
 
   if (l.listing_type === 'move_in_ready') {
     const d = l.move_in_date

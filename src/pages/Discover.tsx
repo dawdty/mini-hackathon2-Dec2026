@@ -67,7 +67,7 @@ export default function Discover({ listings, prefs, decisions, onDecide, onOpenM
           <h1>You've seen every match</h1>
           <p className="lead">
             {ranked.length === 0
-              ? 'No homes fit your preferences yet. Widen your budget or cities to see more.'
+              ? 'No homes fit your preferences yet. Widen your budget or search area to see more.'
               : 'There are no more homes that fit your preferences right now. Check back soon, or review the ones you accepted.'}
           </p>
           <button className="btn primary" type="button" onClick={onOpenMatched}>
